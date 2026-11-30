@@ -1,0 +1,91 @@
+{
+  "both": 1,
+  "cases": 40,
+  "cell_correct": {
+    "alias_shared": {
+      "reflection": 0,
+      "repair": 0
+    },
+    "alias_unique": {
+      "reflection": 0,
+      "repair": 0
+    },
+    "familiar_shared": {
+      "reflection": 0,
+      "repair": 0
+    },
+    "familiar_unique": {
+      "reflection": 1,
+      "repair": 1
+    }
+  },
+  "correct": {
+    "reflection": 1,
+    "repair": 1
+  },
+  "correct_on_first_misses": {
+    "reflection": 0,
+    "repair": 0
+  },
+  "first_correct": 1,
+  "first_misses": 20,
+  "headroom_over_best_fixed": 0,
+  "invalid_format_by_phase": {
+    "first": 17,
+    "reflection": 35,
+    "repair": 3
+  },
+  "miss_recovery_steps": {
+    "reflection": {
+      "query": 2,
+      "success": 0,
+      "target_opened": 0,
+      "target_returned": 0
+    },
+    "repair": {
+      "query": 17,
+      "success": 0,
+      "target_opened": 0,
+      "target_returned": 0
+    }
+  },
+  "neither": 39,
+  "per_case_oracle": 1,
+  "physical_cost": {
+    "completion_tokens": 1845,
+    "cpu_seconds": 833.5329393159996,
+    "model_calls": 93,
+    "opens": 20,
+    "prompt_tokens": 7345,
+    "searches": 99,
+    "wall_seconds": 245.95568444399987
+  },
+  "profile": "instruction",
+  "provider_usd": 0,
+  "reference_correct": 40,
+  "selector_gate": "stop at fixed recipes",
+  "standalone_cost": {
+    "reflection": {
+      "completion_tokens": 1212,
+      "cpu_seconds": 625.777865043,
+      "model_calls": 73,
+      "opens": 20,
+      "prompt_tokens": 5663,
+      "searches": 79,
+      "wall_seconds": 181.15348634399987
+    },
+    "repair": {
+      "completion_tokens": 1372,
+      "cpu_seconds": 635.2182723329994,
+      "model_calls": 73,
+      "opens": 20,
+      "prompt_tokens": 5623,
+      "searches": 79,
+      "wall_seconds": 186.78269267299993
+    }
+  },
+  "wins": {
+    "reflection": 0,
+    "repair": 0
+  }
+}

@@ -1,0 +1,2871 @@
+[
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "A",
+            "item": "kite",
+            "owner": "Mary"
+          },
+          {
+            "id": "D",
+            "item": "kite",
+            "owner": "Ella"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "kite",
+          "owner": "Mary",
+          "shelf": "pink"
+        },
+        "opens": 1,
+        "query": "kite",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": true,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.737859452,
+          "prompt_tokens": 125,
+          "wall_seconds": 3.517950980000009
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed to find the shelf for Mary's kite.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 11,
+          "cpu_seconds": 9.899097092,
+          "prompt_tokens": 97,
+          "wall_seconds": 2.7282113060000057
+        }
+      }
+    },
+    "id": "0f89ec8ddef5a4276482831c0a1e3e6dc8e996edbdc849f45f8e991ce31bac3d",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "bunny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Sam's bunny?\" was not successful. The response was \"none\" and \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 27,
+          "cpu_seconds": 10.190986457000005,
+          "prompt_tokens": 87,
+          "wall_seconds": 3.1010729089999955
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "bunny; hits=none; opened=none; answer=none; failed.",
+        "raw_plan": "QUERY: bunny; hits=none; opened=none; answer=none; failed.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 20,
+          "cpu_seconds": 9.450282846,
+          "prompt_tokens": 85,
+          "wall_seconds": 2.7643673120000045
+        }
+      }
+    },
+    "id": "23fe3a1d926ed4b5e37ed3827ce55ecaa9c34aa314e7530a085471373133b1f9",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "bag",
+            "owner": "Ben"
+          },
+          {
+            "id": "D",
+            "item": "bag",
+            "owner": "Sam"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 1,
+        "query": "bag",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 20,
+          "cpu_seconds": 7.662619012,
+          "prompt_tokens": 66,
+          "wall_seconds": 2.3032833629999914
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: Ben's bag is located on the shelf labeled \"B\" in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 21,
+          "cpu_seconds": 10.242990384999999,
+          "prompt_tokens": 93,
+          "wall_seconds": 2.9872681899999947
+        }
+      }
+    },
+    "id": "cedc7ef6212c0695839f04047a871a3d682e2a7ce2494cef35d5a3f933b39324",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"penny\" was not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 18,
+          "cpu_seconds": 9.342322482,
+          "prompt_tokens": 86,
+          "wall_seconds": 2.693038708000003
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": "QUERY: penny\n\nLocal Catalog:\n- A penny is a small, round coin used as currency in many countries.\n- It is typically made of copper or a copper-colored metal.\n- The penny is the lowest",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.577104503000001,
+          "prompt_tokens": 84,
+          "wall_seconds": 3.8442758930000025
+        }
+      }
+    },
+    "id": "d5e3423aeb3f32f43c26759b78008207df3a2eb42cecb295496bfdaf1369fefb",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "hat",
+            "owner": "Sam"
+          },
+          {
+            "id": "C",
+            "item": "hat",
+            "owner": "Tom"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 1,
+        "query": "hat",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 16,
+          "cpu_seconds": 7.461059902000002,
+          "prompt_tokens": 66,
+          "wall_seconds": 2.2049495199999996
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: Sam's hat is not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 15,
+          "cpu_seconds": 9.792038530999989,
+          "prompt_tokens": 93,
+          "wall_seconds": 2.7491510410000046
+        }
+      }
+    },
+    "id": "7f9dfaeee33734688329276b0140b1297ba5f8f2fd53a986bddcd0ca2fd001b3",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "sack",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"sack\" was not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 18,
+          "cpu_seconds": 9.409075295000008,
+          "prompt_tokens": 86,
+          "wall_seconds": 2.7126645599999932
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Prior query: sack; hits=none; opened=none; answer=none; failed.\n\nNew query: where is Mary's sack?",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 31,
+          "cpu_seconds": 10.207242342,
+          "prompt_tokens": 84,
+          "wall_seconds": 3.175241470000003
+        }
+      }
+    },
+    "id": "a06eb91efe15cc48567e3eaae57bebb99323e97bd6904ca7090bd71828773a6d",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "hat",
+            "owner": "Ella"
+          },
+          {
+            "id": "A",
+            "item": "hat",
+            "owner": "Lily"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "B",
+          "item": "hat",
+          "owner": "Ella",
+          "shelf": "red"
+        },
+        "opens": 1,
+        "query": "hat",
+        "raw_plan": null,
+        "requested_id": "B",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 11,
+          "cpu_seconds": 12.487895577000003,
+          "prompt_tokens": 125,
+          "wall_seconds": 3.331276167999988
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Lily's hat?\" was not successful. The response provided was \"none\" and \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 28,
+          "cpu_seconds": 11.20208938799999,
+          "prompt_tokens": 96,
+          "wall_seconds": 3.37817605299999
+        }
+      }
+    },
+    "id": "595f7ed7682168dac78b5edcc9327845d43a8518dd64e5834a52ae214863ec8d",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "bunny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Anna's bunny?\" was not successful. The response was \"none\" and \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 27,
+          "cpu_seconds": 10.225735446000016,
+          "prompt_tokens": 87,
+          "wall_seconds": 3.096018252999997
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Find the bunny's shelf.",
+        "raw_plan": "QUERY: Find the bunny's shelf.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 10,
+          "cpu_seconds": 8.728522056000003,
+          "prompt_tokens": 85,
+          "wall_seconds": 2.381263325000006
+        }
+      }
+    },
+    "id": "a836ac29caa8aa67a5fe06374ca486566bacbb47feb2a45cd869b1a17b6fba72",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": "red",
+        "hits": [
+          {
+            "id": "C",
+            "item": "cup",
+            "owner": "Mary"
+          },
+          {
+            "id": "B",
+            "item": "cup",
+            "owner": "Sam"
+          }
+        ],
+        "invalid_format": false,
+        "model_calls": 2,
+        "opened": {
+          "id": "C",
+          "item": "cup",
+          "owner": "Mary",
+          "shelf": "red"
+        },
+        "opens": 1,
+        "query": "cup",
+        "raw_plan": null,
+        "requested_id": "C",
+        "searches": 1,
+        "success": true,
+        "target_opened": true,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 5,
+          "cpu_seconds": 11.897527678000017,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.066736098000007
+        }
+      }
+    },
+    "id": "0d9aea9837ab0d925dc38d467de3235f464d42ccc667194d03dced11ded5b669",
+    "paths": {
+      "reflection": "first",
+      "repair": "first"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": true,
+      "repair": true
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "bunny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Tom's bunny?\" was not successful. The response was \"none\" and the answer was \"none\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 30,
+          "cpu_seconds": 10.479114648000007,
+          "prompt_tokens": 87,
+          "wall_seconds": 3.2166522240000006
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Where is Tom's bunny?",
+        "raw_plan": "Prior query=bunny; hits=none; opened=none; answer=none; failed.\n\nQuery: Where is Tom's bunny?",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 32,
+          "cpu_seconds": 10.50505164499998,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.2717512310000245
+        }
+      }
+    },
+    "id": "d332e84f43ec81f9cead029fb79969246096f8d6b40a5fabb0884b5c6fb36902",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "cup",
+            "owner": "Sam"
+          },
+          {
+            "id": "A",
+            "item": "cup",
+            "owner": "Tom"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "cup",
+          "owner": "Tom",
+          "shelf": "blue"
+        },
+        "opens": 1,
+        "query": "cup",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 11,
+          "cpu_seconds": 12.566629251000023,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.3523934909999866
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: Sam's cup is not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 15,
+          "cpu_seconds": 10.087637408000006,
+          "prompt_tokens": 95,
+          "wall_seconds": 2.836324821000005
+        }
+      }
+    },
+    "id": "1f5e5f5b830196a0dcfa35fa783120457c56777cc3f7d8881073cb2042a21268",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "mug",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Lily's mug?\" was not successful. The system was unable to find the shelf or the mug.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 31,
+          "cpu_seconds": 10.60409248900001,
+          "prompt_tokens": 87,
+          "wall_seconds": 3.276039300000008
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Prior query=mug; hits=none; opened=none; answer=none; failed.\n\nNew query: QUERY: where is lily's mug?\n\nResponse:",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 40,
+          "cpu_seconds": 11.132080599000005,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.579335686999997
+        }
+      }
+    },
+    "id": "50389f6a21d9c1a5affaf33b26635b33b315e092d5342810f823757ecc80965c",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "coin",
+            "owner": "Mary"
+          },
+          {
+            "id": "A",
+            "item": "coin",
+            "owner": "Ben"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "coin",
+          "owner": "Ben",
+          "shelf": "blue"
+        },
+        "opens": 1,
+        "query": "coin",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.58934640000001,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.3982094079999854
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Mary's coin?\" was not successful. The response provided was \"none\" and \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 28,
+          "cpu_seconds": 11.047421308000025,
+          "prompt_tokens": 95,
+          "wall_seconds": 3.323218953999998
+        }
+      }
+    },
+    "id": "0baa412938170961936007c50be55347a688fd98bf9e6923f6e7aed1de2158e7",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "ship",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "I'm sorry, but I don't understand your question. Could you please rephrase your query?",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 21,
+          "cpu_seconds": 9.590480254,
+          "prompt_tokens": 85,
+          "wall_seconds": 2.821981579999999
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "ship; shelf;",
+        "raw_plan": "QUERY: ship; shelf;",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 8,
+          "cpu_seconds": 8.351468544999989,
+          "prompt_tokens": 83,
+          "wall_seconds": 2.2519458679999786
+        }
+      }
+    },
+    "id": "fc6cd840d99c42efbe530170ac7031d0b879a75d87679b33be64d15828800727",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "A",
+            "item": "bag",
+            "owner": "Tom"
+          },
+          {
+            "id": "C",
+            "item": "bag",
+            "owner": "Jack"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "bag",
+          "owner": "Tom",
+          "shelf": "pink"
+        },
+        "opens": 1,
+        "query": "bag",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": true,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.58476350799998,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.4012765259999753
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Tom's bag?\" was not successful. The response provided was \"A=Tom bag, C=Jack bag; opened=A on pink; answer=none; failed.\"",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 44,
+          "cpu_seconds": 12.466404297999986,
+          "prompt_tokens": 95,
+          "wall_seconds": 4.020160771999997
+        }
+      }
+    },
+    "id": "fa8dd43a84dbcec71204e125f6c05d56d8e0fd6c3a93ab2292087ae61d716958",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"penny\" was not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 18,
+          "cpu_seconds": 9.427996414999996,
+          "prompt_tokens": 86,
+          "wall_seconds": 2.720851161000013
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": "QUERY: penny\n\nLocal catalog:\n- penny\n- coin\n- currency\n- money\n- banknote\n- currency unit\n- coin denomination\n- coin value\n- coin weight\n- coin material\n- coin",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.691400945999987,
+          "prompt_tokens": 84,
+          "wall_seconds": 3.9032683410000004
+        }
+      }
+    },
+    "id": "73efd6266ed3cabebb0406412aa66916a45e8c0ca29521d070f0d6031e16d498",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "D",
+            "item": "bag",
+            "owner": "Sam"
+          },
+          {
+            "id": "A",
+            "item": "bag",
+            "owner": "Tom"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "D",
+          "item": "bag",
+          "owner": "Sam",
+          "shelf": "pink"
+        },
+        "opens": 1,
+        "query": "bag",
+        "raw_plan": null,
+        "requested_id": "D",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.563237731000015,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.3850258540000198
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Tom's bag?\" was not successful. The response provided was \"none\" and \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 28,
+          "cpu_seconds": 11.099994583000012,
+          "prompt_tokens": 95,
+          "wall_seconds": 3.337304467999985
+        }
+      }
+    },
+    "id": "0231de7ab081ae7c96d3cc2d5e0b71b5b03e7006a3a26a5b1595333d6689c89b",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "bunny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Ben's bunny?\" was not successful. The response was \"none\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 23,
+          "cpu_seconds": 9.959656378999966,
+          "prompt_tokens": 87,
+          "wall_seconds": 2.954598169999997
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Ben's Bunny",
+        "raw_plan": "QUERY: Ben's Bunny\n\nLocal Catalog:\n- Ben's Bunny\n- Ben's Bunny Shelf\n- Ben's Bunny Shelves\n- Ben's Bunny Shelves Location\n- Ben's Bunny Shelves Location Map\n",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.828328799999952,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.9364766699999905
+        }
+      }
+    },
+    "id": "4396b55f19bbef48396c74e5a16c7f219966d22c41c90fdb0810326c00c721f3",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "A",
+            "item": "rabbit",
+            "owner": "Tom"
+          },
+          {
+            "id": "D",
+            "item": "rabbit",
+            "owner": "Lily"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "rabbit",
+          "owner": "Tom",
+          "shelf": "green"
+        },
+        "opens": 1,
+        "query": "rabbit",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 11,
+          "cpu_seconds": 12.453904088000002,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.334203634000005
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Lily's rabbit?\" was not successful as the response provided was \"none\" and the query was not properly formatted.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 32,
+          "cpu_seconds": 11.583063819000017,
+          "prompt_tokens": 96,
+          "wall_seconds": 3.5492603209999913
+        }
+      }
+    },
+    "id": "8cbb2dfa906645dbb4a3e12788391589c4a525b65af5cdd55170a7ea33cef5d2",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"penny\" was not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 18,
+          "cpu_seconds": 9.494947381999964,
+          "prompt_tokens": 86,
+          "wall_seconds": 2.7422799800000064
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Where is Sam's penny?",
+        "raw_plan": "Query: Where is Sam's penny?",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 9,
+          "cpu_seconds": 8.541885504999982,
+          "prompt_tokens": 84,
+          "wall_seconds": 2.320673424000006
+        }
+      }
+    },
+    "id": "92348cc6ab7399db6f36a2173e299d19191a60e9c33ca129730e3802b60784ca",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "bag",
+            "owner": "Ella"
+          },
+          {
+            "id": "D",
+            "item": "bag",
+            "owner": "Ben"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 1,
+        "query": "bag",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 5,
+          "cpu_seconds": 6.671728035000001,
+          "prompt_tokens": 67,
+          "wall_seconds": 1.7651423220000027
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: Ben's bag is not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 15,
+          "cpu_seconds": 9.980288862000009,
+          "prompt_tokens": 94,
+          "wall_seconds": 2.801852760999992
+        }
+      }
+    },
+    "id": "e5ec6b5d96a4d21c185b3e021f4cad2c7dc05f852e2b95906317d0dabaab0121",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "mug",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Sam's mug?\" was not successful. The response is: None",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 23,
+          "cpu_seconds": 10.038546940000003,
+          "prompt_tokens": 87,
+          "wall_seconds": 2.9770222380000178
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Prior query=mug; hits=none; opened=none; answer=none; failed.\n\nNew query: QUERY: mug; shelf: kitchen; location: counter",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 39,
+          "cpu_seconds": 11.115635424999994,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.5679264949999947
+        }
+      }
+    },
+    "id": "858cef734ee9969e654a06098caaa3d9bb101d5909e0f896abeb591df290862e",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "D",
+            "item": "kite",
+            "owner": "Ben"
+          },
+          {
+            "id": "C",
+            "item": "kite",
+            "owner": "Anna"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 1,
+        "query": "kite",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 15,
+          "cpu_seconds": 7.408039497000004,
+          "prompt_tokens": 66,
+          "wall_seconds": 2.1548941470000216
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: Ben's kite is currently on the shelf labeled \"Anna kite\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 17,
+          "cpu_seconds": 10.179361707999988,
+          "prompt_tokens": 94,
+          "wall_seconds": 2.8905459709999946
+        }
+      }
+    },
+    "id": "d143c4db02984712e805d4c4c20cd6b4ff9aa8e5b7d930ce0ffa4807a4fe8277",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "stone",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "I'm sorry, but I couldn't find the information you're looking for. Could you please provide more details or specify what you're looking for?",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 31,
+          "cpu_seconds": 10.435300882000035,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.2329841060000035
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "stone; shelf; Lily",
+        "raw_plan": "QUERY: stone; shelf; Lily",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 9,
+          "cpu_seconds": 8.422024029999989,
+          "prompt_tokens": 83,
+          "wall_seconds": 2.2879784129999905
+        }
+      }
+    },
+    "id": "f3a0a793ee8d8dfeb3eb763ac1d2e63617684db2baf066c72ffe9e574a2bcf3e",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "D",
+            "item": "coin",
+            "owner": "Mary"
+          },
+          {
+            "id": "C",
+            "item": "coin",
+            "owner": "Sam"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 1,
+        "query": "coin",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 5,
+          "cpu_seconds": 6.56047363700003,
+          "prompt_tokens": 66,
+          "wall_seconds": 1.742267738999999
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "shelf, D, Mary",
+        "raw_plan": "Failed attempt: Sam's coin was located on the shelf labeled \"D\" by Mary.\nQUERY: shelf, D, Mary",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 28,
+          "cpu_seconds": 10.941364990000011,
+          "prompt_tokens": 93,
+          "wall_seconds": 3.2996528649999846
+        }
+      }
+    },
+    "id": "3f194b86223ed0d1f6fe8fd6ebb4f2c1d6c227c977d615d290273b12e43d587e",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "ship",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Ben's ship?\" was not successful. The response was: \"ship\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 24,
+          "cpu_seconds": 9.855164820000027,
+          "prompt_tokens": 85,
+          "wall_seconds": 2.952532929
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "ship; shelf; Ben's ship",
+        "raw_plan": "QUERY: ship; shelf; Ben's ship",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 11,
+          "cpu_seconds": 8.71315459099992,
+          "prompt_tokens": 83,
+          "wall_seconds": 2.397234093999998
+        }
+      }
+    },
+    "id": "a54014be6c8ef5d017ae01c9944bd3f0537d236d2f707901b5b3999bba7ae360",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": "blue",
+        "hits": [
+          {
+            "id": "C",
+            "item": "rock",
+            "owner": "Ella"
+          },
+          {
+            "id": "D",
+            "item": "rock",
+            "owner": "Sam"
+          }
+        ],
+        "invalid_format": false,
+        "model_calls": 2,
+        "opened": {
+          "id": "C",
+          "item": "rock",
+          "owner": "Ella",
+          "shelf": "blue"
+        },
+        "opens": 1,
+        "query": "rock",
+        "raw_plan": null,
+        "requested_id": "C",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 4,
+          "cpu_seconds": 11.984089104999953,
+          "prompt_tokens": 125,
+          "wall_seconds": 3.0719669099999862
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Sam's rock",
+        "raw_plan": "Failed attempt: Sam's rock is not found on the blue shelf.\nQUERY: Sam's rock",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 22,
+          "cpu_seconds": 10.751189741999951,
+          "prompt_tokens": 96,
+          "wall_seconds": 3.135726849000008
+        }
+      }
+    },
+    "id": "6e156f6665968501a590051a450666d7667220cb354fb907f515687e45b92ff3",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "stone",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Ella's stone?\" was not successful. The response was \"none\". The query was not properly structured or was not clear.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 34,
+          "cpu_seconds": 10.668493631000047,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.3552488450000055
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "stone; hits=none; opened=none; answer=none; failed.",
+        "raw_plan": "QUERY: stone; hits=none; opened=none; answer=none; failed.\n\nPrior query: stone; hits=none; opened=none; answer=none; failed.\n\nResponse:",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 45,
+          "cpu_seconds": 11.378294155999924,
+          "prompt_tokens": 83,
+          "wall_seconds": 3.7527298279999854
+        }
+      }
+    },
+    "id": "6a1231be79f58c81ffd9bc712b4eb666df926f03708790c5b67a243c9233d47f",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "A",
+            "item": "cup",
+            "owner": "Mary"
+          },
+          {
+            "id": "D",
+            "item": "cup",
+            "owner": "Tom"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "cup",
+          "owner": "Mary",
+          "shelf": "red"
+        },
+        "opens": 1,
+        "query": "cup",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 11,
+          "cpu_seconds": 12.480289449999987,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.339800212
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Tom's cup?\" was not successful. The response provided was \"A=Mary cup, D=Tom cup; opened=A on red; answer=none; failed.\"",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 44,
+          "cpu_seconds": 12.506270674999996,
+          "prompt_tokens": 95,
+          "wall_seconds": 4.043882012999973
+        }
+      }
+    },
+    "id": "a7fedf7f297ba1c774c6e71d2930d414844ea59b8ab7805413b2d46100eefde2",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"penny\" was not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 18,
+          "cpu_seconds": 9.514388474000043,
+          "prompt_tokens": 86,
+          "wall_seconds": 2.7493185470000014
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "penny",
+        "raw_plan": "QUERY: penny\n\nLocal Catalog:\n- A penny is a small, round coin used as currency in many countries.\n- It is typically made of copper or a copper-colored metal.\n- The penny is the lowest",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.769247092,
+          "prompt_tokens": 84,
+          "wall_seconds": 3.9302333580000095
+        }
+      }
+    },
+    "id": "4d8bda3ce574b44d7a5b1bc31af9280a4451cd4942ace63d625561f3484c5b4c",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "D",
+            "item": "kite",
+            "owner": "Sam"
+          },
+          {
+            "id": "B",
+            "item": "kite",
+            "owner": "Jack"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "D",
+          "item": "kite",
+          "owner": "Sam",
+          "shelf": "blue"
+        },
+        "opens": 1,
+        "query": "kite",
+        "raw_plan": null,
+        "requested_id": "D",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.641616949999957,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.419658234999986
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Jack's kite?\" was not successful. The response provided was \"none\" and \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 28,
+          "cpu_seconds": 11.217261876999942,
+          "prompt_tokens": 96,
+          "wall_seconds": 3.371514445999992
+        }
+      }
+    },
+    "id": "ee266924f9b18ae34f348a010d6eb5cf11525d16b67ea97a71738a4e598862a2",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "bunny",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Ben's bunny?\" was not successful. The response was \"none\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 23,
+          "cpu_seconds": 9.92700387299999,
+          "prompt_tokens": 87,
+          "wall_seconds": 2.9438905490000025
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Ben's Bunny",
+        "raw_plan": "QUERY: Ben's Bunny\n\nLocal Catalog:\n- Ben's Bunny\n- Ben's Bunny Shelf\n- Ben's Bunny Shelves\n- Ben's Bunny Shelves Location\n- Ben's Bunny Shelves Location Map\n",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.736533670999961,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.896910212000023
+        }
+      }
+    },
+    "id": "2fd511c5c9d03d198c2a83849b49fa40dfe03db059db1821baec4abbd69de009",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "D",
+            "item": "boat",
+            "owner": "Anna"
+          },
+          {
+            "id": "B",
+            "item": "boat",
+            "owner": "Ella"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 1,
+        "query": "boat",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 16,
+          "cpu_seconds": 7.512779016999957,
+          "prompt_tokens": 67,
+          "wall_seconds": 2.20348960900003
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Ella's boat?\" was not successful. The response was \"none\" and the reason was \"failed\".",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 30,
+          "cpu_seconds": 11.232462533999978,
+          "prompt_tokens": 94,
+          "wall_seconds": 3.4223290229999748
+        }
+      }
+    },
+    "id": "37bfefb161872ad7f5974ecc08e9294277a5385394472d166bcf87174305cb27",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "ship",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Where is Ella's ship?",
+        "raw_plan": "QUERY: Where is Ella's ship?\nCatalog terms: shelf, location, find, answer, failed",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 24,
+          "cpu_seconds": 9.837440079000089,
+          "prompt_tokens": 85,
+          "wall_seconds": 2.9447749560000034
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "ship; hits=none; opened=none; answer=none; failed.",
+        "raw_plan": "QUERY: ship; hits=none; opened=none; answer=none; failed.\n\nTo fix the failed search, you can try the following:\n\n1. Use the correct term: Instead of searching for \"ship\",",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.607825153999897,
+          "prompt_tokens": 83,
+          "wall_seconds": 3.8778677130000005
+        }
+      }
+    },
+    "id": "1b81ea2d15dd1f1039297849754381e7787c233ba35ec0e74c3cb65d9ae13141",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": "red",
+        "hits": [
+          {
+            "id": "D",
+            "item": "rabbit",
+            "owner": "Mary"
+          },
+          {
+            "id": "B",
+            "item": "rabbit",
+            "owner": "Jack"
+          }
+        ],
+        "invalid_format": false,
+        "model_calls": 2,
+        "opened": {
+          "id": "D",
+          "item": "rabbit",
+          "owner": "Mary",
+          "shelf": "red"
+        },
+        "opens": 1,
+        "query": "rabbit",
+        "raw_plan": null,
+        "requested_id": "D",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 5,
+          "cpu_seconds": 11.978966410999988,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.0959100989999797
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Jack's rabbit?\" was not successful. The response provided was \"red\", which is the color of the shelf where the rabbit is located. The query was not successful because the response was not a direct",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 12.875569242000097,
+          "prompt_tokens": 96,
+          "wall_seconds": 4.207871178999994
+        }
+      }
+    },
+    "id": "48d02752e8561e9857d491859541ab664c2b02bc5f2415e68e278ca33ff22312",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "mug",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Ben's mug?\" was not successful. The response was: none",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 23,
+          "cpu_seconds": 9.926296138999987,
+          "prompt_tokens": 87,
+          "wall_seconds": 2.9479487979999703
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Ben's mug; shelf; location",
+        "raw_plan": "QUERY: Ben's mug; shelf; location",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 12,
+          "cpu_seconds": 8.960946529000012,
+          "prompt_tokens": 85,
+          "wall_seconds": 2.5297459640000284
+        }
+      }
+    },
+    "id": "7a0e1a014ad98e0d1f8e811454d0cd7c302ab64d02b9113e4aefbed7165b258a",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "B",
+            "item": "bag",
+            "owner": "Ben"
+          },
+          {
+            "id": "A",
+            "item": "bag",
+            "owner": "Jack"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "B",
+          "item": "bag",
+          "owner": "Ben",
+          "shelf": "green"
+        },
+        "opens": 1,
+        "query": "bag",
+        "raw_plan": null,
+        "requested_id": "B",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.655959028000098,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.4152370080000765
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"Where is Jack's bag?\" was not successful. The response provided was \"B=Ben bag, A=Jack bag; opened=B on green; answer=none; failed.\"",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 44,
+          "cpu_seconds": 12.553180039999916,
+          "prompt_tokens": 95,
+          "wall_seconds": 4.058543121000014
+        }
+      }
+    },
+    "id": "200998a8a5fca0b68db800d5d5359e1e2a2d8bfc4369141525c437b8bf528262",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_unique",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "sack",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: The query \"sack\" was not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 18,
+          "cpu_seconds": 9.455604182000002,
+          "prompt_tokens": 86,
+          "wall_seconds": 2.7298489389999645
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Where is Anna's sack?",
+        "raw_plan": "Prior query=sack; hits=none; opened=none; answer=none; failed.\n\nQuery: Where is Anna's sack?",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 31,
+          "cpu_seconds": 10.373952422999992,
+          "prompt_tokens": 84,
+          "wall_seconds": 3.223642197999993
+        }
+      }
+    },
+    "id": "41e1a3b360b6944f170e3f78354bd8e2bdace590e32942cada876e0140bc0485",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "familiar_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [
+          {
+            "id": "A",
+            "item": "kite",
+            "owner": "Ben"
+          },
+          {
+            "id": "C",
+            "item": "kite",
+            "owner": "Sam"
+          }
+        ],
+        "invalid_format": true,
+        "model_calls": 2,
+        "opened": {
+          "id": "A",
+          "item": "kite",
+          "owner": "Ben",
+          "shelf": "pink"
+        },
+        "opens": 1,
+        "query": "kite",
+        "raw_plan": null,
+        "requested_id": "A",
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": true,
+        "usage": {
+          "completion_tokens": 13,
+          "cpu_seconds": 12.718975082999918,
+          "prompt_tokens": 124,
+          "wall_seconds": 3.4467697789999647
+        }
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": true,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "",
+        "raw_plan": "Failed attempt: Sam's kite is not found in the local catalog.",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 15,
+          "cpu_seconds": 10.187752765999903,
+          "prompt_tokens": 96,
+          "wall_seconds": 2.889059316999976
+        }
+      }
+    },
+    "id": "2e3c8cdedcae690b955edf675407ab80370fa6996038e7c701c4e43c6ed89280",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "reflection"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  },
+  {
+    "cell": "alias_shared",
+    "executed": {
+      "first": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 0,
+        "opened": null,
+        "opens": 0,
+        "query": "ship",
+        "raw_plan": null,
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {}
+      },
+      "reflection": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "Where is Ella's ship?",
+        "raw_plan": "QUERY: Where is Ella's ship?\nCatalog terms: shelf, location, find, answer, failed",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 24,
+          "cpu_seconds": 9.932020716000011,
+          "prompt_tokens": 85,
+          "wall_seconds": 3.004225018999989
+        }
+      },
+      "repair": {
+        "answer": null,
+        "hits": [],
+        "invalid_format": false,
+        "model_calls": 1,
+        "opened": null,
+        "opens": 0,
+        "query": "ship; hits=none; opened=none; answer=none; failed.",
+        "raw_plan": "QUERY: ship; hits=none; opened=none; answer=none; failed.\n\nTo fix the failed search, you can try the following:\n\n1. Use the correct term: Instead of searching for \"ship\",",
+        "requested_id": null,
+        "searches": 1,
+        "success": false,
+        "target_opened": false,
+        "target_returned": false,
+        "usage": {
+          "completion_tokens": 48,
+          "cpu_seconds": 11.664093415000025,
+          "prompt_tokens": 83,
+          "wall_seconds": 3.90933060399999
+        }
+      }
+    },
+    "id": "06a31af757a2205db63552689036371abfc45c5d7abb8baf566691cf9ebc6d5f",
+    "paths": {
+      "reflection": "reflection",
+      "repair": "repair"
+    },
+    "reference_success": true,
+    "success": {
+      "reflection": false,
+      "repair": false
+    }
+  }
+]
