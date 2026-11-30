@@ -1,0 +1,10 @@
+{
+  "commit": "9fcd921d3e564f8191c8c664433bb68e47bef13f1e8b26169db8b6e21a39170c",
+  "dev_pool_size": null,
+  "hidden_cases_per_draw": 160,
+  "protocol_digest": "1569635049369d22bc9399f279b1049fbc29f820689272ae100e7afa83e8b4dc",
+  "python": "3.12.14",
+  "study": "shift",
+  "units": "synthetic execution units",
+  "workload": "shift"
+}

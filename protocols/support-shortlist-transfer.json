@@ -1,0 +1,7 @@
+{
+  "status": "Specified after inspecting the original 96-case retrieval results, before scoring the additional categories",
+  "categories": ["card_arrival", "card_delivery_estimate", "get_physical_card", "order_physical_card", "getting_spare_card", "getting_virtual_card", "verify_my_identity", "unable_to_verify_identity", "why_verify_identity", "activate_my_card", "change_pin", "pin_blocked"],
+  "design": "Eight disjoint original test messages from each of these 12 previously unexamined categories, using the existing deterministic panel generator and code assignment. Fit new selectors using only in-scope original training data. Keep all selector, reader and scoring settings unchanged. Evaluate once on these 96. This is a category replication within the same public corpus.",
+  "primary": "Recall of the correct queue in the trained LinearSVC top two versus matched full-training BM25 top two; count paired recoveries and losses.",
+  "secondary": "Route accuracy from the first selector choice versus using the fixed small pretrained LM to rerank two candidates. Report directions, even if they differ from those on the original categories."
+}

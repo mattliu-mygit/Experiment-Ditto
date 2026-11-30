@@ -1,0 +1,10 @@
+{
+  "commit": "faa1f2f792658edbb5e4afdb1f2ed01a70146ab2c59ef13fe3f619561a182b04",
+  "dev_pool_size": null,
+  "hidden_cases_per_draw": 160,
+  "protocol_digest": "1569635049369d22bc9399f279b1049fbc29f820689272ae100e7afa83e8b4dc",
+  "python": "3.12.14",
+  "study": "aligned",
+  "units": "synthetic execution units",
+  "workload": "aligned"
+}

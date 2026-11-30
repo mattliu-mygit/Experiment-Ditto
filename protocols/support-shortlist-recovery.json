@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "status": "Exploratory follow-up. Both BANKING77 panels already have observed baseline outcomes. Methods fixed before computing these top-two and downstream results.",
+  "panels": ["primary", "remainder"],
+  "k": 2,
+  "primary_coverage": ["svm_all", "bm25_all"],
+  "original_comparison": ["svm_all", "bm25_two"],
+  "selectors": ["bm25_two", "svm_two", "bm25_all", "svm_all"],
+  "matched_supervision": "Use the same 24 example-label pairs or the same 1,940 pairs per method. BM25 concatenates the title and the allocated examples for each class and is indexed once. The unchanged word/character LinearSVC learns the mapping to those class labels.",
+  "reader_arms": ["all_records", "bm25_two", "svm_two", "bm25_all", "svm_all"],
+  "reader": "One frozen stories260K causal LM ranks visible queue cards by the log probability of the customer message given the title and the two original examples. Always copy the winning card's route code. No free-form output or learning of the reader.",
+  "context_template": "{title}. {first} {second}",
+  "tokenization": "NFKD to ASCII with unsupported symbols replaced by spaces. Encode each condition with BOS, and the question separately without BOS. This retains the tokenizer's word-initial space at the condition/question boundary. Preserve the first 128 condition tokens and first 80 question tokens.",
+  "max_condition_tokens": 128,
+  "max_question_tokens": 80,
+  "tie_break": "Break equal scores by card display order. The local LM independently scores every visible card afresh in every arm. Only tokenized inputs may be reused.",
+  "diagnostics": "For each panel record coverage, paired wins/losses, first-choice accuracy, correct final route, card forward passes, actual token positions, selection and reading time. Score all 479. Compare with directly taking the trained selector's own first choice. Report fixed-class stratified paired bootstrap intervals for primary coverage.",
+  "seed": 960113,
+  "bootstrap_draws": 4000
+}

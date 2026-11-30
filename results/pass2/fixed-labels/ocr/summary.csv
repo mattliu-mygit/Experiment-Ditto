@@ -1,0 +1,5 @@
+arm,development_draws,success,shortlist_losses,mean_shortlist_gap,work,labeled_cases,graded_pairs,restorations,mean_survivors
+full,40,0.8482421875,0,0.0,148.4,40.0,240.0,0,6.0
+first4,40,0.85,0,0.001171875,135.875,40.0,132.0,0,3.0
+first8,40,0.8494140625,0,0.001171875,138.275,40.0,144.0,0,3.0
+first16,40,0.85,0,0.0,142.875,40.0,168.0,0,3.0

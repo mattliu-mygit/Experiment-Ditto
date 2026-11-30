@@ -1,0 +1,176 @@
+{
+  "primary": {
+    "few_example_coverage": {
+      "difference_pp": 0,
+      "left": "svm_two",
+      "losses": 10,
+      "right": "bm25_two",
+      "stratified_bootstrap_95_pp": [
+        -8.333333333333332,
+        8.333333333333332
+      ],
+      "ties": 76,
+      "wins": 10
+    },
+    "lm_top_two_coverage": 32,
+    "matched_coverage": {
+      "difference_pp": 7.291666666666667,
+      "left": "svm_all",
+      "losses": 0,
+      "right": "bm25_all",
+      "stratified_bootstrap_95_pp": [
+        3.125,
+        12.5
+      ],
+      "ties": 89,
+      "wins": 7
+    },
+    "n": 96,
+    "original_coverage": {
+      "difference_pp": 43.75,
+      "left": "svm_all",
+      "losses": 0,
+      "right": "bm25_two",
+      "stratified_bootstrap_95_pp": [
+        34.375,
+        53.125
+      ],
+      "ties": 54,
+      "wins": 42
+    },
+    "policies": {
+      "all_records": {
+        "covered": 96,
+        "passes": 1152,
+        "positions": 152352,
+        "reader_correct": 16,
+        "reader_wall_s": 8.26267705600003,
+        "selector_wall_s": 0.0
+      },
+      "bm25_all": {
+        "covered": 89,
+        "first_correct": 78,
+        "passes": 192,
+        "positions": 26326,
+        "reader_correct": 49,
+        "reader_wall_s": 1.4588730829964334,
+        "selector_wall_s": 0.015491361997192143
+      },
+      "bm25_two": {
+        "covered": 54,
+        "first_correct": 38,
+        "passes": 192,
+        "positions": 26334,
+        "reader_correct": 34,
+        "reader_wall_s": 1.5407181859955017,
+        "selector_wall_s": 0.00992644999314507
+      },
+      "svm_all": {
+        "covered": 96,
+        "first_correct": 91,
+        "passes": 192,
+        "positions": 25479,
+        "reader_correct": 48,
+        "reader_wall_s": 1.4044464279904787,
+        "selector_wall_s": 0.17671681699357578
+      },
+      "svm_two": {
+        "covered": 54,
+        "first_correct": 41,
+        "passes": 192,
+        "positions": 24808,
+        "reader_correct": 30,
+        "reader_wall_s": 1.3803526559931925,
+        "selector_wall_s": 0.16697943600229337
+      }
+    },
+    "query_truncated": 10
+  },
+  "remainder": {
+    "few_example_coverage": {
+      "difference_pp": 0.26109660574412535,
+      "left": "svm_two",
+      "losses": 42,
+      "right": "bm25_two",
+      "stratified_bootstrap_95_pp": [
+        -3.91644908616188,
+        4.699738903394255
+      ],
+      "ties": 298,
+      "wins": 43
+    },
+    "lm_top_two_coverage": 128,
+    "matched_coverage": {
+      "difference_pp": 0,
+      "left": "svm_all",
+      "losses": 11,
+      "right": "bm25_all",
+      "stratified_bootstrap_95_pp": [
+        -2.3498694516971277,
+        2.3498694516971277
+      ],
+      "ties": 361,
+      "wins": 11
+    },
+    "n": 383,
+    "original_coverage": {
+      "difference_pp": 33.15926892950392,
+      "left": "svm_all",
+      "losses": 6,
+      "right": "bm25_two",
+      "stratified_bootstrap_95_pp": [
+        28.198433420365536,
+        38.1201044386423
+      ],
+      "ties": 244,
+      "wins": 133
+    },
+    "policies": {
+      "all_records": {
+        "covered": 383,
+        "passes": 4596,
+        "positions": 602687,
+        "reader_correct": 81,
+        "reader_wall_s": 28.965969050996137,
+        "selector_wall_s": 0.0
+      },
+      "bm25_all": {
+        "covered": 369,
+        "first_correct": 328,
+        "passes": 766,
+        "positions": 104188,
+        "reader_correct": 203,
+        "reader_wall_s": 5.032951609015072,
+        "selector_wall_s": 0.05277924101574172
+      },
+      "bm25_two": {
+        "covered": 242,
+        "first_correct": 171,
+        "passes": 766,
+        "positions": 103611,
+        "reader_correct": 144,
+        "reader_wall_s": 5.08845371600728,
+        "selector_wall_s": 0.03775763798512344
+      },
+      "svm_all": {
+        "covered": 369,
+        "first_correct": 356,
+        "passes": 766,
+        "positions": 100391,
+        "reader_correct": 213,
+        "reader_wall_s": 4.902328415986631,
+        "selector_wall_s": 0.6014351669782627
+      },
+      "svm_two": {
+        "covered": 243,
+        "first_correct": 184,
+        "passes": 766,
+        "positions": 99001,
+        "reader_correct": 149,
+        "reader_wall_s": 4.84136355098417,
+        "selector_wall_s": 0.5791998370132205
+      }
+    },
+    "query_truncated": 30
+  }
+}

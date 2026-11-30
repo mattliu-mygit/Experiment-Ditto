@@ -1,0 +1,20 @@
+{
+  "purpose": "Availability-driven alternate agent-level replay. The earlier tau-replay.json is an unexecuted original text-study plan. Four-trial text archives exceeded the available transfer path. This plan uses the compact voice scoreboard and was fixed before computing success or selection outcomes.",
+  "source": "sierra-research/tau2-bench",
+  "revision": "768f3d8fe8528b4f32a5096f9ed008ae50f48ead",
+  "frame_revision": "regional-release-data-v16",
+  "evidence": "historical-voice-v2-2026-10-02",
+  "primary_language": "en",
+  "languages": ["en","es","pt","hi","zh","ko"],
+  "domains": ["airline","retail","telecom"],
+  "primary_menu": "All three standardized submissions tagged with the same frozen October 2 evidence cohort and frame at the pinned revision. Other submitting protocols excluded.",
+  "budget": 40, "primary_screen": 8, "sensitivity": [4,16],
+  "seeds": [301,302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320],
+  "folds": 5,
+  "design": "Each domain has 50 canonical tasks. For each repeat split those IDs into five folds. English is primary: rank all three agents on the first eight training tasks, retain two and choose on 32 fresh tasks. Baseline ranks all three on all 40. Evaluate the selected agents on the ten disjoint task IDs; rotate until all 50 have been scored. As secondary transfer, score the frozen English-selected choices on matching held-out IDs in the five other languages. No translated version of a training task can enter that fold's scorecard.",
+  "controls": ["full","first4","first8","first16","random32"],
+  "errors": "For end-to-end completed task success, error/unscored counts as failure. Validate upstream statuses. Also compare frozen winners on test task cells scored for every agent and disclose missingness.",
+  "resources": "Only charged unit is a historical episode evaluated. Source submission has no per-episode bill. Do not infer proportional dollar, token or latency savings.",
+  "decision": "Use -1 percentage point as exploratory tolerable loss. Report paired descriptive 95% intervals for accuracy; 20% fewer search episodes is an episode-work threshold. A dollar-saving gate remains unevaluable.",
+  "uncertainty": "For fixed fold choices, paired crossed bootstrap of schedules and canonical task IDs. Same canonical ID across languages is a single cluster. Repeated schedules do not create new benchmark cases."
+}

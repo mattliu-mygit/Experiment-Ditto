@@ -1,0 +1,22 @@
+{
+  "assets_sha256": {
+    "qat_int4.npz": "13f9c67ade64d9c8ec9836b736575fa95d4ea486fc71875977084a2515a8dccf",
+    "tok512.bin": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312"
+  },
+  "cases_sha256": "be4face9ea7361eea2a2d6365b0580c3ddbc9dc34a66bd993a117ac43887df87",
+  "code_sha256": {
+    "story_model.py": "0d915152413ac298c94dd063322b030702bd28bcb54a2fb0260fb45809bb9e61",
+    "story_probe.py": "99479f754cbb9fc6808cd41300f92fc8be0bb76cc8f809328d18c31b096719cf"
+  },
+  "external_inference_calls": 0,
+  "external_inference_usd": 0,
+  "forward_passes": 1536,
+  "local_infrastructure_usd": null,
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "prediction_sha256": "13cd1c143fd9c7e0c913f12cac4a571a270ba72df214395f0d3f2c811f88b376",
+  "process_cpu_seconds_inference_loop": 3.557073525,
+  "protocol_sha256": "b7271585dfc351aff97f9639e9a8e50f5c2ffbb9b9bcebb4de4de9228d59d3fa",
+  "python": "3.12.14",
+  "wall_seconds_inference_loop": 3.5573215929998696
+}

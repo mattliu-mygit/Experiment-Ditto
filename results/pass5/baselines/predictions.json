@@ -1,0 +1,1634 @@
+[
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D03",
+      "D01"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D03",
+    "id": "test-2215",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D03",
+      "D01"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D05",
+    "id": "test-1561",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "card_payment_not_recognised",
+    "bm25_top2": [
+      "D10",
+      "D01"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D10",
+    "id": "test-1118",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D06",
+      "D08"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D08",
+    "id": "test-1878",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D12",
+      "D09"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D04",
+    "id": "test-1813",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D06",
+      "D04"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D06",
+    "id": "test-1743",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D06",
+      "D03"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D06",
+    "id": "test-802",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D07",
+      "D12"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D04",
+    "id": "test-1594",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D12",
+      "D04"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D08",
+    "id": "test-1116",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": false,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D07",
+      "D05"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D05",
+    "id": "test-1804",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D12",
+      "D11"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D12",
+    "id": "test-1872",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_transfer"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D11",
+      "D08"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D08",
+    "id": "test-2226",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D12",
+      "D01"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D12",
+    "id": "test-1850",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D06",
+      "D09"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D06",
+    "id": "test-806",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D02",
+      "D04"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D04",
+    "id": "test-1723",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D01",
+      "D08"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D07",
+    "id": "test-841",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_transfer"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D01",
+      "D07"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D12",
+    "id": "test-840",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D08",
+      "D07"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D09",
+    "id": "test-2206",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D08",
+      "D10"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D12",
+    "id": "test-2731",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D12",
+      "D03"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D12",
+    "id": "test-1620",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D01",
+      "D09"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D09",
+    "id": "test-210",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "card_payment_not_recognised",
+    "bm25_top2": [
+      "D02",
+      "D07"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D02",
+    "id": "test-1117",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D11",
+      "D07"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D10",
+    "id": "test-1114",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": false,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_fee_charged"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D07",
+      "D10"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D04",
+    "id": "test-2221",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D02",
+      "D11"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D02",
+    "id": "test-1802",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D03",
+      "D06"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D10",
+    "id": "test-1572",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D05",
+      "D06"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D09",
+    "id": "test-235",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": false,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D03",
+      "D10"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D03",
+    "id": "test-1629",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D04",
+      "D06"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D04",
+    "id": "test-834",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "card_payment_not_recognised",
+    "bm25_top2": [
+      "D02",
+      "D09"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D04",
+    "id": "test-1109",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D03",
+      "D08"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D03",
+    "id": "test-1873",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D01",
+      "D04"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D01",
+    "id": "test-1810",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D10",
+      "D03"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D10",
+    "id": "test-2234",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "transfer_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D08",
+      "D09"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D09",
+    "id": "test-1829",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D09",
+      "D02"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D11",
+    "id": "test-858",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D04",
+      "D06"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D04",
+    "id": "test-2894",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D06",
+      "D05"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D04",
+    "id": "test-1842",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D11",
+      "D01"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D03",
+    "id": "test-1729",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D10",
+      "D03"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D07",
+    "id": "test-816",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D11",
+      "D10"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D11",
+    "id": "test-239",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D05",
+      "D09"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D05",
+    "id": "test-1874",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_transfer"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D12",
+      "D09"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D09",
+    "id": "test-207",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D05",
+      "D03"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D05",
+    "id": "test-1816",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D09",
+      "D01"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D09",
+    "id": "test-2897",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D03",
+      "D08"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D03",
+    "id": "test-1741",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D01",
+      "D05"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D05",
+    "id": "test-1814",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D03",
+      "D07"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D03",
+    "id": "test-206",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D08",
+      "D01"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D09",
+    "id": "test-2728",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D12",
+      "D01"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D12",
+    "id": "test-2756",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "card_payment_not_recognised",
+    "bm25_top2": [
+      "D10",
+      "D01"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D10",
+    "id": "test-1101",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D11",
+      "D10"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D06",
+    "id": "test-2747",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D02",
+      "D08"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D08",
+    "id": "test-2724",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D06",
+      "D03"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D10",
+    "id": "test-2727",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D11",
+      "D02"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D02",
+    "id": "test-2722",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D03",
+      "D06"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D06",
+    "id": "test-1597",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_not_recognised",
+    "bm25_top2": [
+      "D03",
+      "D06"
+    ],
+    "category": "cash_withdrawal_not_recognised",
+    "gold_id": "D03",
+    "id": "test-2730",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "card_payment_not_recognised",
+    "bm25_top2": [
+      "D12",
+      "D04"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D12",
+    "id": "test-1082",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D05",
+      "D10"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D01",
+    "id": "test-1575",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D09",
+      "D08"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D09",
+    "id": "test-1744",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D01",
+      "D02"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D02",
+    "id": "test-1607",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D05",
+      "D04"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D11",
+    "id": "test-204",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "declined_card_payment",
+    "bm25_top2": [
+      "D10",
+      "D08"
+    ],
+    "category": "declined_card_payment",
+    "gold_id": "D09",
+    "id": "test-1811",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D09",
+      "D11"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D08",
+    "id": "test-844",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D11",
+      "D12"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D08",
+    "id": "test-2220",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D02",
+      "D04"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D04",
+    "id": "test-1606",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D04",
+      "D01"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D12",
+    "id": "test-1568",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_not_recognised"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D08",
+      "D01"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D08",
+    "id": "test-852",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D12",
+      "D05"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D01",
+    "id": "test-2882",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "pending_transfer",
+    "bm25_top2": [
+      "D06",
+      "D03"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D12",
+    "id": "test-1864",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D05",
+      "D03"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D11",
+    "id": "test-2203",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D06",
+      "D07"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D06",
+    "id": "test-837",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D05",
+      "D06"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D10",
+    "id": "test-1733",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_card_payment"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D09",
+      "D07"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D09",
+    "id": "test-811",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "card_payment_not_recognised",
+    "bm25_top2": [
+      "D03",
+      "D06"
+    ],
+    "category": "card_payment_not_recognised",
+    "gold_id": "D03",
+    "id": "test-1095",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D11",
+      "D01"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D11",
+    "id": "test-842",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "transfer_not_received_by_recipient"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D12",
+      "D02"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D05",
+    "id": "test-818",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D10",
+      "D12"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D05",
+    "id": "test-1625",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_not_recognised"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D08",
+      "D09"
+    ],
+    "category": "transfer_fee_charged",
+    "gold_id": "D12",
+    "id": "test-2233",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D02",
+      "D08"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D02",
+    "id": "test-1598",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D01",
+      "D07"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D08",
+    "id": "test-2880",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "card_payment_fee_charged",
+    "bm25_top2": [
+      "D10",
+      "D01"
+    ],
+    "category": "card_payment_fee_charged",
+    "gold_id": "D10",
+    "id": "test-838",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D03",
+      "D11"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D11",
+    "id": "test-2901",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D01",
+      "D05"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D01",
+    "id": "test-216",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D06",
+      "D02"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D06",
+    "id": "test-1616",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "transfer_not_received_by_recipient",
+    "bm25_top2": [
+      "D09",
+      "D06"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D12",
+    "id": "test-853",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_transfer"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D10",
+      "D04"
+    ],
+    "category": "pending_transfer",
+    "gold_id": "D02",
+    "id": "test-1866",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": false,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D05",
+      "D09"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D05",
+    "id": "test-1613",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "pending_card_payment"
+  },
+  {
+    "all_training_prediction": "pending_card_payment",
+    "bm25_top2": [
+      "D05",
+      "D01"
+    ],
+    "category": "pending_card_payment",
+    "gold_id": "D04",
+    "id": "test-1626",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_transfer"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D07",
+      "D02"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D02",
+    "id": "test-2918",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D01",
+      "D06"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D01",
+    "id": "test-2887",
+    "scores": {
+      "bm25_top1": true,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "cash_withdrawal_charge"
+  },
+  {
+    "all_training_prediction": "transfer_fee_charged",
+    "bm25_top2": [
+      "D10",
+      "D12"
+    ],
+    "category": "transfer_not_received_by_recipient",
+    "gold_id": "D12",
+    "id": "test-873",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": true,
+      "supervised_all_training": false,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_transfer"
+  },
+  {
+    "all_training_prediction": "pending_cash_withdrawal",
+    "bm25_top2": [
+      "D05",
+      "D09"
+    ],
+    "category": "pending_cash_withdrawal",
+    "gold_id": "D07",
+    "id": "test-238",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "declined_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "cash_withdrawal_charge",
+    "bm25_top2": [
+      "D03",
+      "D07"
+    ],
+    "category": "cash_withdrawal_charge",
+    "gold_id": "D04",
+    "id": "test-2917",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "transfer_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_cash_withdrawal",
+    "bm25_top2": [
+      "D06",
+      "D03"
+    ],
+    "category": "declined_cash_withdrawal",
+    "gold_id": "D09",
+    "id": "test-1596",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "pending_cash_withdrawal"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D11",
+      "D01"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D04",
+    "id": "test-1722",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": false
+    },
+    "two_example_prediction": "card_payment_fee_charged"
+  },
+  {
+    "all_training_prediction": "declined_transfer",
+    "bm25_top2": [
+      "D04",
+      "D02"
+    ],
+    "category": "declined_transfer",
+    "gold_id": "D03",
+    "id": "test-1747",
+    "scores": {
+      "bm25_top1": false,
+      "bm25_top2_coverage": false,
+      "supervised_all_training": true,
+      "supervised_two_examples": true
+    },
+    "two_example_prediction": "declined_transfer"
+  }
+]

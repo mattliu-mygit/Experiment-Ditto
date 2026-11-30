@@ -1,0 +1,80 @@
+{
+  "ledgers": {
+    "kitchen_and_dining/classifier_then_tiny_lm": {
+      "calibration_first": {
+        "calls": 300,
+        "cpu_s": 0.2928081620000089,
+        "forward_passes": 0,
+        "svm": 300,
+        "token_positions": 0,
+        "wall_s": 0.29284992201610294
+      },
+      "calibration_second": {
+        "calls": 300,
+        "cpu_s": 2.658230469999994,
+        "forward_passes": 600,
+        "tiny_lm": 300,
+        "token_positions": 55505,
+        "wall_s": 2.6603480099893204
+      }
+    },
+    "kitchen_and_dining/keyword_then_classifier": {
+      "calibration_first": {
+        "bm25": 300,
+        "calls": 300,
+        "cpu_s": 0.0287385639999993,
+        "forward_passes": 0,
+        "token_positions": 0,
+        "wall_s": 0.028722900002321694
+      },
+      "calibration_second": {
+        "calls": 300,
+        "cpu_s": 0.33671617000000476,
+        "forward_passes": 0,
+        "svm": 300,
+        "token_positions": 0,
+        "wall_s": 0.336272643015036
+      }
+    },
+    "travel/classifier_then_tiny_lm": {
+      "calibration_first": {
+        "calls": 300,
+        "cpu_s": 0.2956992739999895,
+        "forward_passes": 0,
+        "svm": 300,
+        "token_positions": 0,
+        "wall_s": 0.2954544399926817
+      },
+      "calibration_second": {
+        "calls": 300,
+        "cpu_s": 2.848723002000004,
+        "forward_passes": 600,
+        "tiny_lm": 300,
+        "token_positions": 58723,
+        "wall_s": 2.85122416498416
+      }
+    },
+    "travel/keyword_then_classifier": {
+      "calibration_first": {
+        "bm25": 300,
+        "calls": 300,
+        "cpu_s": 0.031363770999998764,
+        "forward_passes": 0,
+        "token_positions": 0,
+        "wall_s": 0.03132402301707771
+      },
+      "calibration_second": {
+        "calls": 300,
+        "cpu_s": 0.3565663020000034,
+        "forward_passes": 0,
+        "svm": 300,
+        "token_positions": 0,
+        "wall_s": 0.3565689260030922
+      }
+    }
+  },
+  "setup": {
+    "cpu_s": 0.47231748399999995,
+    "wall_s": 0.4728895669995836
+  }
+}

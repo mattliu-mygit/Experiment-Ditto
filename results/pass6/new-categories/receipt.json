@@ -1,0 +1,32 @@
+{
+  "build_wall_s": {
+    "bm25_all": 0.0025548120011080755,
+    "bm25_two": 0.0003565280003385851,
+    "svm_all": 0.1378626269997767,
+    "svm_two": 0.0600423520008917
+  },
+  "card_examples": 24,
+  "checkpoint_hashes": {
+    "qat_int4.npz": "13f9c67ade64d9c8ec9836b736575fa95d4ea486fc71875977084a2515a8dccf",
+    "tok512.bin": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312"
+  },
+  "code_sha256": "b0eba1d2a00f34ce5d3251572b79a13adcce74f6a77180984d8c2c3ac030e7a5",
+  "cpu_s_evaluation_and_summary": 9.340971526,
+  "instruction_model_calls": 0,
+  "local_infrastructure_usd": null,
+  "numpy": "2.3.5",
+  "paid_inference_usd": 0,
+  "panel_sha256": {
+    "transfer": "8b5700d658832f63e633ad4c716592e0733e6b5edbd80e4dbb0876360357c39c"
+  },
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "spec_sha256": "53a19a669955c47c9af91052011b46ca7ed453006c7a6cb87a550b95c31ec99a",
+  "tiny_lm_forward_passes": 1920,
+  "training_rows": 1439,
+  "transfer_protocol_sha256": "de431ae59272c5766753068685581b204734d6a93ab96c745ba283252e4a84eb",
+  "truncated_card_titles": [
+    "change pin"
+  ],
+  "wall_s_evaluation_and_summary": 9.34241686599853
+}

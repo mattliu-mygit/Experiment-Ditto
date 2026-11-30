@@ -1,0 +1,89 @@
+{
+  "transfer": {
+    "few_example_coverage": {
+      "difference_pp": 12.5,
+      "left": "svm_two",
+      "losses": 3,
+      "right": "bm25_two",
+      "stratified_bootstrap_95_pp": [
+        5.208333333333334,
+        19.791666666666664
+      ],
+      "ties": 78,
+      "wins": 15
+    },
+    "lm_top_two_coverage": 47,
+    "matched_coverage": {
+      "difference_pp": 3.125,
+      "left": "svm_all",
+      "losses": 0,
+      "right": "bm25_all",
+      "stratified_bootstrap_95_pp": [
+        0,
+        6.25
+      ],
+      "ties": 93,
+      "wins": 3
+    },
+    "n": 96,
+    "original_coverage": {
+      "difference_pp": 33.33333333333333,
+      "left": "svm_all",
+      "losses": 1,
+      "right": "bm25_two",
+      "stratified_bootstrap_95_pp": [
+        25.0,
+        41.66666666666667
+      ],
+      "ties": 62,
+      "wins": 33
+    },
+    "policies": {
+      "all_records": {
+        "covered": 96,
+        "passes": 1152,
+        "positions": 101616,
+        "reader_correct": 32,
+        "reader_wall_s": 5.182000227996468,
+        "selector_wall_s": 0.0
+      },
+      "bm25_all": {
+        "covered": 91,
+        "first_correct": 80,
+        "passes": 192,
+        "positions": 16957,
+        "reader_correct": 62,
+        "reader_wall_s": 0.8423994689965184,
+        "selector_wall_s": 0.009838387006311677
+      },
+      "bm25_two": {
+        "covered": 62,
+        "first_correct": 43,
+        "passes": 192,
+        "positions": 17659,
+        "reader_correct": 40,
+        "reader_wall_s": 0.8862861069901555,
+        "selector_wall_s": 0.008904459999030223
+      },
+      "svm_all": {
+        "covered": 94,
+        "first_correct": 89,
+        "passes": 192,
+        "positions": 16759,
+        "reader_correct": 55,
+        "reader_wall_s": 0.8657041049918917,
+        "selector_wall_s": 0.1525219840077625
+      },
+      "svm_two": {
+        "covered": 74,
+        "first_correct": 55,
+        "passes": 192,
+        "positions": 17793,
+        "reader_correct": 48,
+        "reader_wall_s": 0.9097252860046865,
+        "selector_wall_s": 0.14578442500896927
+      }
+    },
+    "query_truncated": 0
+  }
+}

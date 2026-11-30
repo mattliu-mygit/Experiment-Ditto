@@ -1,0 +1,14 @@
+{
+  "source": "sierra-research/tau2-bench",
+  "revision": "768f3d8fe8528b4f32a5096f9ed008ae50f48ead",
+  "directory": "data/tau2/results/final/",
+  "domains": ["airline", "retail", "telecom"],
+  "models": ["claude-3-7-sonnet-20250219", "gpt-4.1-2025-04-14", "gpt-4.1-mini-2025-04-14", "o4-mini-2025-04-16"],
+  "include": "Original published four-trial standard runs; base or default as labeled. Match task definitions, environment and user settings; flag metadata differences. No oracle modes or alternative users.",
+  "budget": 40, "primary_screen": 8, "sensitivity": [4,16],
+  "seeds": [301,302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320],
+  "folds": 5, "material_shortlist_gap": 0.03,
+  "protocol": "Per domain, random fivefold grouped splits by task ID, repeated over 20 seeds. For each training panel draw 40 distinct task IDs and one of the four archived trials per task, common to all policies. Full evaluates all models on all 40. Screen scores all four on first N, retains top two and ranks them on remaining independent tasks. Random-shortlist baseline uses two random models on the same final 32. Fixed random tie order per fold. Evaluate frozen winner on all four archived trials of each held-out task. Primary estimand equally weights tasks, then repeats. Cost is sum of recorded agent+user costs for accessed discovery runs, plus separate mean per held-out episode of selected model. Missing costs never count as zero.",
+  "decision": "Provisional promotion rule for replacing full selection: lower endpoint of the descriptive paired interval for success difference above -1 percentage point and at least 20% lower historical discovery cost in each domain. Report winner serving cost separately. This is a decision aid; repeated-fold bootstrap does not prove formal noninferiority.",
+  "uncertainty": "Crossed bootstrap over split schedules and held-out task IDs, conditional on archived runs and fitted choices. Describe per-domain intervals; do not pool repeated folds as independent deployments."
+}

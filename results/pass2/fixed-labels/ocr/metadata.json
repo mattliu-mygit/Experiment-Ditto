@@ -1,0 +1,17 @@
+{
+  "calls": 474,
+  "commit": "b6f218d886a553124a37cc0b886927dfded1e863b2a3546d64476efb67aaeeec",
+  "engine": "tesseract 5.5.0",
+  "english_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "fonts": {
+    "dejavu/DejaVuSans.ttf": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "dejavu/DejaVuSansMono.ttf": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+    "liberation/LiberationMono-Regular.ttf": "5883330d94debd992952cd8f0571b225f478c2d797d3f36c7521b0a5c9bde0f2",
+    "liberation/LiberationSerif-Regular.ttf": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4",
+    "open-sans/OpenSans-Regular.ttf": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee"
+  },
+  "hidden_n": 128,
+  "ocr_wall_seconds": 48.927379674998065,
+  "pillow": "13.0.0",
+  "units": "unique OCR invocations per case"
+}

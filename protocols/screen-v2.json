@@ -1,0 +1,14 @@
+{
+  "version": "2.0",
+  "decision": "No retuning on scorecard outcomes. Evaluate listed arms once on locked audits and data. Candidate costs use unique deterministic operations per case within a policy.",
+  "seeds": [101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140],
+  "arms": ["full", "proxy", "historic", "mini8", "check4", "check8", "check16", "rescue8"],
+  "simulations": ["aligned","late_recovery","shift","null"],
+  "calibration_n": 32, "proxy_n": 16, "gate_n": 40,
+  "audit_gap": 0.10, "rank_floor": 0.65, "material_loss": 0.03,
+  "ocr_dev": 112, "ocr_hidden": 80, "digits_train": 850, "digits_dev": 450, "simulation_hidden": 160,
+  "ocr": {"retry_confidence": 85, "stock_policy": "native-line/plain", "score": "exact text after case folding and collapsing whitespace; preserve punctuation"},
+  "digits": {"retry_margin": 0.38, "neighbors": 5, "stock_policy": "fine-1/plain"},
+  "primary": "For each arm report hidden selected success, hidden best-shortlist deficit >= 3pp, and metered discovery work versus full. Emphasize check8 versus proxy, full and mini8. Audit sizes 4/16 and one-slot rescue are sensitivity analyses.",
+  "uncertainty": "Paired bootstrap over independent simulation worlds; crossed resampling of development draws and hidden cases for fixed-corpus winner-accuracy differences. Loss frequencies are descriptive on the fixed real panels."
+}

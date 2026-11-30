@@ -1,0 +1,39 @@
+{
+  "seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420
+  ],
+  "decision": "Exploratory follow-up after observing the first voice results; reuse the same archive. No new agent episodes.",
+  "target": [
+    "es",
+    "pt",
+    "hi",
+    "zh",
+    "ko"
+  ],
+  "arms": [
+    "en_full",
+    "en_first8",
+    "mix_full",
+    "mix_first8"
+  ],
+  "method": "Same 40 training IDs and 10 grouped holdouts in each paired fold. Use one language per training ID. Balance target languages separately in the 8-case screen and 32-case gate. Both mixed-language policies use the same assignments. Evaluate winners on five equally weighted target languages for held-out task IDs. Compare en and mix at fixed search effort; compare mix first8 to mix full."
+}

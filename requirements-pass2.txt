@@ -1,0 +1,4 @@
+# Only for collecting fresh local workload measurements. Offline replay uses the standard library.
+numpy==2.3.5
+scikit-learn==1.8.0
+Pillow==13.0.0

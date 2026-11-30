@@ -1,0 +1,78 @@
+{
+  "gates": {
+    "kitchen_and_dining/classifier_then_tiny_lm": {
+      "adaptive": {
+        "calls": 16,
+        "net": 1,
+        "threshold": 0.12416268688240151
+      },
+      "quarter": {
+        "calls": 75,
+        "net": -18,
+        "threshold": 0.9214628299773187
+      },
+      "validation_cases": 300
+    },
+    "kitchen_and_dining/keyword_then_classifier": {
+      "adaptive": {
+        "calls": 61,
+        "net": 16,
+        "threshold": 0.08211084903333525
+      },
+      "quarter": {
+        "calls": 75,
+        "net": 16,
+        "threshold": 0.09459249925324162
+      },
+      "validation_cases": 300
+    },
+    "travel/classifier_then_tiny_lm": {
+      "adaptive": {
+        "calls": 0,
+        "net": 0,
+        "threshold": null
+      },
+      "quarter": {
+        "calls": 75,
+        "net": -27,
+        "threshold": 1.237084980087976
+      },
+      "validation_cases": 300
+    },
+    "travel/keyword_then_classifier": {
+      "adaptive": {
+        "calls": 17,
+        "net": 4,
+        "threshold": 0.04027168688669331
+      },
+      "quarter": {
+        "calls": 75,
+        "net": 3,
+        "threshold": 0.24506762012050312
+      },
+      "validation_cases": 300
+    }
+  },
+  "identity": {
+    "implementation_sha256": {
+      "api.py": "09ad36f0fe3722eeb438558ca72b7742ae0589a7591f7f54d6bd4b186a557ed7",
+      "baselines.py": "9467925a4032518557daa1ff4daa73a86ecf202860e1d9f1c0f443e17a760f97",
+      "escalation.py": "61bc1855201f617c5298ab8b9eae95e18bc05de65c38d8535bd1116fa35f8e16",
+      "escalation_data.py": "a7e8830d34bfa2fafaa6a60a1cbfe1a9c12fc4cac8141dfb2fe7a5e24d8db175",
+      "panel.py": "b93d45ce00d0eac5fdba475493b21a773595eef94f99a44ca42cdf22810e7bc2",
+      "recovery.py": "b0eba1d2a00f34ce5d3251572b79a13adcce74f6a77180984d8c2c3ac030e7a5",
+      "story_model.py": "0d915152413ac298c94dd063322b030702bd28bcb54a2fb0260fb45809bb9e61"
+    },
+    "numpy": "2.3.5",
+    "python": "3.12.14",
+    "sklearn": "1.8.0",
+    "small_reader_protocol_sha256": "c4c77009070e7db6f437ee244de823b33525b6b763f473df6a36da190cd37a61",
+    "spec_sha256": "b9278733ba40df095221a64fd3441883dafa6987a8904b4c8f5ea171946c04bb",
+    "training_sha256": "ec02128f818c07c2ad9264c080b12e2e2b7d67f0346802611f50e8c1de9fab02",
+    "weights_sha256": {
+      "qat_int4.npz": "13f9c67ade64d9c8ec9836b736575fa95d4ea486fc71875977084a2515a8dccf",
+      "tok512.bin": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312"
+    }
+  },
+  "validation_sha256": "534e610da894b99eb9e03b67daed2a5886da1b16ea14b74020ec63a9e52e37d9"
+}

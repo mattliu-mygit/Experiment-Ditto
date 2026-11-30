@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "study": "When is it worth asking a second model to reroute a request?",
+  "scope": "New corpus for this project. All released in-scope English messages from the travel and kitchen_and_dining domains, each evaluated within its own 15-intent menu. Keep the official train, validation and test splits in that order; remove repeated normalized text keeping the first occurrence. Known domain; exclude out-of-scope requests.",
+  "source": "clinc/oos-eval@828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "source_sha256": {"data_full.json": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0", "domains.json": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a"},
+  "domains": ["travel", "kitchen_and_dining"],
+  "cascades": ["classifier_then_tiny_lm", "keyword_then_classifier"],
+  "first_and_second": "Both keyword and classifier use all in-domain training messages with their labels. For classifier-first, score its two leading candidates with the same frozen stories260K reader, card template and token limits as pass six; use two stable training examples per class. For keyword-first, the classifier can choose any of the 15 labels.",
+  "uncertainty": "Rank by top-minus-second decision score for the classifier. For BM25 divide the top-minus-second difference by the sum of the top two scores, assigning zero when both are zero. Break equal individual label scores alphabetically. Smaller gaps are more uncertain.",
+  "validation_call_fraction": 0.25,
+  "calibration": "Per domain and cascade, try every complete equal-margin group in increasing order up to 25 percent of validation cases. Include never escalating. Maximize correct labels, breaking ties in favor of fewer calls. Also lock the largest feasible threshold for the fixed-quarter sensitivity. Freeze before opening any test inputs. A test-time gate uses the absolute threshold; its realized call fraction can differ.",
+  "primary": "Within each domain and cascade the metric is the paired change in correct final intents for the frozen adaptive gate versus the first stage alone. Report fixed-class paired percentile bootstrap intervals with 4000 draws, conditional on this training set and gate.",
+  "controls": "First alone, always second, fixed-quarter uncertainty and expected uniform random escalation at the adaptive gate's observed test call count. The first is observed on every request. Always-second, fixed-quarter and random comparisons use post-freeze counterfactuals; report random as an expectation.",
+  "audit_rate": 0.10,
+  "audit": "Independently continue one in ten bypassed requests by a prespecified hash lottery. Audit outputs are withheld from the served answer. After all served answers are written and hashed, evaluate the second stage on every test request to quantify fixes and regressions among all bypassed cases.",
+  "metering": "Record actual CPU-model and lexical calls, neural forward passes, token positions, model wall time and process CPU seconds. Separate calibration, live serving, randomized audits and post-freeze diagnostics. External inference spend is zero and local hardware price is unknown.",
+  "seed": 7061783,
+  "bootstrap_draws": 4000
+}

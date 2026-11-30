@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "random",
+    "outcome",
+    "trace",
+    "shuffled"
+  ],
+  "design": {
+    "alpha": 0.05,
+    "audit_rate": 0.3,
+    "cache": true,
+    "calibration_n": 96,
+    "candidate_audit_n": 32,
+    "candidate_audit_rate": 0.3,
+    "component_n": 48,
+    "entrants": 4,
+    "gate_n": 64,
+    "hidden_n": 96,
+    "min_flagged": 16,
+    "min_rho": 0.65,
+    "pilot_n": 10,
+    "pool_n": 120,
+    "practical_delta": 0.03,
+    "reference_n": 160,
+    "repeats": 2,
+    "risk": 0.18,
+    "rungs": [
+      16,
+      28,
+      54
+    ],
+    "search_cap": 30000,
+    "target_mix": 0.5
+  },
+  "incumbent": "110",
+  "scenarios": [
+    "aligned",
+    "late_recovery"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "strategies": [
+    "guarded"
+  ]
+}

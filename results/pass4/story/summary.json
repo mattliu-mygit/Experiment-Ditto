@@ -1,0 +1,53 @@
+{
+  "arms": {
+    "all_records": {
+      "candidate_forward_passes": 384,
+      "cases": 96,
+      "correct": 28,
+      "keyed_lookups": 0,
+      "records_read": 384,
+      "token_positions": 22752
+    },
+    "keyed_lookup": {
+      "candidate_forward_passes": 384,
+      "cases": 96,
+      "correct": 48,
+      "keyed_lookups": 96,
+      "records_read": 96,
+      "token_positions": 10944
+    },
+    "no_records": {
+      "candidate_forward_passes": 384,
+      "cases": 96,
+      "correct": 24,
+      "keyed_lookups": 0,
+      "records_read": 0,
+      "token_positions": 7008
+    },
+    "wrong_lookup": {
+      "candidate_forward_passes": 384,
+      "cases": 96,
+      "correct": 10,
+      "keyed_lookups": 96,
+      "records_read": 96,
+      "token_positions": 10944
+    }
+  },
+  "cases": 96,
+  "control": {
+    "left": "keyed_lookup",
+    "losses": 1,
+    "paired_difference_pp": 39.583333333333336,
+    "right": "wrong_lookup",
+    "ties": 56,
+    "wins": 39
+  },
+  "primary": {
+    "left": "keyed_lookup",
+    "losses": 6,
+    "paired_difference_pp": 20.833333333333332,
+    "right": "all_records",
+    "ties": 64,
+    "wins": 26
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "by_class": {
+    "card_payment_fee_charged": {
+      "bm25_top1": 19,
+      "bm25_top2_coverage": 23,
+      "supervised_all_training": 28,
+      "supervised_two_examples": 14
+    },
+    "card_payment_not_recognised": {
+      "bm25_top1": 16,
+      "bm25_top2_coverage": 20,
+      "supervised_all_training": 32,
+      "supervised_two_examples": 13
+    },
+    "cash_withdrawal_charge": {
+      "bm25_top1": 12,
+      "bm25_top2_coverage": 21,
+      "supervised_all_training": 31,
+      "supervised_two_examples": 22
+    },
+    "cash_withdrawal_not_recognised": {
+      "bm25_top1": 11,
+      "bm25_top2_coverage": 13,
+      "supervised_all_training": 31,
+      "supervised_two_examples": 10
+    },
+    "declined_card_payment": {
+      "bm25_top1": 13,
+      "bm25_top2_coverage": 20,
+      "supervised_all_training": 31,
+      "supervised_two_examples": 22
+    },
+    "declined_cash_withdrawal": {
+      "bm25_top1": 17,
+      "bm25_top2_coverage": 23,
+      "supervised_all_training": 31,
+      "supervised_two_examples": 20
+    },
+    "declined_transfer": {
+      "bm25_top1": 15,
+      "bm25_top2_coverage": 20,
+      "supervised_all_training": 24,
+      "supervised_two_examples": 23
+    },
+    "pending_card_payment": {
+      "bm25_top1": 14,
+      "bm25_top2_coverage": 21,
+      "supervised_all_training": 30,
+      "supervised_two_examples": 20
+    },
+    "pending_cash_withdrawal": {
+      "bm25_top1": 14,
+      "bm25_top2_coverage": 22,
+      "supervised_all_training": 30,
+      "supervised_two_examples": 11
+    },
+    "pending_transfer": {
+      "bm25_top1": 11,
+      "bm25_top2_coverage": 22,
+      "supervised_all_training": 27,
+      "supervised_two_examples": 12
+    },
+    "transfer_fee_charged": {
+      "bm25_top1": 14,
+      "bm25_top2_coverage": 20,
+      "supervised_all_training": 31,
+      "supervised_two_examples": 5
+    },
+    "transfer_not_received_by_recipient": {
+      "bm25_top1": 15,
+      "bm25_top2_coverage": 17,
+      "supervised_all_training": 30,
+      "supervised_two_examples": 12
+    }
+  },
+  "cases": 383,
+  "counts": {
+    "bm25_top1": 171,
+    "bm25_top2_coverage": 242,
+    "supervised_all_training": 356,
+    "supervised_two_examples": 184
+  },
+  "expected_random_top2_coverage": 0.16666666666666666,
+  "full_training_size": 1940,
+  "panel_sha256": "eb4ae8f718e828d96b4b5b07ee8458c305d07164694e8c665e03d775c8464795",
+  "two_example_training_size": 24
+}

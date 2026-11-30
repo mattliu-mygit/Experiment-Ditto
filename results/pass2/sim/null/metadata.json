@@ -1,0 +1,10 @@
+{
+  "commit": "731826ebcf62913d95d4639df02e55f600bbde9e9d107a8a45031117d4a36ff7",
+  "dev_pool_size": null,
+  "hidden_cases_per_draw": 160,
+  "protocol_digest": "1569635049369d22bc9399f279b1049fbc29f820689272ae100e7afa83e8b4dc",
+  "python": "3.12.14",
+  "study": "null",
+  "units": "synthetic execution units",
+  "workload": "null"
+}

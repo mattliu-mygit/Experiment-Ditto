@@ -1,0 +1,6128 @@
+{
+  "assignments": {
+    "201": [
+      "digit/782",
+      "digit/1793",
+      "digit/988",
+      "digit/366",
+      "digit/1756",
+      "digit/632",
+      "digit/1516",
+      "digit/515",
+      "digit/193",
+      "digit/109",
+      "digit/1785",
+      "digit/683",
+      "digit/1522",
+      "digit/729",
+      "digit/679",
+      "digit/771",
+      "digit/102",
+      "digit/1195",
+      "digit/177",
+      "digit/376",
+      "digit/1038",
+      "digit/573",
+      "digit/410",
+      "digit/143",
+      "digit/923",
+      "digit/1773",
+      "digit/1449",
+      "digit/845",
+      "digit/1755",
+      "digit/159",
+      "digit/755",
+      "digit/616",
+      "digit/1672",
+      "digit/1573",
+      "digit/979",
+      "digit/217",
+      "digit/1551",
+      "digit/677",
+      "digit/1",
+      "digit/494"
+    ],
+    "202": [
+      "digit/1266",
+      "digit/120",
+      "digit/1011",
+      "digit/588",
+      "digit/50",
+      "digit/1569",
+      "digit/247",
+      "digit/988",
+      "digit/1076",
+      "digit/1416",
+      "digit/998",
+      "digit/773",
+      "digit/139",
+      "digit/1513",
+      "digit/979",
+      "digit/1700",
+      "digit/1403",
+      "digit/1190",
+      "digit/760",
+      "digit/683",
+      "digit/444",
+      "digit/903",
+      "digit/1723",
+      "digit/897",
+      "digit/1369",
+      "digit/689",
+      "digit/246",
+      "digit/1643",
+      "digit/1494",
+      "digit/642",
+      "digit/1646",
+      "digit/1756",
+      "digit/810",
+      "digit/1194",
+      "digit/939",
+      "digit/234",
+      "digit/1559",
+      "digit/475",
+      "digit/1777",
+      "digit/1249"
+    ],
+    "203": [
+      "digit/573",
+      "digit/1755",
+      "digit/1457",
+      "digit/1668",
+      "digit/773",
+      "digit/1510",
+      "digit/1058",
+      "digit/633",
+      "digit/191",
+      "digit/490",
+      "digit/1552",
+      "digit/1499",
+      "digit/192",
+      "digit/992",
+      "digit/1791",
+      "digit/486",
+      "digit/732",
+      "digit/1002",
+      "digit/1026",
+      "digit/232",
+      "digit/291",
+      "digit/1323",
+      "digit/755",
+      "digit/354",
+      "digit/1752",
+      "digit/412",
+      "digit/718",
+      "digit/1645",
+      "digit/1767",
+      "digit/895",
+      "digit/602",
+      "digit/1563",
+      "digit/1047",
+      "digit/519",
+      "digit/705",
+      "digit/336",
+      "digit/919",
+      "digit/480",
+      "digit/923",
+      "digit/637"
+    ],
+    "204": [
+      "digit/1406",
+      "digit/594",
+      "digit/969",
+      "digit/1026",
+      "digit/234",
+      "digit/924",
+      "digit/125",
+      "digit/152",
+      "digit/1645",
+      "digit/1416",
+      "digit/1049",
+      "digit/1329",
+      "digit/728",
+      "digit/1457",
+      "digit/329",
+      "digit/1656",
+      "digit/512",
+      "digit/240",
+      "digit/1249",
+      "digit/514",
+      "digit/438",
+      "digit/166",
+      "digit/1752",
+      "digit/376",
+      "digit/931",
+      "digit/485",
+      "digit/573",
+      "digit/173",
+      "digit/539",
+      "digit/73",
+      "digit/1280",
+      "digit/1322",
+      "digit/637",
+      "digit/216",
+      "digit/1203",
+      "digit/1241",
+      "digit/1699",
+      "digit/1553",
+      "digit/909",
+      "digit/1710"
+    ],
+    "205": [
+      "digit/1569",
+      "digit/1128",
+      "digit/1499",
+      "digit/480",
+      "digit/318",
+      "digit/438",
+      "digit/580",
+      "digit/1303",
+      "digit/655",
+      "digit/1143",
+      "digit/370",
+      "digit/243",
+      "digit/988",
+      "digit/1263",
+      "digit/52",
+      "digit/732",
+      "digit/374",
+      "digit/67",
+      "digit/981",
+      "digit/1210",
+      "digit/433",
+      "digit/482",
+      "digit/1407",
+      "digit/69",
+      "digit/736",
+      "digit/1412",
+      "digit/697",
+      "digit/628",
+      "digit/1191",
+      "digit/645",
+      "digit/872",
+      "digit/863",
+      "digit/632",
+      "digit/985",
+      "digit/1710",
+      "digit/490",
+      "digit/1038",
+      "digit/328",
+      "digit/624",
+      "digit/334"
+    ],
+    "206": [
+      "digit/1466",
+      "digit/1132",
+      "digit/872",
+      "digit/749",
+      "digit/139",
+      "digit/1358",
+      "digit/433",
+      "digit/862",
+      "digit/973",
+      "digit/666",
+      "digit/1629",
+      "digit/354",
+      "digit/247",
+      "digit/1672",
+      "digit/917",
+      "digit/1153",
+      "digit/53",
+      "digit/1097",
+      "digit/1222",
+      "digit/1592",
+      "digit/527",
+      "digit/1756",
+      "digit/191",
+      "digit/1715",
+      "digit/12",
+      "digit/588",
+      "digit/1542",
+      "digit/346",
+      "digit/108",
+      "digit/67",
+      "digit/482",
+      "digit/1606",
+      "digit/267",
+      "digit/845",
+      "digit/109",
+      "digit/396",
+      "digit/166",
+      "digit/481",
+      "digit/993",
+      "digit/841"
+    ],
+    "207": [
+      "digit/1365",
+      "digit/537",
+      "digit/72",
+      "digit/486",
+      "digit/736",
+      "digit/1228",
+      "digit/438",
+      "digit/602",
+      "digit/336",
+      "digit/1522",
+      "digit/1399",
+      "digit/1560",
+      "digit/596",
+      "digit/1553",
+      "digit/1406",
+      "digit/324",
+      "digit/1513",
+      "digit/700",
+      "digit/1784",
+      "digit/1584",
+      "digit/1699",
+      "digit/1551",
+      "digit/998",
+      "digit/1102",
+      "digit/659",
+      "digit/623",
+      "digit/1715",
+      "digit/773",
+      "digit/1494",
+      "digit/845",
+      "digit/1203",
+      "digit/782",
+      "digit/1620",
+      "digit/1191",
+      "digit/207",
+      "digit/1757",
+      "digit/1344",
+      "digit/1580",
+      "digit/1076",
+      "digit/625"
+    ],
+    "208": [
+      "digit/1059",
+      "digit/202",
+      "digit/366",
+      "digit/1365",
+      "digit/1560",
+      "digit/1784",
+      "digit/1417",
+      "digit/120",
+      "digit/1097",
+      "digit/31",
+      "digit/69",
+      "digit/1043",
+      "digit/1265",
+      "digit/324",
+      "digit/1582",
+      "digit/1190",
+      "digit/628",
+      "digit/1335",
+      "digit/1788",
+      "digit/56",
+      "digit/743",
+      "digit/78",
+      "digit/594",
+      "digit/379",
+      "digit/485",
+      "digit/1531",
+      "digit/128",
+      "digit/1047",
+      "digit/1625",
+      "digit/845",
+      "digit/1210",
+      "digit/1677",
+      "digit/636",
+      "digit/744",
+      "digit/373",
+      "digit/648",
+      "digit/1510",
+      "digit/1793",
+      "digit/334",
+      "digit/519"
+    ],
+    "209": [
+      "digit/917",
+      "digit/586",
+      "digit/1134",
+      "digit/1625",
+      "digit/1544",
+      "digit/1728",
+      "digit/749",
+      "digit/1499",
+      "digit/682",
+      "digit/370",
+      "digit/495",
+      "digit/1263",
+      "digit/152",
+      "digit/993",
+      "digit/205",
+      "digit/952",
+      "digit/53",
+      "digit/1380",
+      "digit/354",
+      "digit/1187",
+      "digit/1026",
+      "digit/67",
+      "digit/1233",
+      "digit/1646",
+      "digit/1113",
+      "digit/102",
+      "digit/207",
+      "digit/246",
+      "digit/289",
+      "digit/299",
+      "digit/1373",
+      "digit/52",
+      "digit/992",
+      "digit/1788",
+      "digit/1195",
+      "digit/624",
+      "digit/1793",
+      "digit/633",
+      "digit/466",
+      "digit/1015"
+    ],
+    "210": [
+      "digit/1449",
+      "digit/1076",
+      "digit/718",
+      "digit/1766",
+      "digit/929",
+      "digit/13",
+      "digit/1608",
+      "digit/1030",
+      "digit/1656",
+      "digit/1639",
+      "digit/760",
+      "digit/216",
+      "digit/993",
+      "digit/12",
+      "digit/659",
+      "digit/1509",
+      "digit/1706",
+      "digit/1645",
+      "digit/139",
+      "digit/396",
+      "digit/1015",
+      "digit/1671",
+      "digit/1587",
+      "digit/642",
+      "digit/1749",
+      "digit/183",
+      "digit/1551",
+      "digit/981",
+      "digit/1284",
+      "digit/72",
+      "digit/452",
+      "digit/776",
+      "digit/875",
+      "digit/324",
+      "digit/138",
+      "digit/332",
+      "digit/566",
+      "digit/1228",
+      "digit/99",
+      "digit/966"
+    ],
+    "211": [
+      "digit/743",
+      "digit/1303",
+      "digit/319",
+      "digit/949",
+      "digit/1399",
+      "digit/1329",
+      "digit/1788",
+      "digit/992",
+      "digit/36",
+      "digit/1233",
+      "digit/1162",
+      "digit/1387",
+      "digit/981",
+      "digit/573",
+      "digit/1767",
+      "digit/1646",
+      "digit/868",
+      "digit/107",
+      "digit/849",
+      "digit/636",
+      "digit/1662",
+      "digit/482",
+      "digit/1410",
+      "digit/1072",
+      "digit/1700",
+      "digit/640",
+      "digit/624",
+      "digit/820",
+      "digit/1723",
+      "digit/744",
+      "digit/78",
+      "digit/415",
+      "digit/13",
+      "digit/438",
+      "digit/974",
+      "digit/539",
+      "digit/1479",
+      "digit/200",
+      "digit/1525",
+      "digit/1516"
+    ],
+    "212": [
+      "digit/700",
+      "digit/374",
+      "digit/1266",
+      "digit/1",
+      "digit/78",
+      "digit/137",
+      "digit/240",
+      "digit/1191",
+      "digit/1383",
+      "digit/1563",
+      "digit/8",
+      "digit/67",
+      "digit/1228",
+      "digit/588",
+      "digit/490",
+      "digit/495",
+      "digit/1606",
+      "digit/1788",
+      "digit/587",
+      "digit/782",
+      "digit/1790",
+      "digit/773",
+      "digit/486",
+      "digit/655",
+      "digit/354",
+      "digit/518",
+      "digit/1603",
+      "digit/1322",
+      "digit/1499",
+      "digit/1581",
+      "digit/1402",
+      "digit/1406",
+      "digit/1365",
+      "digit/1194",
+      "digit/1596",
+      "digit/1117",
+      "digit/1553",
+      "digit/690",
+      "digit/1373",
+      "digit/1749"
+    ],
+    "213": [
+      "digit/845",
+      "digit/1755",
+      "digit/410",
+      "digit/125",
+      "digit/56",
+      "digit/1626",
+      "digit/1097",
+      "digit/1563",
+      "digit/72",
+      "digit/205",
+      "digit/1743",
+      "digit/1700",
+      "digit/863",
+      "digit/1344",
+      "digit/1222",
+      "digit/602",
+      "digit/140",
+      "digit/539",
+      "digit/1112",
+      "digit/1332",
+      "digit/931",
+      "digit/966",
+      "digit/784",
+      "digit/1144",
+      "digit/336",
+      "digit/334",
+      "digit/14",
+      "digit/497",
+      "digit/1710",
+      "digit/1417",
+      "digit/1620",
+      "digit/143",
+      "digit/1026",
+      "digit/132",
+      "digit/909",
+      "digit/332",
+      "digit/628",
+      "digit/329",
+      "digit/103",
+      "digit/830"
+    ],
+    "214": [
+      "digit/1280",
+      "digit/56",
+      "digit/628",
+      "digit/1677",
+      "digit/22",
+      "digit/170",
+      "digit/1563",
+      "digit/550",
+      "digit/332",
+      "digit/1197",
+      "digit/964",
+      "digit/1499",
+      "digit/1755",
+      "digit/1314",
+      "digit/1038",
+      "digit/666",
+      "digit/1393",
+      "digit/931",
+      "digit/1481",
+      "digit/1387",
+      "digit/205",
+      "digit/1722",
+      "digit/585",
+      "digit/973",
+      "digit/923",
+      "digit/764",
+      "digit/736",
+      "digit/700",
+      "digit/820",
+      "digit/1358",
+      "digit/1552",
+      "digit/200",
+      "digit/475",
+      "digit/1195",
+      "digit/1043",
+      "digit/587",
+      "digit/794",
+      "digit/137",
+      "digit/1551",
+      "digit/1113"
+    ],
+    "215": [
+      "digit/749",
+      "digit/923",
+      "digit/771",
+      "digit/1487",
+      "digit/1560",
+      "digit/1064",
+      "digit/1406",
+      "digit/870",
+      "digit/1273",
+      "digit/191",
+      "digit/1353",
+      "digit/1332",
+      "digit/924",
+      "digit/1677",
+      "digit/528",
+      "digit/184",
+      "digit/1757",
+      "digit/8",
+      "digit/1102",
+      "digit/370",
+      "digit/782",
+      "digit/64",
+      "digit/1785",
+      "digit/234",
+      "digit/1730",
+      "digit/744",
+      "digit/580",
+      "digit/587",
+      "digit/894",
+      "digit/998",
+      "digit/1358",
+      "digit/1601",
+      "digit/1563",
+      "digit/488",
+      "digit/1",
+      "digit/78",
+      "digit/1210",
+      "digit/127",
+      "digit/1479",
+      "digit/173"
+    ],
+    "216": [
+      "digit/102",
+      "digit/1601",
+      "digit/1043",
+      "digit/1249",
+      "digit/334",
+      "digit/974",
+      "digit/698",
+      "digit/367",
+      "digit/1314",
+      "digit/831",
+      "digit/566",
+      "digit/841",
+      "digit/755",
+      "digit/972",
+      "digit/1757",
+      "digit/1639",
+      "digit/1059",
+      "digit/1788",
+      "digit/232",
+      "digit/184",
+      "digit/1577",
+      "digit/897",
+      "digit/586",
+      "digit/1241",
+      "digit/56",
+      "digit/485",
+      "digit/1574",
+      "digit/1419",
+      "digit/132",
+      "digit/452",
+      "digit/346",
+      "digit/682",
+      "digit/22",
+      "digit/1578",
+      "digit/1629",
+      "digit/1752",
+      "digit/992",
+      "digit/289",
+      "digit/835",
+      "digit/645"
+    ],
+    "217": [
+      "digit/374",
+      "digit/1190",
+      "digit/65",
+      "digit/771",
+      "digit/974",
+      "digit/440",
+      "digit/1144",
+      "digit/537",
+      "digit/1399",
+      "digit/1373",
+      "digit/232",
+      "digit/291",
+      "digit/1055",
+      "digit/159",
+      "digit/109",
+      "digit/659",
+      "digit/1578",
+      "digit/1406",
+      "digit/1785",
+      "digit/849",
+      "digit/1083",
+      "digit/102",
+      "digit/1049",
+      "digit/70",
+      "digit/616",
+      "digit/67",
+      "digit/1522",
+      "digit/947",
+      "digit/410",
+      "digit/782",
+      "digit/580",
+      "digit/1392",
+      "digit/514",
+      "digit/177",
+      "digit/1266",
+      "digit/1143",
+      "digit/152",
+      "digit/108",
+      "digit/243",
+      "digit/1606"
+    ],
+    "218": [
+      "digit/1529",
+      "digit/689",
+      "digit/648",
+      "digit/679",
+      "digit/336",
+      "digit/924",
+      "digit/1784",
+      "digit/1773",
+      "digit/1050",
+      "digit/974",
+      "digit/642",
+      "digit/845",
+      "digit/1629",
+      "digit/1547",
+      "digit/102",
+      "digit/490",
+      "digit/1380",
+      "digit/794",
+      "digit/645",
+      "digit/1",
+      "digit/961",
+      "digit/38",
+      "digit/1513",
+      "digit/1012",
+      "digit/527",
+      "digit/1131",
+      "digit/69",
+      "digit/1134",
+      "digit/473",
+      "digit/998",
+      "digit/1677",
+      "digit/396",
+      "digit/905",
+      "digit/1449",
+      "digit/452",
+      "digit/755",
+      "digit/495",
+      "digit/729",
+      "digit/22",
+      "digit/1499"
+    ],
+    "219": [
+      "digit/154",
+      "digit/1577",
+      "digit/1266",
+      "digit/319",
+      "digit/621",
+      "digit/1058",
+      "digit/1299",
+      "digit/616",
+      "digit/700",
+      "digit/875",
+      "digit/184",
+      "digit/50",
+      "digit/1500",
+      "digit/390",
+      "digit/819",
+      "digit/537",
+      "digit/1002",
+      "digit/1015",
+      "digit/1203",
+      "digit/1329",
+      "digit/1766",
+      "digit/841",
+      "digit/299",
+      "digit/645",
+      "digit/1743",
+      "digit/1752",
+      "digit/987",
+      "digit/905",
+      "digit/665",
+      "digit/56",
+      "digit/648",
+      "digit/749",
+      "digit/173",
+      "digit/527",
+      "digit/1302",
+      "digit/1197",
+      "digit/366",
+      "digit/666",
+      "digit/332",
+      "digit/1574"
+    ],
+    "220": [
+      "digit/210",
+      "digit/376",
+      "digit/1705",
+      "digit/987",
+      "digit/1668",
+      "digit/527",
+      "digit/625",
+      "digit/666",
+      "digit/736",
+      "digit/924",
+      "digit/642",
+      "digit/13",
+      "digit/728",
+      "digit/1407",
+      "digit/1365",
+      "digit/370",
+      "digit/69",
+      "digit/981",
+      "digit/1380",
+      "digit/1551",
+      "digit/1228",
+      "digit/1730",
+      "digit/485",
+      "digit/1399",
+      "digit/1731",
+      "digit/38",
+      "digit/1767",
+      "digit/1015",
+      "digit/1753",
+      "digit/1553",
+      "digit/705",
+      "digit/1756",
+      "digit/1449",
+      "digit/102",
+      "digit/14",
+      "digit/1416",
+      "digit/132",
+      "digit/1508",
+      "digit/1646",
+      "digit/1222"
+    ],
+    "221": [
+      "digit/632",
+      "digit/1417",
+      "digit/1263",
+      "digit/1508",
+      "digit/1381",
+      "digit/193",
+      "digit/137",
+      "digit/939",
+      "digit/200",
+      "digit/876",
+      "digit/184",
+      "digit/671",
+      "digit/747",
+      "digit/140",
+      "digit/167",
+      "digit/65",
+      "digit/1329",
+      "digit/1672",
+      "digit/949",
+      "digit/1380",
+      "digit/1001",
+      "digit/961",
+      "digit/210",
+      "digit/1671",
+      "digit/539",
+      "digit/1112",
+      "digit/1191",
+      "digit/916",
+      "digit/1273",
+      "digit/1063",
+      "digit/648",
+      "digit/336",
+      "digit/490",
+      "digit/1441",
+      "digit/872",
+      "digit/1197",
+      "digit/1302",
+      "digit/1582",
+      "digit/1083",
+      "digit/1222"
+    ],
+    "222": [
+      "digit/1517",
+      "digit/1563",
+      "digit/143",
+      "digit/410",
+      "digit/1559",
+      "digit/665",
+      "digit/337",
+      "digit/1233",
+      "digit/1500",
+      "digit/444",
+      "digit/1050",
+      "digit/191",
+      "digit/512",
+      "digit/719",
+      "digit/1324",
+      "digit/319",
+      "digit/1633",
+      "digit/329",
+      "digit/1601",
+      "digit/426",
+      "digit/1194",
+      "digit/1002",
+      "digit/794",
+      "digit/324",
+      "digit/412",
+      "digit/1001",
+      "digit/645",
+      "digit/696",
+      "digit/217",
+      "digit/616",
+      "digit/690",
+      "digit/636",
+      "digit/1197",
+      "digit/128",
+      "digit/328",
+      "digit/1577",
+      "digit/184",
+      "digit/1266",
+      "digit/22",
+      "digit/1479"
+    ],
+    "223": [
+      "digit/1757",
+      "digit/773",
+      "digit/1620",
+      "digit/497",
+      "digit/334",
+      "digit/495",
+      "digit/1249",
+      "digit/1303",
+      "digit/665",
+      "digit/1134",
+      "digit/1195",
+      "digit/502",
+      "digit/1753",
+      "digit/1097",
+      "digit/988",
+      "digit/1055",
+      "digit/64",
+      "digit/690",
+      "digit/193",
+      "digit/743",
+      "digit/697",
+      "digit/982",
+      "digit/267",
+      "digit/183",
+      "digit/1402",
+      "digit/677",
+      "digit/910",
+      "digit/755",
+      "digit/894",
+      "digit/289",
+      "digit/1633",
+      "digit/240",
+      "digit/256",
+      "digit/841",
+      "digit/876",
+      "digit/210",
+      "digit/1365",
+      "digit/1646",
+      "digit/15",
+      "digit/728"
+    ],
+    "224": [
+      "digit/1322",
+      "digit/659",
+      "digit/366",
+      "digit/1499",
+      "digit/1117",
+      "digit/755",
+      "digit/736",
+      "digit/1645",
+      "digit/1441",
+      "digit/396",
+      "digit/1329",
+      "digit/919",
+      "digit/1039",
+      "digit/1372",
+      "digit/1358",
+      "digit/22",
+      "digit/1143",
+      "digit/1210",
+      "digit/1463",
+      "digit/1399",
+      "digit/38",
+      "digit/1392",
+      "digit/65",
+      "digit/1574",
+      "digit/1194",
+      "digit/328",
+      "digit/924",
+      "digit/1710",
+      "digit/243",
+      "digit/324",
+      "digit/1187",
+      "digit/390",
+      "digit/1655",
+      "digit/485",
+      "digit/528",
+      "digit/1015",
+      "digit/1620",
+      "digit/845",
+      "digit/73",
+      "digit/69"
+    ],
+    "225": [
+      "digit/1630",
+      "digit/1067",
+      "digit/137",
+      "digit/1249",
+      "digit/755",
+      "digit/1777",
+      "digit/38",
+      "digit/982",
+      "digit/1700",
+      "digit/1302",
+      "digit/1102",
+      "digit/1633",
+      "digit/1303",
+      "digit/1773",
+      "digit/636",
+      "digit/1266",
+      "digit/1049",
+      "digit/379",
+      "digit/1191",
+      "digit/412",
+      "digit/640",
+      "digit/50",
+      "digit/1393",
+      "digit/1620",
+      "digit/747",
+      "digit/1058",
+      "digit/1466",
+      "digit/1500",
+      "digit/794",
+      "digit/771",
+      "digit/1489",
+      "digit/1372",
+      "digit/514",
+      "digit/1573",
+      "digit/1559",
+      "digit/624",
+      "digit/1112",
+      "digit/415",
+      "digit/1752",
+      "digit/1643"
+    ],
+    "226": [
+      "digit/972",
+      "digit/697",
+      "digit/188",
+      "digit/1144",
+      "digit/1063",
+      "digit/973",
+      "digit/1522",
+      "digit/1038",
+      "digit/373",
+      "digit/466",
+      "digit/1403",
+      "digit/736",
+      "digit/217",
+      "digit/1544",
+      "digit/1369",
+      "digit/1710",
+      "digit/480",
+      "digit/1643",
+      "digit/628",
+      "digit/969",
+      "digit/782",
+      "digit/974",
+      "digit/1722",
+      "digit/99",
+      "digit/587",
+      "digit/897",
+      "digit/979",
+      "digit/1419",
+      "digit/299",
+      "digit/705",
+      "digit/1662",
+      "digit/1190",
+      "digit/696",
+      "digit/1791",
+      "digit/570",
+      "digit/784",
+      "digit/966",
+      "digit/379",
+      "digit/125",
+      "digit/819"
+    ],
+    "227": [
+      "digit/1419",
+      "digit/515",
+      "digit/1076",
+      "digit/616",
+      "digit/1241",
+      "digit/665",
+      "digit/1324",
+      "digit/732",
+      "digit/625",
+      "digit/776",
+      "digit/1303",
+      "digit/514",
+      "digit/810",
+      "digit/1195",
+      "digit/1055",
+      "digit/586",
+      "digit/903",
+      "digit/466",
+      "digit/202",
+      "digit/354",
+      "digit/1353",
+      "digit/1402",
+      "digit/1620",
+      "digit/1552",
+      "digit/396",
+      "digit/1656",
+      "digit/1407",
+      "digit/15",
+      "digit/1755",
+      "digit/332",
+      "digit/632",
+      "digit/65",
+      "digit/973",
+      "digit/1531",
+      "digit/390",
+      "digit/1273",
+      "digit/1728",
+      "digit/193",
+      "digit/1203",
+      "digit/1715"
+    ],
+    "228": [
+      "digit/982",
+      "digit/1365",
+      "digit/1064",
+      "digit/1698",
+      "digit/1620",
+      "digit/1581",
+      "digit/981",
+      "digit/120",
+      "digit/137",
+      "digit/192",
+      "digit/1265",
+      "digit/749",
+      "digit/969",
+      "digit/494",
+      "digit/1513",
+      "digit/28",
+      "digit/488",
+      "digit/1151",
+      "digit/1784",
+      "digit/374",
+      "digit/329",
+      "digit/1487",
+      "digit/1344",
+      "digit/588",
+      "digit/466",
+      "digit/625",
+      "digit/473",
+      "digit/776",
+      "digit/1299",
+      "digit/1067",
+      "digit/566",
+      "digit/1731",
+      "digit/1525",
+      "digit/1756",
+      "digit/1076",
+      "digit/1203",
+      "digit/632",
+      "digit/1489",
+      "digit/1574",
+      "digit/1102"
+    ],
+    "229": [
+      "digit/127",
+      "digit/1373",
+      "digit/1063",
+      "digit/1560",
+      "digit/917",
+      "digit/952",
+      "digit/1466",
+      "digit/65",
+      "digit/1372",
+      "digit/1403",
+      "digit/923",
+      "digit/969",
+      "digit/1645",
+      "digit/1332",
+      "digit/1407",
+      "digit/299",
+      "digit/36",
+      "digit/1574",
+      "digit/1743",
+      "digit/1064",
+      "digit/1222",
+      "digit/1111",
+      "digit/1369",
+      "digit/659",
+      "digit/177",
+      "digit/1430",
+      "digit/1510",
+      "digit/38",
+      "digit/444",
+      "digit/1672",
+      "digit/232",
+      "digit/64",
+      "digit/1542",
+      "digit/862",
+      "digit/1191",
+      "digit/1392",
+      "digit/209",
+      "digit/863",
+      "digit/1132",
+      "digit/1757"
+    ],
+    "230": [
+      "digit/1547",
+      "digit/1353",
+      "digit/497",
+      "digit/550",
+      "digit/187",
+      "digit/200",
+      "digit/1608",
+      "digit/476",
+      "digit/872",
+      "digit/1728",
+      "digit/1714",
+      "digit/177",
+      "digit/1580",
+      "digit/924",
+      "digit/1383",
+      "digit/1058",
+      "digit/1756",
+      "digit/36",
+      "digit/125",
+      "digit/698",
+      "digit/143",
+      "digit/690",
+      "digit/949",
+      "digit/1662",
+      "digit/624",
+      "digit/1569",
+      "digit/72",
+      "digit/99",
+      "digit/64",
+      "digit/1700",
+      "digit/719",
+      "digit/490",
+      "digit/964",
+      "digit/1596",
+      "digit/1666",
+      "digit/842",
+      "digit/1194",
+      "digit/686",
+      "digit/849",
+      "digit/170"
+    ],
+    "231": [
+      "digit/1581",
+      "digit/749",
+      "digit/184",
+      "digit/1406",
+      "digit/689",
+      "digit/512",
+      "digit/1577",
+      "digit/819",
+      "digit/444",
+      "digit/952",
+      "digit/876",
+      "digit/490",
+      "digit/1569",
+      "digit/755",
+      "digit/1015",
+      "digit/1365",
+      "digit/67",
+      "digit/1034",
+      "digit/1263",
+      "digit/1463",
+      "digit/1608",
+      "digit/1529",
+      "digit/433",
+      "digit/70",
+      "digit/771",
+      "digit/537",
+      "digit/782",
+      "digit/1303",
+      "digit/1144",
+      "digit/1416",
+      "digit/1067",
+      "digit/337",
+      "digit/289",
+      "digit/897",
+      "digit/78",
+      "digit/697",
+      "digit/586",
+      "digit/240",
+      "digit/624",
+      "digit/1639"
+    ],
+    "232": [
+      "digit/476",
+      "digit/1358",
+      "digit/319",
+      "digit/512",
+      "digit/736",
+      "digit/1559",
+      "digit/444",
+      "digit/842",
+      "digit/1072",
+      "digit/931",
+      "digit/655",
+      "digit/379",
+      "digit/830",
+      "digit/1111",
+      "digit/719",
+      "digit/1332",
+      "digit/159",
+      "digit/665",
+      "digit/1329",
+      "digit/336",
+      "digit/1102",
+      "digit/324",
+      "digit/771",
+      "digit/623",
+      "digit/952",
+      "digit/1497",
+      "digit/410",
+      "digit/1531",
+      "digit/183",
+      "digit/1767",
+      "digit/332",
+      "digit/1671",
+      "digit/346",
+      "digit/433",
+      "digit/1002",
+      "digit/305",
+      "digit/596",
+      "digit/1049",
+      "digit/609",
+      "digit/621"
+    ],
+    "233": [
+      "digit/1213",
+      "digit/705",
+      "digit/64",
+      "digit/992",
+      "digit/109",
+      "digit/379",
+      "digit/688",
+      "digit/515",
+      "digit/481",
+      "digit/979",
+      "digit/56",
+      "digit/1064",
+      "digit/679",
+      "digit/849",
+      "digit/1509",
+      "digit/152",
+      "digit/166",
+      "digit/1542",
+      "digit/376",
+      "digit/1599",
+      "digit/262",
+      "digit/31",
+      "digit/390",
+      "digit/1273",
+      "digit/897",
+      "digit/1266",
+      "digit/939",
+      "digit/1661",
+      "digit/1487",
+      "digit/328",
+      "digit/1510",
+      "digit/188",
+      "digit/1",
+      "digit/1633",
+      "digit/102",
+      "digit/1344",
+      "digit/50",
+      "digit/782",
+      "digit/1463",
+      "digit/580"
+    ],
+    "234": [
+      "digit/289",
+      "digit/1700",
+      "digit/346",
+      "digit/1383",
+      "digit/1467",
+      "digit/1666",
+      "digit/1677",
+      "digit/1228",
+      "digit/863",
+      "digit/1661",
+      "digit/1655",
+      "digit/1698",
+      "digit/1058",
+      "digit/1569",
+      "digit/36",
+      "digit/1229",
+      "digit/1151",
+      "digit/1603",
+      "digit/232",
+      "digit/291",
+      "digit/120",
+      "digit/732",
+      "digit/550",
+      "digit/894",
+      "digit/514",
+      "digit/1049",
+      "digit/1626",
+      "digit/1559",
+      "digit/961",
+      "digit/1508",
+      "digit/1322",
+      "digit/207",
+      "digit/192",
+      "digit/964",
+      "digit/373",
+      "digit/689",
+      "digit/1587",
+      "digit/1067",
+      "digit/210",
+      "digit/318"
+    ],
+    "235": [
+      "digit/1596",
+      "digit/1587",
+      "digit/909",
+      "digit/876",
+      "digit/305",
+      "digit/334",
+      "digit/482",
+      "digit/636",
+      "digit/1210",
+      "digit/1393",
+      "digit/952",
+      "digit/1222",
+      "digit/376",
+      "digit/897",
+      "digit/1365",
+      "digit/830",
+      "digit/1162",
+      "digit/379",
+      "digit/1015",
+      "digit/1645",
+      "digit/1194",
+      "digit/875",
+      "digit/318",
+      "digit/794",
+      "digit/1406",
+      "digit/1714",
+      "digit/1525",
+      "digit/719",
+      "digit/814",
+      "digit/841",
+      "digit/433",
+      "digit/1026",
+      "digit/528",
+      "digit/486",
+      "digit/1399",
+      "digit/573",
+      "digit/328",
+      "digit/1329",
+      "digit/736",
+      "digit/1508"
+    ],
+    "236": [
+      "digit/1187",
+      "digit/1113",
+      "digit/998",
+      "digit/594",
+      "digit/177",
+      "digit/267",
+      "digit/1788",
+      "digit/1552",
+      "digit/1757",
+      "digit/1620",
+      "digit/1280",
+      "digit/494",
+      "digit/1112",
+      "digit/585",
+      "digit/1710",
+      "digit/1131",
+      "digit/210",
+      "digit/1666",
+      "digit/1083",
+      "digit/979",
+      "digit/729",
+      "digit/1134",
+      "digit/1625",
+      "digit/771",
+      "digit/1067",
+      "digit/923",
+      "digit/56",
+      "digit/1587",
+      "digit/560",
+      "digit/367",
+      "digit/193",
+      "digit/845",
+      "digit/1563",
+      "digit/514",
+      "digit/1753",
+      "digit/665",
+      "digit/490",
+      "digit/987",
+      "digit/22",
+      "digit/125"
+    ],
+    "237": [
+      "digit/665",
+      "digit/1643",
+      "digit/993",
+      "digit/128",
+      "digit/690",
+      "digit/1700",
+      "digit/628",
+      "digit/835",
+      "digit/502",
+      "digit/966",
+      "digit/216",
+      "digit/374",
+      "digit/410",
+      "digit/324",
+      "digit/1656",
+      "digit/1646",
+      "digit/666",
+      "digit/466",
+      "digit/1715",
+      "digit/69",
+      "digit/1083",
+      "digit/1552",
+      "digit/481",
+      "digit/373",
+      "digit/396",
+      "digit/1497",
+      "digit/480",
+      "digit/587",
+      "digit/1392",
+      "digit/319",
+      "digit/969",
+      "digit/1784",
+      "digit/123",
+      "digit/1662",
+      "digit/210",
+      "digit/602",
+      "digit/659",
+      "digit/1767",
+      "digit/1753",
+      "digit/1542"
+    ],
+    "238": [
+      "digit/916",
+      "digit/1406",
+      "digit/1599",
+      "digit/973",
+      "digit/379",
+      "digit/697",
+      "digit/73",
+      "digit/998",
+      "digit/1303",
+      "digit/65",
+      "digit/1729",
+      "digit/1322",
+      "digit/1002",
+      "digit/466",
+      "digit/1030",
+      "digit/1643",
+      "digit/895",
+      "digit/623",
+      "digit/1767",
+      "digit/992",
+      "digit/38",
+      "digit/1128",
+      "digit/138",
+      "digit/490",
+      "digit/128",
+      "digit/580",
+      "digit/1329",
+      "digit/1067",
+      "digit/247",
+      "digit/1324",
+      "digit/560",
+      "digit/16",
+      "digit/1222",
+      "digit/743",
+      "digit/444",
+      "digit/1072",
+      "digit/336",
+      "digit/696",
+      "digit/64",
+      "digit/831"
+    ],
+    "239": [
+      "digit/319",
+      "digit/205",
+      "digit/1643",
+      "digit/636",
+      "digit/1302",
+      "digit/1481",
+      "digit/969",
+      "digit/1606",
+      "digit/1407",
+      "digit/560",
+      "digit/688",
+      "digit/1743",
+      "digit/127",
+      "digit/1784",
+      "digit/99",
+      "digit/1151",
+      "digit/1629",
+      "digit/1383",
+      "digit/490",
+      "digit/1393",
+      "digit/640",
+      "digit/234",
+      "digit/256",
+      "digit/1329",
+      "digit/729",
+      "digit/1263",
+      "digit/1406",
+      "digit/686",
+      "digit/1749",
+      "digit/166",
+      "digit/776",
+      "digit/329",
+      "digit/648",
+      "digit/128",
+      "digit/1369",
+      "digit/616",
+      "digit/1573",
+      "digit/1706",
+      "digit/1072",
+      "digit/1112"
+    ],
+    "240": [
+      "digit/1646",
+      "digit/1793",
+      "digit/910",
+      "digit/931",
+      "digit/1466",
+      "digit/1392",
+      "digit/1784",
+      "digit/167",
+      "digit/1131",
+      "digit/1743",
+      "digit/107",
+      "digit/72",
+      "digit/138",
+      "digit/1584",
+      "digit/1700",
+      "digit/102",
+      "digit/1767",
+      "digit/688",
+      "digit/992",
+      "digit/1049",
+      "digit/1387",
+      "digit/947",
+      "digit/588",
+      "digit/659",
+      "digit/192",
+      "digit/1668",
+      "digit/1563",
+      "digit/183",
+      "digit/830",
+      "digit/1372",
+      "digit/1677",
+      "digit/1034",
+      "digit/1263",
+      "digit/13",
+      "digit/1197",
+      "digit/184",
+      "digit/1403",
+      "digit/784",
+      "digit/1499",
+      "digit/1303"
+    ]
+  },
+  "decisions": [
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1302400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/plain": 0.825,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.825,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.85,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1014400,
+        "screen": 233600
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/retry": 0.9722222222222222,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/retry": 0.9444444444444444,
+        "fine-4/plain": 0.8333333333333334
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/plain",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 944000,
+        "screen": 358400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 0.96875,
+        "fine-1/retry": 0.9375,
+        "fine-4/plain": 0.8125
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/plain",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 687360,
+        "screen": 553600
+      },
+      "cost": 1240960,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/plain": 0.7916666666666666,
+        "fine-1/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1465600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.9,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1280640,
+        "screen": 179200
+      },
+      "cost": 1459840,
+      "gate_scores": {
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-4/plain",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1052800,
+        "screen": 412800
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 0.96875,
+        "fine-1/retry": 0.96875,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 640000,
+        "screen": 825600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.9583333333333334,
+        "coarse-4/retry": 0.9583333333333334,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1574400
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/plain": 0.825,
+        "coarse-1/retry": 0.95,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1395200,
+        "screen": 179200
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9444444444444444,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/retry": 0.9444444444444444,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1216000,
+        "screen": 358400
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9375,
+        "coarse-4/retry": 0.96875,
+        "fine-1/retry": 0.96875,
+        "fine-4/plain": 0.875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 912000,
+        "screen": 662400
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9583333333333334,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1574400
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.9,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1395200,
+        "screen": 179200
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9722222222222222,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1270400,
+        "screen": 304000
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 0.96875,
+        "fine-1/retry": 0.96875,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 857600,
+        "screen": 716800
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9583333333333334,
+        "coarse-4/retry": 0.9583333333333334,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.8,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.75,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.825,
+        "fine-1/retry": 0.925,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 0.925
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1077120,
+        "screen": 179200
+      },
+      "cost": 1256320,
+      "gate_scores": {
+        "coarse-1/plain": 0.8055555555555556,
+        "coarse-1/retry": 0.9166666666666666,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "coarse-1/plain",
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1086720,
+        "screen": 249600
+      },
+      "cost": 1336320,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "fine-1/retry": 0.9375,
+        "fine-4/plain": 0.90625,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 787840,
+        "screen": 553600
+      },
+      "cost": 1341440,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "fine-1/retry": 0.9166666666666666,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1248000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/plain": 0.825,
+        "coarse-1/retry": 0.95,
+        "coarse-4/plain": 0.825,
+        "coarse-4/retry": 0.95,
+        "fine-1/plain": 0.9,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1100160,
+        "screen": 124800
+      },
+      "cost": 1224960,
+      "gate_scores": {
+        "coarse-1/plain": 0.8055555555555556,
+        "coarse-1/retry": 0.9444444444444444,
+        "coarse-4/retry": 0.9444444444444444,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1032320,
+        "screen": 195200
+      },
+      "cost": 1227520,
+      "gate_scores": {
+        "coarse-1/plain": 0.78125,
+        "coarse-1/retry": 0.9375,
+        "coarse-4/retry": 0.9375,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 694400,
+        "screen": 553600
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1628800
+      },
+      "cost": 1628800,
+      "gate_scores": {
+        "coarse-1/plain": 0.625,
+        "coarse-1/retry": 0.85,
+        "coarse-4/plain": 0.675,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.775,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.85,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1504000,
+        "screen": 124800
+      },
+      "cost": 1628800,
+      "gate_scores": {
+        "coarse-1/retry": 0.8611111111111112,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1324800,
+        "screen": 304000
+      },
+      "cost": 1628800,
+      "gate_scores": {
+        "coarse-1/retry": 0.84375,
+        "coarse-4/retry": 0.90625,
+        "fine-1/retry": 0.96875,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 912000,
+        "screen": 716800
+      },
+      "cost": 1628800,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1520000
+      },
+      "cost": 1520000,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.875,
+        "coarse-4/plain": 0.75,
+        "coarse-4/retry": 0.875,
+        "fine-1/plain": 0.9,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1280640,
+        "screen": 124800
+      },
+      "cost": 1405440,
+      "gate_scores": {
+        "coarse-4/retry": 0.8611111111111112,
+        "fine-1/retry": 0.9444444444444444,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 864000,
+        "screen": 304000
+      },
+      "cost": 1168000,
+      "gate_scores": {
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.9375,
+        "fine-4/plain": 0.90625,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 566400,
+        "screen": 662400
+      },
+      "cost": 1228800,
+      "gate_scores": {
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9583333333333334,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1411200
+      },
+      "cost": 1411200,
+      "gate_scores": {
+        "coarse-1/plain": 0.725,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.775,
+        "coarse-4/retry": 0.9,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1040000,
+        "screen": 124800
+      },
+      "cost": 1164800,
+      "gate_scores": {
+        "fine-1/plain": 0.9444444444444444,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9722222222222222,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 918400,
+        "screen": 304000
+      },
+      "cost": 1222400,
+      "gate_scores": {
+        "fine-1/plain": 0.9375,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.96875,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 784000,
+        "screen": 499200
+      },
+      "cost": 1283200,
+      "gate_scores": {
+        "fine-1/plain": 0.9583333333333334,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1411200
+      },
+      "cost": 1411200,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.95,
+        "coarse-4/plain": 0.825,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.975,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.975,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1286400,
+        "screen": 124800
+      },
+      "cost": 1411200,
+      "gate_scores": {
+        "coarse-1/retry": 0.9444444444444444,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "fine-4/plain",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1216000,
+        "screen": 195200
+      },
+      "cost": 1411200,
+      "gate_scores": {
+        "coarse-1/retry": 0.9375,
+        "coarse-4/retry": 0.96875,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "fine-4/plain",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 912000,
+        "screen": 499200
+      },
+      "cost": 1411200,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9583333333333334,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "fine-4/plain",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1302400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/plain": 0.8,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.95,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.975,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/plain"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 742400,
+        "screen": 70400
+      },
+      "cost": 812800,
+      "gate_scores": {
+        "coarse-1/plain": 0.7777777777777778,
+        "coarse-4/plain": 0.8611111111111112,
+        "fine-1/plain": 0.9444444444444444,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/retry",
+        "coarse-1/plain",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 938880,
+        "screen": 195200
+      },
+      "cost": 1134080,
+      "gate_scores": {
+        "coarse-4/plain": 0.84375,
+        "coarse-4/retry": 0.90625,
+        "fine-1/plain": 0.9375,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/retry",
+        "fine-1/plain",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 636160,
+        "screen": 499200
+      },
+      "cost": 1135360,
+      "gate_scores": {
+        "coarse-4/retry": 0.875,
+        "fine-1/plain": 0.9166666666666666,
+        "fine-4/plain": 0.9583333333333334,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/plain",
+        "coarse-4/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/plain"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1465600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/plain": 0.8,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.775,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1340800,
+        "screen": 124800
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9444444444444444,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1216000,
+        "screen": 249600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "coarse-4/retry": 0.90625,
+        "fine-1/retry": 0.9375,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 966400,
+        "screen": 499200
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.875,
+        "fine-1/retry": 0.9166666666666666,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1248000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/plain": 0.725,
+        "coarse-1/retry": 0.85,
+        "coarse-4/plain": 0.775,
+        "coarse-4/retry": 0.875,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 682240,
+        "screen": 124800
+      },
+      "cost": 807040,
+      "gate_scores": {
+        "coarse-4/plain": 0.75,
+        "fine-1/plain": 0.8333333333333334,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/plain": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-1/plain",
+        "fine-4/plain",
+        "coarse-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 646400,
+        "screen": 304000
+      },
+      "cost": 950400,
+      "gate_scores": {
+        "fine-1/plain": 0.8125,
+        "fine-1/retry": 0.96875,
+        "fine-4/plain": 0.9375,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-1/plain",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 457600,
+        "screen": 608000
+      },
+      "cost": 1065600,
+      "gate_scores": {
+        "fine-1/plain": 0.7916666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1574400
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/plain": 0.8,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.8,
+        "coarse-4/retry": 0.9,
+        "fine-1/plain": 0.775,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.8,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1317760,
+        "screen": 179200
+      },
+      "cost": 1496960,
+      "gate_scores": {
+        "coarse-1/plain": 0.7777777777777778,
+        "coarse-1/retry": 0.8888888888888888,
+        "coarse-4/retry": 0.8888888888888888,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-1/plain",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1195520,
+        "screen": 304000
+      },
+      "cost": 1499520,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.875,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-1/plain",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 896640,
+        "screen": 662400
+      },
+      "cost": 1559040,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "coarse-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1084800
+      },
+      "cost": 1084800,
+      "gate_scores": {
+        "coarse-1/plain": 0.9,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.95,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.975,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 867840,
+        "screen": 124800
+      },
+      "cost": 992640,
+      "gate_scores": {
+        "coarse-1/retry": 0.9722222222222222,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/plain": 0.9444444444444444,
+        "fine-1/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 753280,
+        "screen": 249600
+      },
+      "cost": 1002880,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 0.96875,
+        "fine-1/plain": 0.9375,
+        "fine-1/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 578560,
+        "screen": 444800
+      },
+      "cost": 1023360,
+      "gate_scores": {
+        "coarse-1/retry": 0.9583333333333334,
+        "coarse-4/retry": 0.9583333333333334,
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1139200
+      },
+      "cost": 1139200,
+      "gate_scores": {
+        "coarse-1/plain": 0.875,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.975,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.975,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 682240,
+        "screen": 124800
+      },
+      "cost": 807040,
+      "gate_scores": {
+        "coarse-4/plain": 0.8611111111111112,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9722222222222222,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/plain",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 666880,
+        "screen": 140800
+      },
+      "cost": 807680,
+      "gate_scores": {
+        "coarse-4/plain": 0.84375,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.96875,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/plain",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 512000,
+        "screen": 336000
+      },
+      "cost": 848000,
+      "gate_scores": {
+        "fine-1/plain": 0.9583333333333334,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9583333333333334,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "fine-4/plain",
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1248000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/plain": 0.85,
+        "coarse-1/retry": 1.0,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 1.0,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1100160,
+        "screen": 70400
+      },
+      "cost": 1170560,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "fine-1/plain": 0.8333333333333334,
+        "fine-4/plain": 0.8888888888888888,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1052800,
+        "screen": 195200
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 857600,
+        "screen": 390400
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 976000
+      },
+      "cost": 976000,
+      "gate_scores": {
+        "coarse-1/plain": 0.725,
+        "coarse-1/retry": 0.825,
+        "coarse-4/plain": 0.75,
+        "coarse-4/retry": 0.85,
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.925,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.925
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 851200,
+        "screen": 124800
+      },
+      "cost": 976000,
+      "gate_scores": {
+        "coarse-1/retry": 0.8055555555555556,
+        "coarse-4/retry": 0.8333333333333334,
+        "fine-1/retry": 0.9166666666666666,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 592000,
+        "screen": 249600
+      },
+      "cost": 841600,
+      "gate_scores": {
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.90625,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.90625
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 566400,
+        "screen": 281600
+      },
+      "cost": 848000,
+      "gate_scores": {
+        "fine-1/plain": 0.8333333333333334,
+        "fine-1/retry": 0.875,
+        "fine-4/plain": 0.8333333333333334,
+        "fine-4/retry": 0.875
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1683200
+      },
+      "cost": 1683200,
+      "gate_scores": {
+        "coarse-1/plain": 0.6,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.65,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.8,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.85,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1443840,
+        "screen": 124800
+      },
+      "cost": 1568640,
+      "gate_scores": {
+        "coarse-4/plain": 0.6111111111111112,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9444444444444444,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1270400,
+        "screen": 304000
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.90625,
+        "fine-1/plain": 0.75,
+        "fine-4/plain": 0.8125
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-4/plain",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 1020800,
+        "screen": 662400
+      },
+      "cost": 1683200,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1302400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/plain": 0.725,
+        "coarse-1/retry": 0.95,
+        "coarse-4/plain": 0.775,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.8,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.8,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1123200,
+        "screen": 179200
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9444444444444444,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9444444444444444,
+        "fine-4/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 944000,
+        "screen": 358400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9375,
+        "coarse-4/retry": 0.90625,
+        "fine-1/retry": 0.9375,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 857600,
+        "screen": 444800
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.875,
+        "fine-1/retry": 0.9166666666666666,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1248000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/plain": 0.8,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.85,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1045760,
+        "screen": 124800
+      },
+      "cost": 1170560,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/plain": 0.8333333333333334,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1032320,
+        "screen": 140800
+      },
+      "cost": 1173120,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "coarse-4/plain": 0.8125,
+        "coarse-4/retry": 0.90625,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 733440,
+        "screen": 444800
+      },
+      "cost": 1178240,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/plain": 0.75,
+        "coarse-4/retry": 0.875,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1248000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/plain": 0.675,
+        "coarse-1/retry": 0.875,
+        "coarse-4/plain": 0.725,
+        "coarse-4/retry": 0.875,
+        "fine-1/plain": 0.825,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1068800,
+        "screen": 179200
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/retry": 0.8611111111111112,
+        "coarse-4/retry": 0.8611111111111112,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 944000,
+        "screen": 304000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/retry": 0.84375,
+        "coarse-4/retry": 0.84375,
+        "fine-1/retry": 0.96875,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 733440,
+        "screen": 499200
+      },
+      "cost": 1232640,
+      "gate_scores": {
+        "coarse-1/retry": 0.8333333333333334,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "coarse-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.8,
+        "coarse-4/retry": 0.95,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1226240,
+        "screen": 124800
+      },
+      "cost": 1351040,
+      "gate_scores": {
+        "coarse-4/retry": 0.9444444444444444,
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1156480,
+        "screen": 195200
+      },
+      "cost": 1351680,
+      "gate_scores": {
+        "coarse-4/retry": 0.9375,
+        "fine-1/plain": 0.90625,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "fine-1/retry",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 675200,
+        "screen": 499200
+      },
+      "cost": 1174400,
+      "gate_scores": {
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.9583333333333334,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.775,
+        "coarse-4/retry": 0.95,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1008640,
+        "screen": 179200
+      },
+      "cost": 1187840,
+      "gate_scores": {
+        "coarse-4/retry": 0.9444444444444444,
+        "fine-1/plain": 0.9166666666666666,
+        "fine-4/plain": 0.9444444444444444,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "fine-1/plain",
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 998400,
+        "screen": 358400
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "coarse-4/retry": 0.9375,
+        "fine-1/retry": 0.96875,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 857600,
+        "screen": 499200
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.8,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.925,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1008000,
+        "screen": 124800
+      },
+      "cost": 1132800,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/plain": 0.7777777777777778,
+        "coarse-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "coarse-4/plain",
+        "coarse-1/plain"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1107200,
+        "screen": 249600
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "coarse-4/retry": 0.90625,
+        "fine-1/retry": 0.90625,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 787840,
+        "screen": 553600
+      },
+      "cost": 1341440,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "fine-1/retry": 0.875,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-4/plain",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1465600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/plain": 0.725,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.8,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.925,
+        "fine-4/plain": 0.85,
+        "fine-4/retry": 0.925
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1340800,
+        "screen": 124800
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9166666666666666,
+        "fine-4/plain": 0.8333333333333334
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1161600,
+        "screen": 304000
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "coarse-4/retry": 0.90625,
+        "fine-1/retry": 0.90625,
+        "fine-4/retry": 0.90625
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 912000,
+        "screen": 553600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/retry": 0.875,
+        "fine-1/retry": 0.875,
+        "fine-4/retry": 0.875
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1139200
+      },
+      "cost": 1139200,
+      "gate_scores": {
+        "coarse-1/plain": 0.825,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.85,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.95,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1014400,
+        "screen": 124800
+      },
+      "cost": 1139200,
+      "gate_scores": {
+        "coarse-1/retry": 0.9722222222222222,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-1/plain": 0.9444444444444444,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 835200,
+        "screen": 304000
+      },
+      "cost": 1139200,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 0.96875,
+        "fine-1/plain": 0.9375,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "coarse-1/retry",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 694400,
+        "screen": 444800
+      },
+      "cost": 1139200,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1302400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.925,
+        "coarse-4/plain": 0.8,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.95,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.975,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1232000,
+        "screen": 70400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/plain": 0.9444444444444444,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/plain",
+        "coarse-4/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 128000,
+        "screen": 195200
+      },
+      "cost": 323200,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-4/plain": 0.78125,
+        "fine-1/plain": 0.9375,
+        "fine-4/plain": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "fine-1/plain",
+        "fine-4/plain",
+        "coarse-1/plain",
+        "coarse-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/plain"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 694400,
+        "screen": 444800
+      },
+      "cost": 1139200,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/plain": 0.9166666666666666,
+        "fine-4/plain": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "fine-1/plain",
+        "fine-4/plain",
+        "coarse-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/plain"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1302400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/plain": 0.85,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.85,
+        "coarse-4/retry": 1.0,
+        "fine-1/plain": 0.95,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1031040,
+        "screen": 179200
+      },
+      "cost": 1210240,
+      "gate_scores": {
+        "coarse-1/plain": 0.8333333333333334,
+        "coarse-1/retry": 0.9722222222222222,
+        "coarse-4/plain": 0.8333333333333334,
+        "fine-1/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 998400,
+        "screen": 304000
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 748800,
+        "screen": 553600
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.9583333333333334,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.8,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.9,
+        "fine-1/plain": 0.775,
+        "fine-1/retry": 0.9,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 0.9
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1286400,
+        "screen": 16000
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.8888888888888888,
+        "coarse-4/plain": 0.8611111111111112,
+        "fine-1/retry": 0.8888888888888888,
+        "fine-4/retry": 0.8888888888888888
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-4/plain",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1107200,
+        "screen": 195200
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "coarse-4/plain": 0.84375,
+        "fine-1/retry": 0.875,
+        "fine-4/retry": 0.875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-4/plain",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 624640,
+        "screen": 608000
+      },
+      "cost": 1232640,
+      "gate_scores": {
+        "coarse-1/retry": 0.8333333333333334,
+        "coarse-4/plain": 0.7916666666666666,
+        "coarse-4/retry": 0.8333333333333334,
+        "fine-4/plain": 0.8333333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.85,
+        "coarse-1/retry": 0.95,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.95,
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.9,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 144000,
+        "screen": 179200
+      },
+      "cost": 323200,
+      "gate_scores": {
+        "coarse-1/plain": 0.8333333333333334,
+        "coarse-4/plain": 0.8611111111111112,
+        "fine-1/plain": 0.8611111111111112,
+        "fine-4/plain": 0.8888888888888888
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-1/plain",
+        "coarse-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/plain"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 666880,
+        "screen": 249600
+      },
+      "cost": 916480,
+      "gate_scores": {
+        "coarse-4/plain": 0.84375,
+        "coarse-4/retry": 0.96875,
+        "fine-1/plain": 0.84375,
+        "fine-4/plain": 0.875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "coarse-4/plain",
+        "fine-1/plain",
+        "fine-4/plain",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 744960,
+        "screen": 499200
+      },
+      "cost": 1244160,
+      "gate_scores": {
+        "coarse-4/plain": 0.8333333333333334,
+        "coarse-4/retry": 0.9583333333333334,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "coarse-4/retry",
+        "fine-1/retry",
+        "coarse-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1356800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/plain": 0.675,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.65,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.9,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1154560,
+        "screen": 70400
+      },
+      "cost": 1224960,
+      "gate_scores": {
+        "coarse-1/retry": 0.9722222222222222,
+        "coarse-4/plain": 0.6111111111111112,
+        "coarse-4/retry": 0.9722222222222222,
+        "fine-4/plain": 0.9166666666666666
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1216000,
+        "screen": 140800
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "coarse-4/retry": 0.96875,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "coarse-4/retry",
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 1020800,
+        "screen": 336000
+      },
+      "cost": 1356800,
+      "gate_scores": {
+        "coarse-1/retry": 0.9583333333333334,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-1/retry",
+        "fine-4/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1248000
+      },
+      "cost": 1248000,
+      "gate_scores": {
+        "coarse-1/plain": 0.825,
+        "coarse-1/retry": 0.975,
+        "coarse-4/plain": 0.875,
+        "coarse-4/retry": 0.975,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.975,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1022720,
+        "screen": 179200
+      },
+      "cost": 1201920,
+      "gate_scores": {
+        "coarse-1/plain": 0.8055555555555556,
+        "coarse-1/retry": 0.9722222222222222,
+        "fine-4/plain": 0.9722222222222222,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 869120,
+        "screen": 358400
+      },
+      "cost": 1227520,
+      "gate_scores": {
+        "coarse-1/retry": 0.96875,
+        "fine-1/plain": 0.90625,
+        "fine-4/plain": 0.96875,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 624640,
+        "screen": 608000
+      },
+      "cost": 1232640,
+      "gate_scores": {
+        "coarse-1/retry": 0.9583333333333334,
+        "fine-1/plain": 0.875,
+        "fine-4/plain": 0.9583333333333334,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1574400
+      },
+      "cost": 1574400,
+      "gate_scores": {
+        "coarse-1/plain": 0.775,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.85,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.925,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.925
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1317760,
+        "screen": 233600
+      },
+      "cost": 1551360,
+      "gate_scores": {
+        "coarse-1/retry": 0.8888888888888888,
+        "fine-1/retry": 0.9166666666666666,
+        "fine-4/plain": 0.8611111111111112,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1141120,
+        "screen": 412800
+      },
+      "cost": 1553920,
+      "gate_scores": {
+        "coarse-1/retry": 0.90625,
+        "fine-1/retry": 0.9375,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.9375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 853760,
+        "screen": 716800
+      },
+      "cost": 1570560,
+      "gate_scores": {
+        "coarse-4/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.8333333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "fine-4/plain",
+        "coarse-4/retry",
+        "fine-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1465600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/plain": 0.675,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.8,
+        "coarse-4/retry": 0.875,
+        "fine-1/plain": 0.825,
+        "fine-1/retry": 0.95,
+        "fine-4/plain": 0.875,
+        "fine-4/retry": 0.95
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1248640,
+        "screen": 124800
+      },
+      "cost": 1373440,
+      "gate_scores": {
+        "coarse-1/retry": 0.8888888888888888,
+        "coarse-4/plain": 0.7777777777777778,
+        "fine-1/plain": 0.8055555555555556,
+        "fine-1/retry": 0.9444444444444444
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "fine-1/plain",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 830080,
+        "screen": 249600
+      },
+      "cost": 1079680,
+      "gate_scores": {
+        "coarse-4/plain": 0.78125,
+        "fine-1/plain": 0.78125,
+        "fine-1/retry": 0.96875,
+        "fine-4/plain": 0.84375
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "fine-1/plain",
+        "fine-4/plain",
+        "coarse-4/plain",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 951040,
+        "screen": 499200
+      },
+      "cost": 1450240,
+      "gate_scores": {
+        "coarse-1/retry": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.8333333333333334,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry",
+        "coarse-1/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1465600
+      },
+      "cost": 1465600,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.875,
+        "coarse-4/plain": 0.725,
+        "coarse-4/retry": 0.9,
+        "fine-1/plain": 0.9,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 985600,
+        "screen": 233600
+      },
+      "cost": 1219200,
+      "gate_scores": {
+        "fine-1/plain": 0.8888888888888888,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1032320,
+        "screen": 412800
+      },
+      "cost": 1445120,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "fine-1/retry": 0.96875,
+        "fine-4/plain": 0.9375,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-1/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 675200,
+        "screen": 608000
+      },
+      "cost": 1283200,
+      "gate_scores": {
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1520000
+      },
+      "cost": 1520000,
+      "gate_scores": {
+        "coarse-1/plain": 0.725,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.75,
+        "coarse-4/retry": 0.9,
+        "fine-1/plain": 0.85,
+        "fine-1/retry": 0.925,
+        "fine-4/plain": 0.825,
+        "fine-4/retry": 0.925
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1317760,
+        "screen": 70400
+      },
+      "cost": 1388160,
+      "gate_scores": {
+        "coarse-1/retry": 0.8888888888888888,
+        "fine-1/plain": 0.8333333333333334,
+        "fine-4/plain": 0.8055555555555556,
+        "fine-4/retry": 0.9166666666666666
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "fine-1/plain",
+        "coarse-1/retry",
+        "fine-4/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 1195520,
+        "screen": 249600
+      },
+      "cost": 1445120,
+      "gate_scores": {
+        "coarse-1/retry": 0.875,
+        "fine-1/plain": 0.8125,
+        "fine-4/plain": 0.78125,
+        "fine-4/retry": 0.90625
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "fine-1/plain",
+        "coarse-1/retry",
+        "fine-4/retry",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 857600,
+        "screen": 662400
+      },
+      "cost": 1520000,
+      "gate_scores": {
+        "coarse-1/retry": 0.8333333333333334,
+        "coarse-4/retry": 0.8333333333333334,
+        "fine-1/retry": 0.875,
+        "fine-4/retry": 0.875
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "fine-1/retry",
+        "coarse-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1302400
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/plain": 0.825,
+        "coarse-1/retry": 1.0,
+        "coarse-4/plain": 0.9,
+        "coarse-4/retry": 1.0,
+        "fine-1/plain": 0.95,
+        "fine-1/retry": 1.0,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 1068800,
+        "screen": 233600
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 835200,
+        "screen": 467200
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 694400,
+        "screen": 608000
+      },
+      "cost": 1302400,
+      "gate_scores": {
+        "coarse-1/retry": 1.0,
+        "coarse-4/retry": 1.0,
+        "fine-1/retry": 1.0,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "coarse-1/retry",
+        "fine-4/retry",
+        "coarse-4/retry",
+        "fine-1/retry"
+      ],
+      "study": "digits",
+      "winner": "coarse-1/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1084800
+      },
+      "cost": 1084800,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.825,
+        "coarse-4/retry": 0.9,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.925,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 713600,
+        "screen": 124800
+      },
+      "cost": 838400,
+      "gate_scores": {
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "fine-4/plain",
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 646400,
+        "screen": 195200
+      },
+      "cost": 841600,
+      "gate_scores": {
+        "fine-1/plain": 0.9375,
+        "fine-1/retry": 0.96875,
+        "fine-4/plain": 0.9375,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 403200,
+        "screen": 499200
+      },
+      "cost": 902400,
+      "gate_scores": {
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 1.0
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "fine-4/retry",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-4/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 1411200
+      },
+      "cost": 1411200,
+      "gate_scores": {
+        "coarse-1/plain": 0.75,
+        "coarse-1/retry": 0.9,
+        "coarse-4/plain": 0.775,
+        "coarse-4/retry": 0.925,
+        "fine-1/plain": 0.925,
+        "fine-1/retry": 0.975,
+        "fine-4/plain": 0.95,
+        "fine-4/retry": 0.975
+      },
+      "graded_pairs": 320,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "coarse-1/plain",
+        "coarse-1/retry",
+        "coarse-4/plain",
+        "coarse-4/retry",
+        "fine-1/plain",
+        "fine-1/retry",
+        "fine-4/plain",
+        "fine-4/retry"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 828160,
+        "screen": 124800
+      },
+      "cost": 952960,
+      "gate_scores": {
+        "coarse-1/plain": 0.7222222222222222,
+        "fine-1/plain": 0.9166666666666666,
+        "fine-1/retry": 0.9722222222222222,
+        "fine-4/retry": 0.9722222222222222
+      },
+      "graded_pairs": 176,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain",
+        "coarse-1/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 755200,
+        "screen": 195200
+      },
+      "cost": 950400,
+      "gate_scores": {
+        "fine-1/plain": 0.90625,
+        "fine-1/retry": 0.96875,
+        "fine-4/plain": 0.9375,
+        "fine-4/retry": 0.96875
+      },
+      "graded_pairs": 192,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 620800,
+        "screen": 499200
+      },
+      "cost": 1120000,
+      "gate_scores": {
+        "fine-1/plain": 0.875,
+        "fine-1/retry": 0.9583333333333334,
+        "fine-4/plain": 0.9166666666666666,
+        "fine-4/retry": 0.9583333333333334
+      },
+      "graded_pairs": 224,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "fine-1/retry",
+        "fine-4/retry",
+        "fine-1/plain",
+        "fine-4/plain"
+      ],
+      "study": "digits",
+      "winner": "fine-1/retry"
+    }
+  ],
+  "digest": "66ae2d59076b74b553eb89bb18843261f1b4e991b67ff96e24224b914a95f3b9",
+  "protocol_digest": "1d872349130b081cdcf0423772c67575aa466948e163e899dc2bda15c59b1345"
+}

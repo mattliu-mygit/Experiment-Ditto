@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "study": "Fixed-reader evidence selection",
+  "names": ["Lily", "Tim", "Sam", "Anna"],
+  "colors": ["red", "blue", "green", "pink"],
+  "case_design": "Enumerate every permutation of the four colors over the four named children. Query each child once in each world. Within a world, use the same shuffled record order for all queries. Rotate to the next child in that order for the distractor.",
+  "order_seed": 611204,
+  "record": "{name} had a {color} ball.",
+  "query": "{name} looked at the ball. It was",
+  "answer": " {color}.",
+  "arms": ["all_records", "keyed_lookup", "wrong_lookup", "no_records"],
+  "primary": ["keyed_lookup", "all_records"],
+  "control": ["keyed_lookup", "wrong_lookup"],
+  "scoring": "Sum teacher-forced token log probabilities of each complete answer including the period. Choose the highest, breaking exact ties in the listed color order. No stochastic sampling, retries or prompt tuning.",
+  "analysis": "Report all 96 paired observations and discordant counts. Treat this finite factorial panel descriptively. Questions share worlds. Record observed CPU and wall seconds, individual candidate passes, token positions computed, lookup count and external inference spend.",
+  "model": "Frozen QwenPU stories260K self-distilled checkpoint, per-row int4 weights and per-vector int8 fake quantization in float32.",
+  "artifacts": {
+    "qat_int4.npz": {"sha256": "13f9c67ade64d9c8ec9836b736575fa95d4ea486fc71875977084a2515a8dccf", "url": "https://raw.githubusercontent.com/divagr18/QwenPU/6e2767aaa59b69ea03300c0a5199d7b36debbe50/guests/stories260k/qat_int4.npz"},
+    "tok512.bin": {"sha256": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312", "url": "https://raw.githubusercontent.com/ytmytm/llama2.c64/12b5bec82eb980362b8a7bfe86992a552a492481/tok512.bin"}
+  }
+}

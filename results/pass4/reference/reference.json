@@ -1,0 +1,98 @@
+{
+  "c_correct_by_arm": {
+    "all_records": 28,
+    "keyed_lookup": 48,
+    "no_records": 24,
+    "wrong_lookup": 12
+  },
+  "candidate_scores_compared": 1536,
+  "choice_disagreements": [
+    {
+      "arm": "wrong_lookup",
+      "c_choice": "green",
+      "c_scores": {
+        "blue": -8.3929705168,
+        "green": -8.08181516062,
+        "pink": -9.3730578601,
+        "red": -8.11072558419
+      },
+      "gold": "green",
+      "numpy_choice": "red",
+      "numpy_scores": {
+        "blue": -8.440496961534796,
+        "green": -8.214192095855095,
+        "pink": -9.348110706406196,
+        "red": -8.089432009259992
+      },
+      "target": "Anna",
+      "world": 1
+    },
+    {
+      "arm": "wrong_lookup",
+      "c_choice": "green",
+      "c_scores": {
+        "blue": -8.3929705168,
+        "green": -8.08181516062,
+        "pink": -9.3730578601,
+        "red": -8.11072558419
+      },
+      "gold": "blue",
+      "numpy_choice": "red",
+      "numpy_scores": {
+        "blue": -8.440496961534796,
+        "green": -8.214192095855095,
+        "pink": -9.348110706406196,
+        "red": -8.089432009259992
+      },
+      "target": "Anna",
+      "world": 3
+    },
+    {
+      "arm": "wrong_lookup",
+      "c_choice": "red",
+      "c_scores": {
+        "blue": -8.03413492242,
+        "green": -7.80757267327,
+        "pink": -9.13973351095,
+        "red": -7.80544662745
+      },
+      "gold": "red",
+      "numpy_choice": "green",
+      "numpy_scores": {
+        "blue": -8.041246053991852,
+        "green": -7.797964832828159,
+        "pink": -9.139639488538151,
+        "red": -7.823596450870305
+      },
+      "target": "Lily",
+      "world": 5
+    },
+    {
+      "arm": "wrong_lookup",
+      "c_choice": "red",
+      "c_scores": {
+        "blue": -8.03413492242,
+        "green": -7.80757267327,
+        "pink": -9.13973351095,
+        "red": -7.80544662745
+      },
+      "gold": "pink",
+      "numpy_choice": "green",
+      "numpy_scores": {
+        "blue": -8.041246053991852,
+        "green": -7.797964832828159,
+        "pink": -9.139639488538151,
+        "red": -7.823596450870305
+      },
+      "target": "Lily",
+      "world": 19
+    }
+  ],
+  "decisions_compared": 384,
+  "identical_choices": 380,
+  "identical_token_sequences": 1536,
+  "max_absolute_logp_difference": 0.3113921056801843,
+  "median_absolute_logp_difference": 1.931058786652784e-06,
+  "predictions_sha256": "13cd1c143fd9c7e0c913f12cac4a571a270ba72df214395f0d3f2c811f88b376",
+  "upstream_runtime_sha256": "9c4f2d5c6ae01b71726d1cc37530d71e60bff0ec7cc012565f16a43c1ca658bd"
+}

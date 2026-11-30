@@ -1,0 +1,35 @@
+{
+  "python": "3.12.14",
+  "steps": [
+    {
+      "step": "recover-source",
+      "elapsed_seconds": 0.1226928450014384,
+      "child_cpu_seconds": 0.11,
+      "verified_files": {
+        "outcomes.csv": "df62cd9586e92436b3fa958e8472e9cf74719372f73ad5fa95d9b1a29645f91c",
+        "manifest.json": "2c2623aee844f5d7d68618d9e9c88b6c593a69cebf5b9bd4aaf7c0ffe367c4c6"
+      }
+    },
+    {
+      "step": "primary",
+      "elapsed_seconds": 2.2606153739998263,
+      "child_cpu_seconds": 2.25,
+      "verified_files": {
+        "choices.json.gz": "d9dd917f3a0234954945a0d9ba154f6d460932dc620e16e4135784758b5ddb14",
+        "audit.json": "005401bfbe76b7c867b8346f9eb3706bc9b8245b000dff62019ab5e3436228e7",
+        "summary.csv": "9b474ea4641b2dbde566f18571fc35630abdb40d54db01109a6aeea2d34276d8"
+      }
+    },
+    {
+      "step": "language-mix",
+      "elapsed_seconds": 0.854015006998452,
+      "child_cpu_seconds": 0.8500000000000001,
+      "verified_files": {
+        "choices.json.gz": "9f04b77bc0f16f17a3a626fdf572aec904c4e035b37e34d452fa8edd6b6e7d6a",
+        "audit.json": "625ed2d6093959e4ed205ca93ea468ae46e72af1fe37aa10abf0b5081b40bec0",
+        "comparisons.csv": "e58c03e5482308f8ec88b4b7ed30a63a747cae86dc935009b7d88942d6475266"
+      }
+    }
+  ],
+  "paid_inference_calls": 0
+}

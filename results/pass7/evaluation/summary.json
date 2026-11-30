@@ -1,0 +1,94 @@
+{
+  "kitchen_and_dining/classifier_then_tiny_lm": {
+    "adaptive_calls": 24,
+    "adaptive_correct": 419,
+    "adaptive_delta_pp": 0.2222222222222222,
+    "adaptive_fixes": 4,
+    "adaptive_regressions": 3,
+    "all_bypassed": 426,
+    "all_bypassed_fixes": 3,
+    "all_bypassed_regressions": 160,
+    "audit_fixes": 1,
+    "audit_regressions": 15,
+    "audited": 41,
+    "conditional_interval95_pp": [
+      -0.8888888888888888,
+      1.3333333333333333
+    ],
+    "first_correct": 418,
+    "n": 450,
+    "quarter_calls": 111,
+    "quarter_correct": 391,
+    "random_expected_correct": 409.68,
+    "second_always_correct": 262
+  },
+  "kitchen_and_dining/keyword_then_classifier": {
+    "adaptive_calls": 85,
+    "adaptive_correct": 402,
+    "adaptive_delta_pp": 4.666666666666667,
+    "adaptive_fixes": 25,
+    "adaptive_regressions": 4,
+    "all_bypassed": 365,
+    "all_bypassed_fixes": 19,
+    "all_bypassed_regressions": 3,
+    "audit_fixes": 2,
+    "audit_regressions": 1,
+    "audited": 37,
+    "conditional_interval95_pp": [
+      2.4444444444444446,
+      6.888888888888889
+    ],
+    "first_correct": 381,
+    "n": 450,
+    "quarter_calls": 93,
+    "quarter_correct": 404,
+    "random_expected_correct": 387.9888888888889,
+    "second_always_correct": 418
+  },
+  "travel/classifier_then_tiny_lm": {
+    "adaptive_calls": 0,
+    "adaptive_correct": 445,
+    "adaptive_delta_pp": 0.0,
+    "adaptive_fixes": 0,
+    "adaptive_regressions": 0,
+    "all_bypassed": 450,
+    "all_bypassed_fixes": 3,
+    "all_bypassed_regressions": 144,
+    "audit_fixes": 0,
+    "audit_regressions": 12,
+    "audited": 42,
+    "conditional_interval95_pp": [
+      0.0,
+      0.0
+    ],
+    "first_correct": 445,
+    "n": 450,
+    "quarter_calls": 104,
+    "quarter_correct": 416,
+    "random_expected_correct": 445.0,
+    "second_always_correct": 304
+  },
+  "travel/keyword_then_classifier": {
+    "adaptive_calls": 10,
+    "adaptive_correct": 436,
+    "adaptive_delta_pp": 0.8888888888888888,
+    "adaptive_fixes": 4,
+    "adaptive_regressions": 0,
+    "all_bypassed": 440,
+    "all_bypassed_fixes": 10,
+    "all_bypassed_regressions": 1,
+    "audit_fixes": 0,
+    "audit_regressions": 0,
+    "audited": 38,
+    "conditional_interval95_pp": [
+      0.2222222222222222,
+      1.7777777777777777
+    ],
+    "first_correct": 432,
+    "n": 450,
+    "quarter_calls": 108,
+    "quarter_correct": 442,
+    "random_expected_correct": 432.2888888888889,
+    "second_always_correct": 445
+  }
+}

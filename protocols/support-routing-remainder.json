@@ -1,0 +1,6 @@
+{
+  "status": "Exploratory extension defined after the primary lexical and supervised results",
+  "population": "Every remaining test message in the same 12 BANKING77 categories, excluding the original 96 questions, normalized training duplicates, and repeated questions. Break residual duplicate ties by source order.",
+  "comparison": "Run the same frozen BM25 retrieval and TF-IDF LinearSVC baselines with the same examples, full training data, features and defaults. No retraining on the primary test answers, no parameter changes, no instruction-model calls.",
+  "claim": "A within-benchmark check across different utterances. It shares both training data and source with the primary panel."
+}

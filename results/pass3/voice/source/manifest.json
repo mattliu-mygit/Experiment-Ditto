@@ -1,0 +1,41 @@
+[
+  {
+    "stem": "gemini-3-8-live-extended-thinking_google_2026-10-07",
+    "benchmark-submission.json": {
+      "path": "web/leaderboard/public/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07/benchmark-submission.json",
+      "sha": "0ba13c755dc0563391934ae67a484a80b8a95ca5",
+      "bytes": 414502
+    },
+    "benchmark-metadata.json": {
+      "path": "web/leaderboard/public/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07/benchmark-metadata.json",
+      "sha": "d47a0f73970c00b1403e8ae5bfdd1e25c6f6c6c8",
+      "bytes": 1029
+    }
+  },
+  {
+    "stem": "gpt-live-1_openai_2026-10-20",
+    "benchmark-submission.json": {
+      "path": "web/leaderboard/public/submissions/gpt-live-1_openai_2026-10-20/benchmark-submission.json",
+      "sha": "23cc0100977a0fb3b1a9033b0ab4a422e2eb896a",
+      "bytes": 414498
+    },
+    "benchmark-metadata.json": {
+      "path": "web/leaderboard/public/submissions/gpt-live-1_openai_2026-10-20/benchmark-metadata.json",
+      "sha": "4006eabf14945ad9702498915cc270b4571b32cd",
+      "bytes": 915
+    }
+  },
+  {
+    "stem": "grok-voice-think-fast-2-0_xai_2026-10-20",
+    "benchmark-submission.json": {
+      "path": "web/leaderboard/public/submissions/grok-voice-think-fast-2-0_xai_2026-10-20/benchmark-submission.json",
+      "sha": "d720527e2270a7b254e47a76de5bc98b261bdb2b",
+      "bytes": 414384
+    },
+    "benchmark-metadata.json": {
+      "path": "web/leaderboard/public/submissions/grok-voice-think-fast-2-0_xai_2026-10-20/benchmark-metadata.json",
+      "sha": "5daf3b1d9897bbbfa99a007449f54ce99b08de83",
+      "bytes": 876
+    }
+  }
+]

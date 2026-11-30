@@ -1,0 +1,589 @@
+{
+  "commit": "41e997d34b53483879402582ddb252c7d113752aca0c779f53cce8ab58d6b49d",
+  "component": [
+    {
+      "billed_units": 576,
+      "candidate": "001",
+      "drawn_fraction": 0.6875,
+      "edit": "verify",
+      "final_delta": 0.29856850715746425,
+      "local_delta": 0.29856850715746425,
+      "n": 48,
+      "new_harm": 0.0,
+      "target_fraction": 0.35833333333333334,
+      "target_pool": 120
+    },
+    {
+      "billed_units": 672,
+      "candidate": "010",
+      "drawn_fraction": 0.6666666666666666,
+      "edit": "plan",
+      "final_delta": 0.15384615384615385,
+      "local_delta": -0.009615384615384616,
+      "n": 48,
+      "new_harm": 0.009615384615384616,
+      "target_fraction": 0.3,
+      "target_pool": 120
+    },
+    {
+      "billed_units": 720,
+      "candidate": "100",
+      "drawn_fraction": 0.7083333333333334,
+      "edit": "retrieve",
+      "final_delta": 0.12577639751552794,
+      "local_delta": 0.11671842650103519,
+      "n": 48,
+      "new_harm": 0.010610766045548654,
+      "target_fraction": 0.3416666666666667,
+      "target_pool": 120
+    }
+  ],
+  "config": {
+    "agent": "synthetic-v2/shift",
+    "arm": "trace",
+    "design": {
+      "alpha": 0.05,
+      "audit_rate": 0.3,
+      "cache": true,
+      "calibration_n": 96,
+      "candidate_audit_n": 32,
+      "candidate_audit_rate": 0.3,
+      "component_n": 48,
+      "entrants": 6,
+      "gate_n": 64,
+      "hidden_n": 96,
+      "min_flagged": 16,
+      "min_rho": 0.65,
+      "pilot_n": 10,
+      "pool_n": 120,
+      "practical_delta": 0.03,
+      "reference_n": 160,
+      "repeats": 2,
+      "risk": 0.18,
+      "rungs": [
+        16,
+        28,
+        54
+      ],
+      "search_cap": 30000,
+      "target_mix": 0.5
+    },
+    "evidence": "synthetic",
+    "incumbent": "000",
+    "menu": [
+      {
+        "name": "000",
+        "settings": [
+          [
+            "retrieve",
+            0
+          ],
+          [
+            "plan",
+            0
+          ],
+          [
+            "verify",
+            0
+          ]
+        ]
+      },
+      {
+        "name": "001",
+        "settings": [
+          [
+            "retrieve",
+            0
+          ],
+          [
+            "plan",
+            0
+          ],
+          [
+            "verify",
+            1
+          ]
+        ]
+      },
+      {
+        "name": "010",
+        "settings": [
+          [
+            "retrieve",
+            0
+          ],
+          [
+            "plan",
+            1
+          ],
+          [
+            "verify",
+            0
+          ]
+        ]
+      },
+      {
+        "name": "011",
+        "settings": [
+          [
+            "retrieve",
+            0
+          ],
+          [
+            "plan",
+            1
+          ],
+          [
+            "verify",
+            1
+          ]
+        ]
+      },
+      {
+        "name": "100",
+        "settings": [
+          [
+            "retrieve",
+            1
+          ],
+          [
+            "plan",
+            0
+          ],
+          [
+            "verify",
+            0
+          ]
+        ]
+      },
+      {
+        "name": "101",
+        "settings": [
+          [
+            "retrieve",
+            1
+          ],
+          [
+            "plan",
+            0
+          ],
+          [
+            "verify",
+            1
+          ]
+        ]
+      },
+      {
+        "name": "110",
+        "settings": [
+          [
+            "retrieve",
+            1
+          ],
+          [
+            "plan",
+            1
+          ],
+          [
+            "verify",
+            0
+          ]
+        ]
+      },
+      {
+        "name": "111",
+        "settings": [
+          [
+            "retrieve",
+            1
+          ],
+          [
+            "plan",
+            1
+          ],
+          [
+            "verify",
+            1
+          ]
+        ]
+      }
+    ],
+    "model": "keyed-uniform-v1",
+    "optimizer": "agentlab.design.TraceOptimizer",
+    "optimizer_version": "finite-menu-v1",
+    "scenario": "shift",
+    "seed": 1,
+    "strategy": "guarded"
+  },
+  "costs": {
+    "diagnostics": {
+      "cap_units": null,
+      "phases": {
+        "component": {
+          "cache_hits": 144,
+          "events": 864,
+          "input_tokens": 62976,
+          "latency_ms": 49200,
+          "micro_usd": 3936,
+          "output_tokens": 7872,
+          "units": 1968
+        },
+        "reference": {
+          "cache_hits": 1600,
+          "events": 3840,
+          "input_tokens": 250880,
+          "latency_ms": 196000,
+          "micro_usd": 15680,
+          "output_tokens": 31360,
+          "units": 7840
+        },
+        "shadow-continuation": {
+          "cache_hits": 68,
+          "events": 204,
+          "input_tokens": 13824,
+          "latency_ms": 10800,
+          "micro_usd": 864,
+          "output_tokens": 1728,
+          "units": 432
+        }
+      },
+      "spent_units": 10240
+    },
+    "discovery": {
+      "cap_units": 30000,
+      "phases": {
+        "calibration": {
+          "cache_hits": 960,
+          "events": 2304,
+          "input_tokens": 150528,
+          "latency_ms": 117600,
+          "micro_usd": 9408,
+          "output_tokens": 18816,
+          "units": 4704
+        },
+        "candidate-audit": {
+          "cache_hits": 32,
+          "events": 288,
+          "input_tokens": 23552,
+          "latency_ms": 18400,
+          "micro_usd": 1472,
+          "output_tokens": 2944,
+          "units": 736
+        },
+        "gate": {
+          "cache_hits": 192,
+          "events": 576,
+          "input_tokens": 38912,
+          "latency_ms": 30400,
+          "micro_usd": 2432,
+          "output_tokens": 4864,
+          "units": 1216
+        },
+        "optimizer": {
+          "cache_hits": 0,
+          "events": 5,
+          "input_tokens": 0,
+          "latency_ms": 5,
+          "micro_usd": 0,
+          "output_tokens": 0,
+          "units": 5
+        },
+        "pilot": {
+          "cache_hits": 60,
+          "events": 180,
+          "input_tokens": 12480,
+          "latency_ms": 9750,
+          "micro_usd": 780,
+          "output_tokens": 1560,
+          "units": 390
+        },
+        "rung-0": {
+          "cache_hits": 96,
+          "events": 192,
+          "input_tokens": 6656,
+          "latency_ms": 5200,
+          "micro_usd": 416,
+          "output_tokens": 832,
+          "units": 208
+        },
+        "rung-1": {
+          "cache_hits": 84,
+          "events": 207,
+          "input_tokens": 10752,
+          "latency_ms": 8400,
+          "micro_usd": 672,
+          "output_tokens": 1344,
+          "units": 336
+        },
+        "rung-2": {
+          "cache_hits": 108,
+          "events": 324,
+          "input_tokens": 22464,
+          "latency_ms": 17550,
+          "micro_usd": 1404,
+          "output_tokens": 2808,
+          "units": 702
+        }
+      },
+      "spent_units": 8297
+    },
+    "holdout": {
+      "cap_units": null,
+      "phases": {
+        "incumbent": {
+          "cache_hits": 0,
+          "events": 576,
+          "input_tokens": 43008,
+          "latency_ms": 33600,
+          "micro_usd": 2688,
+          "output_tokens": 5376,
+          "units": 1344
+        },
+        "winner": {
+          "cache_hits": 0,
+          "events": 576,
+          "input_tokens": 55296,
+          "latency_ms": 43200,
+          "micro_usd": 3456,
+          "output_tokens": 6912,
+          "units": 1728
+        }
+      },
+      "spent_units": 3072
+    }
+  },
+  "hidden": {
+    "by_family": {
+      "unseen-archive": 0.5833333333333334,
+      "unseen-ledger": 0.5208333333333334,
+      "unseen-mail": 0.5416666666666666,
+      "unseen-queue": 0.4791666666666667
+    },
+    "families": 4,
+    "family_bootstrap_95": [
+      0.4947916666666667,
+      0.5677083333333334
+    ],
+    "family_regressions": 0,
+    "incumbent_success": 0.24479166666666666,
+    "p95_logical_ms": 225,
+    "paired_delta_family_macro": 0.53125,
+    "pass_all_repeats": 0.6041666666666666,
+    "repeat_count": 2,
+    "success": 0.7760416666666666,
+    "units_per_success": 11.59731543624161,
+    "units_per_task_execution": 9.0
+  },
+  "risk": {
+    "best_entrant_lost_in_race": true,
+    "gate_regret": 0.0,
+    "material_shortlist_loss": true,
+    "panel_means": {
+      "000": 0.21875,
+      "001": 0.51875,
+      "010": 0.45,
+      "011": 0.7875,
+      "100": 0.325,
+      "101": 0.68125,
+      "110": 0.61875,
+      "111": 0.90625
+    },
+    "proposal_regret": 0.0,
+    "reference_best": [
+      "111"
+    ],
+    "selection_regret": 0.11875000000000002,
+    "shortlist_regret": 0.11875000000000002,
+    "trajectory_shadow": {
+      "audit_estimated_skipped_successes": 35.0,
+      "audit_estimated_total_recoveries": 50.0,
+      "flagged": 68,
+      "recoveries": 37,
+      "successes_actually_skipped": 22
+    }
+  },
+  "schema_version": 1,
+  "search": {
+    "calibration": {
+      "cells": {
+        "000": {
+          "enable": true,
+          "n": 55,
+          "recoveries": 1,
+          "upper": 0.12339290895519639
+        },
+        "001": {
+          "enable": true,
+          "n": 55,
+          "recoveries": 1,
+          "upper": 0.12339290895519639
+        },
+        "010": {
+          "enable": true,
+          "n": 37,
+          "recoveries": 1,
+          "upper": 0.17854415205766827
+        },
+        "011": {
+          "enable": true,
+          "n": 37,
+          "recoveries": 1,
+          "upper": 0.17854415205766827
+        },
+        "100": {
+          "enable": true,
+          "n": 41,
+          "recoveries": 0,
+          "upper": 0.11642997099573904
+        },
+        "101": {
+          "enable": true,
+          "n": 41,
+          "recoveries": 0,
+          "upper": 0.11642997099573904
+        },
+        "110": {
+          "enable": false,
+          "n": 25,
+          "recoveries": 0,
+          "upper": 0.1837274338184045
+        },
+        "111": {
+          "enable": false,
+          "n": 25,
+          "recoveries": 0,
+          "upper": 0.1837274338184045
+        }
+      },
+      "proxy_full_rho": 0.9271050693011066
+    },
+    "candidate_audits": [
+      {
+        "candidate": "000",
+        "full_mean": 0.28125,
+        "inclusion_p": 0.3,
+        "n": 32
+      },
+      {
+        "candidate": "100",
+        "full_mean": 0.3125,
+        "inclusion_p": 0.3,
+        "n": 32
+      },
+      {
+        "candidate": "111",
+        "full_mean": 0.90625,
+        "inclusion_p": 0.3,
+        "n": 32
+      }
+    ],
+    "eliminated": [
+      "100",
+      "110",
+      "111",
+      "000"
+    ],
+    "finalists": [
+      "000",
+      "011",
+      "010"
+    ],
+    "gate": {
+      "000": 0.171875,
+      "010": 0.4375,
+      "011": 0.671875
+    },
+    "notes": [],
+    "proposals": [
+      "000",
+      "100",
+      "110",
+      "111",
+      "011",
+      "010"
+    ],
+    "proxy_enabled": true,
+    "scheduled_audits": [
+      "000",
+      "100",
+      "111"
+    ],
+    "stages": [
+      {
+        "action": "proxy",
+        "dropped": [
+          "100",
+          "110",
+          "111"
+        ],
+        "n": 16,
+        "rung": 0,
+        "scores": {
+          "000": 0.5685483870967742,
+          "010": 0.2661290322580645,
+          "011": 0.2661290322580645,
+          "100": 0.1774193548387097,
+          "110": 0.08870967741935484,
+          "111": 0.08870967741935484
+        },
+        "survivors": [
+          "000",
+          "010",
+          "011"
+        ]
+      },
+      {
+        "action": "full",
+        "dropped": [
+          "000"
+        ],
+        "n": 28,
+        "rung": 1,
+        "scores": {
+          "000": 0.380952380952381,
+          "010": 0.9404761904761906,
+          "011": 0.8571428571428571
+        },
+        "survivors": [
+          "010",
+          "011"
+        ]
+      },
+      {
+        "action": "full",
+        "dropped": [],
+        "n": 54,
+        "rung": 2,
+        "scores": {
+          "010": 0.5,
+          "011": 0.6851851851851852
+        },
+        "survivors": [
+          "011",
+          "010"
+        ]
+      }
+    ],
+    "trajectory_alarms": [
+      {
+        "audit_n": 10,
+        "candidate": "010",
+        "lower": 0.22990856242458335,
+        "rung": 1
+      },
+      {
+        "audit_n": 8,
+        "candidate": "011",
+        "lower": 0.21982405704650887,
+        "rung": 1
+      }
+    ],
+    "trajectory_audit": {
+      "audited": 23,
+      "flagged": 68,
+      "recoveries": 15,
+      "skipped": 45
+    }
+  },
+  "winner": "011"
+}

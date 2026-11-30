@@ -1,0 +1,24 @@
+{
+  "dropped_duplicate": {
+    "test": 0,
+    "train": 0,
+    "val": 0
+  },
+  "parts_sha256": {
+    "test": "491dd65a17ed9fecf6c88094c44896adfa92d5dbbfe637ba7f001affe46644ac",
+    "test_labels": "1938020bf07a9ca2ce1765876ff6fd0731166c43eb4569d9bd8102ef8775d617",
+    "train": "ec02128f818c07c2ad9264c080b12e2e2b7d67f0346802611f50e8c1de9fab02",
+    "val": "534e610da894b99eb9e03b67daed2a5886da1b16ea14b74020ec63a9e52e37d9"
+  },
+  "sizes": {
+    "test": 900,
+    "test_labels": 900,
+    "train": 3000,
+    "val": 600
+  },
+  "source": "clinc/oos-eval@828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "source_sha256": {
+    "data_full.json": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "domains.json": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a"
+  }
+}

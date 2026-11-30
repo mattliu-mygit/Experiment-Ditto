@@ -1,0 +1,5728 @@
+{
+  "assignments": {
+    "201": [
+      "doc/dev/89",
+      "doc/dev/57",
+      "doc/dev/42",
+      "doc/dev/4",
+      "doc/dev/31",
+      "doc/dev/41",
+      "doc/dev/105",
+      "doc/dev/92",
+      "doc/dev/12",
+      "doc/dev/77",
+      "doc/dev/0",
+      "doc/dev/103",
+      "doc/dev/82",
+      "doc/dev/69",
+      "doc/dev/71",
+      "doc/dev/74",
+      "doc/dev/67",
+      "doc/dev/25",
+      "doc/dev/34",
+      "doc/dev/47",
+      "doc/dev/72",
+      "doc/dev/52",
+      "doc/dev/54",
+      "doc/dev/50",
+      "doc/dev/84",
+      "doc/dev/96",
+      "doc/dev/102",
+      "doc/dev/53",
+      "doc/dev/79",
+      "doc/dev/7",
+      "doc/dev/110",
+      "doc/dev/10",
+      "doc/dev/48",
+      "doc/dev/73",
+      "doc/dev/17",
+      "doc/dev/8",
+      "doc/dev/11",
+      "doc/dev/88",
+      "doc/dev/86",
+      "doc/dev/16"
+    ],
+    "202": [
+      "doc/dev/104",
+      "doc/dev/12",
+      "doc/dev/88",
+      "doc/dev/85",
+      "doc/dev/60",
+      "doc/dev/20",
+      "doc/dev/10",
+      "doc/dev/42",
+      "doc/dev/28",
+      "doc/dev/101",
+      "doc/dev/16",
+      "doc/dev/74",
+      "doc/dev/75",
+      "doc/dev/32",
+      "doc/dev/108",
+      "doc/dev/96",
+      "doc/dev/81",
+      "doc/dev/2",
+      "doc/dev/0",
+      "doc/dev/64",
+      "doc/dev/105",
+      "doc/dev/97",
+      "doc/dev/5",
+      "doc/dev/73",
+      "doc/dev/98",
+      "doc/dev/76",
+      "doc/dev/50",
+      "doc/dev/17",
+      "doc/dev/29",
+      "doc/dev/31",
+      "doc/dev/26",
+      "doc/dev/65",
+      "doc/dev/33",
+      "doc/dev/86",
+      "doc/dev/19",
+      "doc/dev/83",
+      "doc/dev/45",
+      "doc/dev/49",
+      "doc/dev/100",
+      "doc/dev/46"
+    ],
+    "203": [
+      "doc/dev/47",
+      "doc/dev/77",
+      "doc/dev/46",
+      "doc/dev/2",
+      "doc/dev/74",
+      "doc/dev/9",
+      "doc/dev/64",
+      "doc/dev/89",
+      "doc/dev/109",
+      "doc/dev/42",
+      "doc/dev/35",
+      "doc/dev/39",
+      "doc/dev/15",
+      "doc/dev/7",
+      "doc/dev/105",
+      "doc/dev/57",
+      "doc/dev/106",
+      "doc/dev/58",
+      "doc/dev/75",
+      "doc/dev/34",
+      "doc/dev/79",
+      "doc/dev/90",
+      "doc/dev/30",
+      "doc/dev/80",
+      "doc/dev/70",
+      "doc/dev/87",
+      "doc/dev/103",
+      "doc/dev/68",
+      "doc/dev/97",
+      "doc/dev/3",
+      "doc/dev/4",
+      "doc/dev/55",
+      "doc/dev/11",
+      "doc/dev/66",
+      "doc/dev/54",
+      "doc/dev/14",
+      "doc/dev/69",
+      "doc/dev/78",
+      "doc/dev/40",
+      "doc/dev/96"
+    ],
+    "204": [
+      "doc/dev/73",
+      "doc/dev/8",
+      "doc/dev/62",
+      "doc/dev/9",
+      "doc/dev/33",
+      "doc/dev/40",
+      "doc/dev/11",
+      "doc/dev/109",
+      "doc/dev/101",
+      "doc/dev/81",
+      "doc/dev/18",
+      "doc/dev/69",
+      "doc/dev/46",
+      "doc/dev/86",
+      "doc/dev/39",
+      "doc/dev/106",
+      "doc/dev/5",
+      "doc/dev/45",
+      "doc/dev/48",
+      "doc/dev/47",
+      "doc/dev/68",
+      "doc/dev/102",
+      "doc/dev/30",
+      "doc/dev/25",
+      "doc/dev/93",
+      "doc/dev/41",
+      "doc/dev/92",
+      "doc/dev/89",
+      "doc/dev/44",
+      "doc/dev/14",
+      "doc/dev/15",
+      "doc/dev/49",
+      "doc/dev/51",
+      "doc/dev/88",
+      "doc/dev/26",
+      "doc/dev/71",
+      "doc/dev/17",
+      "doc/dev/85",
+      "doc/dev/54",
+      "doc/dev/56"
+    ],
+    "205": [
+      "doc/dev/20",
+      "doc/dev/44",
+      "doc/dev/35",
+      "doc/dev/101",
+      "doc/dev/31",
+      "doc/dev/47",
+      "doc/dev/26",
+      "doc/dev/83",
+      "doc/dev/108",
+      "doc/dev/25",
+      "doc/dev/94",
+      "doc/dev/42",
+      "doc/dev/84",
+      "doc/dev/97",
+      "doc/dev/64",
+      "doc/dev/58",
+      "doc/dev/15",
+      "doc/dev/51",
+      "doc/dev/87",
+      "doc/dev/39",
+      "doc/dev/40",
+      "doc/dev/28",
+      "doc/dev/88",
+      "doc/dev/14",
+      "doc/dev/75",
+      "doc/dev/107",
+      "doc/dev/74",
+      "doc/dev/52",
+      "doc/dev/80",
+      "doc/dev/100",
+      "doc/dev/34",
+      "doc/dev/45",
+      "doc/dev/18",
+      "doc/dev/66",
+      "doc/dev/4",
+      "doc/dev/12",
+      "doc/dev/96",
+      "doc/dev/111",
+      "doc/dev/69",
+      "doc/dev/49"
+    ],
+    "206": [
+      "doc/dev/78",
+      "doc/dev/37",
+      "doc/dev/74",
+      "doc/dev/63",
+      "doc/dev/75",
+      "doc/dev/13",
+      "doc/dev/51",
+      "doc/dev/32",
+      "doc/dev/77",
+      "doc/dev/98",
+      "doc/dev/19",
+      "doc/dev/90",
+      "doc/dev/10",
+      "doc/dev/57",
+      "doc/dev/55",
+      "doc/dev/2",
+      "doc/dev/27",
+      "doc/dev/4",
+      "doc/dev/50",
+      "doc/dev/47",
+      "doc/dev/76",
+      "doc/dev/31",
+      "doc/dev/89",
+      "doc/dev/0",
+      "doc/dev/85",
+      "doc/dev/104",
+      "doc/dev/106",
+      "doc/dev/21",
+      "doc/dev/109",
+      "doc/dev/12",
+      "doc/dev/49",
+      "doc/dev/68",
+      "doc/dev/29",
+      "doc/dev/23",
+      "doc/dev/94",
+      "doc/dev/45",
+      "doc/dev/81",
+      "doc/dev/22",
+      "doc/dev/72",
+      "doc/dev/1"
+    ],
+    "207": [
+      "doc/dev/66",
+      "doc/dev/21",
+      "doc/dev/42",
+      "doc/dev/7",
+      "doc/dev/28",
+      "doc/dev/82",
+      "doc/dev/47",
+      "doc/dev/91",
+      "doc/dev/11",
+      "doc/dev/12",
+      "doc/dev/88",
+      "doc/dev/48",
+      "doc/dev/51",
+      "doc/dev/73",
+      "doc/dev/89",
+      "doc/dev/32",
+      "doc/dev/27",
+      "doc/dev/65",
+      "doc/dev/49",
+      "doc/dev/100",
+      "doc/dev/16",
+      "doc/dev/10",
+      "doc/dev/81",
+      "doc/dev/6",
+      "doc/dev/74",
+      "doc/dev/50",
+      "doc/dev/87",
+      "doc/dev/98",
+      "doc/dev/24",
+      "doc/dev/31",
+      "doc/dev/64",
+      "doc/dev/99",
+      "doc/dev/77",
+      "doc/dev/70",
+      "doc/dev/36",
+      "doc/dev/107",
+      "doc/dev/34",
+      "doc/dev/58",
+      "doc/dev/43",
+      "doc/dev/105"
+    ],
+    "208": [
+      "doc/dev/104",
+      "doc/dev/78",
+      "doc/dev/4",
+      "doc/dev/66",
+      "doc/dev/48",
+      "doc/dev/71",
+      "doc/dev/12",
+      "doc/dev/109",
+      "doc/dev/94",
+      "doc/dev/40",
+      "doc/dev/7",
+      "doc/dev/63",
+      "doc/dev/89",
+      "doc/dev/2",
+      "doc/dev/75",
+      "doc/dev/25",
+      "doc/dev/32",
+      "doc/dev/100",
+      "doc/dev/8",
+      "doc/dev/38",
+      "doc/dev/41",
+      "doc/dev/82",
+      "doc/dev/53",
+      "doc/dev/111",
+      "doc/dev/74",
+      "doc/dev/15",
+      "doc/dev/65",
+      "doc/dev/29",
+      "doc/dev/28",
+      "doc/dev/92",
+      "doc/dev/106",
+      "doc/dev/57",
+      "doc/dev/108",
+      "doc/dev/85",
+      "doc/dev/55",
+      "doc/dev/19",
+      "doc/dev/103",
+      "doc/dev/50",
+      "doc/dev/18",
+      "doc/dev/79"
+    ],
+    "209": [
+      "doc/dev/55",
+      "doc/dev/30",
+      "doc/dev/9",
+      "doc/dev/99",
+      "doc/dev/65",
+      "doc/dev/97",
+      "doc/dev/63",
+      "doc/dev/35",
+      "doc/dev/72",
+      "doc/dev/25",
+      "doc/dev/84",
+      "doc/dev/62",
+      "doc/dev/23",
+      "doc/dev/61",
+      "doc/dev/21",
+      "doc/dev/27",
+      "doc/dev/90",
+      "doc/dev/80",
+      "doc/dev/109",
+      "doc/dev/59",
+      "doc/dev/29",
+      "doc/dev/71",
+      "doc/dev/64",
+      "doc/dev/32",
+      "doc/dev/100",
+      "doc/dev/15",
+      "doc/dev/88",
+      "doc/dev/74",
+      "doc/dev/18",
+      "doc/dev/57",
+      "doc/dev/89",
+      "doc/dev/82",
+      "doc/dev/54",
+      "doc/dev/107",
+      "doc/dev/19",
+      "doc/dev/91",
+      "doc/dev/50",
+      "doc/dev/96",
+      "doc/dev/58",
+      "doc/dev/86"
+    ],
+    "210": [
+      "doc/dev/84",
+      "doc/dev/28",
+      "doc/dev/70",
+      "doc/dev/44",
+      "doc/dev/40",
+      "doc/dev/39",
+      "doc/dev/0",
+      "doc/dev/62",
+      "doc/dev/106",
+      "doc/dev/67",
+      "doc/dev/85",
+      "doc/dev/23",
+      "doc/dev/105",
+      "doc/dev/81",
+      "doc/dev/50",
+      "doc/dev/63",
+      "doc/dev/75",
+      "doc/dev/49",
+      "doc/dev/54",
+      "doc/dev/24",
+      "doc/dev/38",
+      "doc/dev/100",
+      "doc/dev/17",
+      "doc/dev/5",
+      "doc/dev/48",
+      "doc/dev/58",
+      "doc/dev/42",
+      "doc/dev/22",
+      "doc/dev/20",
+      "doc/dev/37",
+      "doc/dev/43",
+      "doc/dev/61",
+      "doc/dev/8",
+      "doc/dev/88",
+      "doc/dev/35",
+      "doc/dev/79",
+      "doc/dev/60",
+      "doc/dev/108",
+      "doc/dev/78",
+      "doc/dev/76"
+    ],
+    "211": [
+      "doc/dev/107",
+      "doc/dev/26",
+      "doc/dev/24",
+      "doc/dev/23",
+      "doc/dev/88",
+      "doc/dev/18",
+      "doc/dev/32",
+      "doc/dev/15",
+      "doc/dev/82",
+      "doc/dev/59",
+      "doc/dev/42",
+      "doc/dev/33",
+      "doc/dev/58",
+      "doc/dev/47",
+      "doc/dev/29",
+      "doc/dev/31",
+      "doc/dev/37",
+      "doc/dev/97",
+      "doc/dev/6",
+      "doc/dev/87",
+      "doc/dev/103",
+      "doc/dev/20",
+      "doc/dev/86",
+      "doc/dev/106",
+      "doc/dev/17",
+      "doc/dev/85",
+      "doc/dev/28",
+      "doc/dev/39",
+      "doc/dev/98",
+      "doc/dev/73",
+      "doc/dev/30",
+      "doc/dev/61",
+      "doc/dev/41",
+      "doc/dev/52",
+      "doc/dev/11",
+      "doc/dev/67",
+      "doc/dev/102",
+      "doc/dev/79",
+      "doc/dev/49",
+      "doc/dev/69"
+    ],
+    "212": [
+      "doc/dev/27",
+      "doc/dev/100",
+      "doc/dev/104",
+      "doc/dev/17",
+      "doc/dev/99",
+      "doc/dev/6",
+      "doc/dev/5",
+      "doc/dev/31",
+      "doc/dev/9",
+      "doc/dev/3",
+      "doc/dev/21",
+      "doc/dev/82",
+      "doc/dev/85",
+      "doc/dev/42",
+      "doc/dev/87",
+      "doc/dev/32",
+      "doc/dev/111",
+      "doc/dev/89",
+      "doc/dev/46",
+      "doc/dev/74",
+      "doc/dev/7",
+      "doc/dev/83",
+      "doc/dev/76",
+      "doc/dev/35",
+      "doc/dev/0",
+      "doc/dev/43",
+      "doc/dev/73",
+      "doc/dev/66",
+      "doc/dev/26",
+      "doc/dev/2",
+      "doc/dev/75",
+      "doc/dev/51",
+      "doc/dev/92",
+      "doc/dev/62",
+      "doc/dev/54",
+      "doc/dev/36",
+      "doc/dev/101",
+      "doc/dev/37",
+      "doc/dev/61",
+      "doc/dev/105"
+    ],
+    "213": [
+      "doc/dev/74",
+      "doc/dev/77",
+      "doc/dev/72",
+      "doc/dev/11",
+      "doc/dev/96",
+      "doc/dev/83",
+      "doc/dev/4",
+      "doc/dev/3",
+      "doc/dev/42",
+      "doc/dev/61",
+      "doc/dev/19",
+      "doc/dev/107",
+      "doc/dev/52",
+      "doc/dev/70",
+      "doc/dev/50",
+      "doc/dev/91",
+      "doc/dev/28",
+      "doc/dev/30",
+      "doc/dev/7",
+      "doc/dev/58",
+      "doc/dev/48",
+      "doc/dev/8",
+      "doc/dev/53",
+      "doc/dev/109",
+      "doc/dev/108",
+      "doc/dev/66",
+      "doc/dev/20",
+      "doc/dev/80",
+      "doc/dev/71",
+      "doc/dev/24",
+      "doc/dev/99",
+      "doc/dev/9",
+      "doc/dev/68",
+      "doc/dev/25",
+      "doc/dev/37",
+      "doc/dev/75",
+      "doc/dev/14",
+      "doc/dev/45",
+      "doc/dev/92",
+      "doc/dev/34"
+    ],
+    "214": [
+      "doc/dev/44",
+      "doc/dev/96",
+      "doc/dev/75",
+      "doc/dev/65",
+      "doc/dev/1",
+      "doc/dev/84",
+      "doc/dev/3",
+      "doc/dev/15",
+      "doc/dev/37",
+      "doc/dev/91",
+      "doc/dev/83",
+      "doc/dev/35",
+      "doc/dev/77",
+      "doc/dev/51",
+      "doc/dev/34",
+      "doc/dev/48",
+      "doc/dev/49",
+      "doc/dev/33",
+      "doc/dev/61",
+      "doc/dev/26",
+      "doc/dev/41",
+      "doc/dev/99",
+      "doc/dev/54",
+      "doc/dev/97",
+      "doc/dev/28",
+      "doc/dev/27",
+      "doc/dev/17",
+      "doc/dev/13",
+      "doc/dev/93",
+      "doc/dev/19",
+      "doc/dev/74",
+      "doc/dev/7",
+      "doc/dev/60",
+      "doc/dev/6",
+      "doc/dev/110",
+      "doc/dev/95",
+      "doc/dev/101",
+      "doc/dev/0",
+      "doc/dev/79",
+      "doc/dev/80"
+    ],
+    "215": [
+      "doc/dev/63",
+      "doc/dev/54",
+      "doc/dev/69",
+      "doc/dev/30",
+      "doc/dev/48",
+      "doc/dev/46",
+      "doc/dev/73",
+      "doc/dev/13",
+      "doc/dev/96",
+      "doc/dev/89",
+      "doc/dev/110",
+      "doc/dev/58",
+      "doc/dev/40",
+      "doc/dev/65",
+      "doc/dev/3",
+      "doc/dev/77",
+      "doc/dev/21",
+      "doc/dev/10",
+      "doc/dev/25",
+      "doc/dev/102",
+      "doc/dev/106",
+      "doc/dev/103",
+      "doc/dev/33",
+      "doc/dev/28",
+      "doc/dev/36",
+      "doc/dev/16",
+      "doc/dev/104",
+      "doc/dev/68",
+      "doc/dev/97",
+      "doc/dev/86",
+      "doc/dev/90",
+      "doc/dev/17",
+      "doc/dev/15",
+      "doc/dev/52",
+      "doc/dev/31",
+      "doc/dev/61",
+      "doc/dev/64",
+      "doc/dev/43",
+      "doc/dev/83",
+      "doc/dev/2"
+    ],
+    "216": [
+      "doc/dev/71",
+      "doc/dev/68",
+      "doc/dev/7",
+      "doc/dev/45",
+      "doc/dev/66",
+      "doc/dev/73",
+      "doc/dev/60",
+      "doc/dev/69",
+      "doc/dev/51",
+      "doc/dev/1",
+      "doc/dev/106",
+      "doc/dev/43",
+      "doc/dev/4",
+      "doc/dev/79",
+      "doc/dev/35",
+      "doc/dev/77",
+      "doc/dev/67",
+      "doc/dev/32",
+      "doc/dev/58",
+      "doc/dev/3",
+      "doc/dev/11",
+      "doc/dev/30",
+      "doc/dev/15",
+      "doc/dev/41",
+      "doc/dev/16",
+      "doc/dev/110",
+      "doc/dev/22",
+      "doc/dev/13",
+      "doc/dev/72",
+      "doc/dev/102",
+      "doc/dev/80",
+      "doc/dev/19",
+      "doc/dev/90",
+      "doc/dev/89",
+      "doc/dev/104",
+      "doc/dev/105",
+      "doc/dev/25",
+      "doc/dev/75",
+      "doc/dev/63",
+      "doc/dev/5"
+    ],
+    "217": [
+      "doc/dev/100",
+      "doc/dev/2",
+      "doc/dev/16",
+      "doc/dev/69",
+      "doc/dev/73",
+      "doc/dev/67",
+      "doc/dev/72",
+      "doc/dev/21",
+      "doc/dev/88",
+      "doc/dev/62",
+      "doc/dev/58",
+      "doc/dev/75",
+      "doc/dev/63",
+      "doc/dev/53",
+      "doc/dev/12",
+      "doc/dev/81",
+      "doc/dev/80",
+      "doc/dev/107",
+      "doc/dev/77",
+      "doc/dev/37",
+      "doc/dev/22",
+      "doc/dev/71",
+      "doc/dev/96",
+      "doc/dev/7",
+      "doc/dev/97",
+      "doc/dev/56",
+      "doc/dev/105",
+      "doc/dev/48",
+      "doc/dev/106",
+      "doc/dev/85",
+      "doc/dev/102",
+      "doc/dev/104",
+      "doc/dev/64",
+      "doc/dev/68",
+      "doc/dev/40",
+      "doc/dev/59",
+      "doc/dev/9",
+      "doc/dev/87",
+      "doc/dev/34",
+      "doc/dev/3"
+    ],
+    "218": [
+      "doc/dev/3",
+      "doc/dev/73",
+      "doc/dev/71",
+      "doc/dev/103",
+      "doc/dev/11",
+      "doc/dev/108",
+      "doc/dev/40",
+      "doc/dev/50",
+      "doc/dev/70",
+      "doc/dev/110",
+      "doc/dev/17",
+      "doc/dev/74",
+      "doc/dev/19",
+      "doc/dev/59",
+      "doc/dev/109",
+      "doc/dev/104",
+      "doc/dev/42",
+      "doc/dev/60",
+      "doc/dev/101",
+      "doc/dev/81",
+      "doc/dev/5",
+      "doc/dev/32",
+      "doc/dev/86",
+      "doc/dev/76",
+      "doc/dev/105",
+      "doc/dev/9",
+      "doc/dev/16",
+      "doc/dev/65",
+      "doc/dev/49",
+      "doc/dev/22",
+      "doc/dev/79",
+      "doc/dev/1",
+      "doc/dev/85",
+      "doc/dev/35",
+      "doc/dev/38",
+      "doc/dev/102",
+      "doc/dev/82",
+      "doc/dev/92",
+      "doc/dev/20",
+      "doc/dev/44"
+    ],
+    "219": [
+      "doc/dev/18",
+      "doc/dev/11",
+      "doc/dev/104",
+      "doc/dev/24",
+      "doc/dev/56",
+      "doc/dev/9",
+      "doc/dev/111",
+      "doc/dev/7",
+      "doc/dev/27",
+      "doc/dev/102",
+      "doc/dev/3",
+      "doc/dev/60",
+      "doc/dev/17",
+      "doc/dev/92",
+      "doc/dev/78",
+      "doc/dev/21",
+      "doc/dev/57",
+      "doc/dev/54",
+      "doc/dev/90",
+      "doc/dev/105",
+      "doc/dev/107",
+      "doc/dev/44",
+      "doc/dev/4",
+      "doc/dev/19",
+      "doc/dev/30",
+      "doc/dev/103",
+      "doc/dev/33",
+      "doc/dev/71",
+      "doc/dev/63",
+      "doc/dev/76",
+      "doc/dev/110",
+      "doc/dev/99",
+      "doc/dev/108",
+      "doc/dev/89",
+      "doc/dev/37",
+      "doc/dev/64",
+      "doc/dev/86",
+      "doc/dev/13",
+      "doc/dev/50",
+      "doc/dev/85"
+    ],
+    "220": [
+      "doc/dev/100",
+      "doc/dev/25",
+      "doc/dev/55",
+      "doc/dev/27",
+      "doc/dev/2",
+      "doc/dev/76",
+      "doc/dev/34",
+      "doc/dev/98",
+      "doc/dev/110",
+      "doc/dev/28",
+      "doc/dev/40",
+      "doc/dev/111",
+      "doc/dev/17",
+      "doc/dev/39",
+      "doc/dev/69",
+      "doc/dev/104",
+      "doc/dev/66",
+      "doc/dev/103",
+      "doc/dev/101",
+      "doc/dev/58",
+      "doc/dev/48",
+      "doc/dev/82",
+      "doc/dev/41",
+      "doc/dev/88",
+      "doc/dev/71",
+      "doc/dev/5",
+      "doc/dev/91",
+      "doc/dev/54",
+      "doc/dev/67",
+      "doc/dev/51",
+      "doc/dev/31",
+      "doc/dev/87",
+      "doc/dev/20",
+      "doc/dev/68",
+      "doc/dev/29",
+      "doc/dev/50",
+      "doc/dev/30",
+      "doc/dev/109",
+      "doc/dev/21",
+      "doc/dev/3"
+    ],
+    "221": [
+      "doc/dev/111",
+      "doc/dev/71",
+      "doc/dev/84",
+      "doc/dev/83",
+      "doc/dev/58",
+      "doc/dev/92",
+      "doc/dev/6",
+      "doc/dev/65",
+      "doc/dev/61",
+      "doc/dev/79",
+      "doc/dev/3",
+      "doc/dev/51",
+      "doc/dev/105",
+      "doc/dev/28",
+      "doc/dev/16",
+      "doc/dev/18",
+      "doc/dev/57",
+      "doc/dev/23",
+      "doc/dev/1",
+      "doc/dev/81",
+      "doc/dev/24",
+      "doc/dev/30",
+      "doc/dev/7",
+      "doc/dev/31",
+      "doc/dev/36",
+      "doc/dev/110",
+      "doc/dev/11",
+      "doc/dev/42",
+      "doc/dev/22",
+      "doc/dev/74",
+      "doc/dev/91",
+      "doc/dev/108",
+      "doc/dev/50",
+      "doc/dev/97",
+      "doc/dev/8",
+      "doc/dev/102",
+      "doc/dev/49",
+      "doc/dev/9",
+      "doc/dev/47",
+      "doc/dev/20"
+    ],
+    "222": [
+      "doc/dev/44",
+      "doc/dev/3",
+      "doc/dev/52",
+      "doc/dev/72",
+      "doc/dev/76",
+      "doc/dev/33",
+      "doc/dev/79",
+      "doc/dev/59",
+      "doc/dev/17",
+      "doc/dev/64",
+      "doc/dev/70",
+      "doc/dev/89",
+      "doc/dev/107",
+      "doc/dev/40",
+      "doc/dev/1",
+      "doc/dev/104",
+      "doc/dev/24",
+      "doc/dev/86",
+      "doc/dev/68",
+      "doc/dev/54",
+      "doc/dev/26",
+      "doc/dev/57",
+      "doc/dev/60",
+      "doc/dev/80",
+      "doc/dev/97",
+      "doc/dev/109",
+      "doc/dev/101",
+      "doc/dev/38",
+      "doc/dev/7",
+      "doc/dev/29",
+      "doc/dev/53",
+      "doc/dev/45",
+      "doc/dev/11",
+      "doc/dev/110",
+      "doc/dev/87",
+      "doc/dev/32",
+      "doc/dev/22",
+      "doc/dev/37",
+      "doc/dev/56",
+      "doc/dev/78"
+    ],
+    "223": [
+      "doc/dev/77",
+      "doc/dev/74",
+      "doc/dev/24",
+      "doc/dev/106",
+      "doc/dev/66",
+      "doc/dev/45",
+      "doc/dev/26",
+      "doc/dev/33",
+      "doc/dev/9",
+      "doc/dev/110",
+      "doc/dev/89",
+      "doc/dev/67",
+      "doc/dev/4",
+      "doc/dev/42",
+      "doc/dev/63",
+      "doc/dev/46",
+      "doc/dev/92",
+      "doc/dev/14",
+      "doc/dev/35",
+      "doc/dev/5",
+      "doc/dev/43",
+      "doc/dev/73",
+      "doc/dev/79",
+      "doc/dev/36",
+      "doc/dev/95",
+      "doc/dev/37",
+      "doc/dev/99",
+      "doc/dev/101",
+      "doc/dev/107",
+      "doc/dev/29",
+      "doc/dev/41",
+      "doc/dev/69",
+      "doc/dev/7",
+      "doc/dev/80",
+      "doc/dev/31",
+      "doc/dev/19",
+      "doc/dev/13",
+      "doc/dev/83",
+      "doc/dev/60",
+      "doc/dev/54"
+    ],
+    "224": [
+      "doc/dev/102",
+      "doc/dev/81",
+      "doc/dev/4",
+      "doc/dev/35",
+      "doc/dev/75",
+      "doc/dev/79",
+      "doc/dev/28",
+      "doc/dev/22",
+      "doc/dev/49",
+      "doc/dev/18",
+      "doc/dev/66",
+      "doc/dev/93",
+      "doc/dev/104",
+      "doc/dev/56",
+      "doc/dev/13",
+      "doc/dev/1",
+      "doc/dev/98",
+      "doc/dev/15",
+      "doc/dev/100",
+      "doc/dev/88",
+      "doc/dev/5",
+      "doc/dev/87",
+      "doc/dev/16",
+      "doc/dev/26",
+      "doc/dev/45",
+      "doc/dev/40",
+      "doc/dev/80",
+      "doc/dev/94",
+      "doc/dev/85",
+      "doc/dev/61",
+      "doc/dev/41",
+      "doc/dev/54",
+      "doc/dev/24",
+      "doc/dev/74",
+      "doc/dev/86",
+      "doc/dev/51",
+      "doc/dev/33",
+      "doc/dev/89",
+      "doc/dev/55",
+      "doc/dev/10"
+    ],
+    "225": [
+      "doc/dev/11",
+      "doc/dev/56",
+      "doc/dev/6",
+      "doc/dev/45",
+      "doc/dev/79",
+      "doc/dev/29",
+      "doc/dev/5",
+      "doc/dev/35",
+      "doc/dev/96",
+      "doc/dev/24",
+      "doc/dev/10",
+      "doc/dev/95",
+      "doc/dev/26",
+      "doc/dev/50",
+      "doc/dev/106",
+      "doc/dev/81",
+      "doc/dev/38",
+      "doc/dev/31",
+      "doc/dev/80",
+      "doc/dev/86",
+      "doc/dev/60",
+      "doc/dev/102",
+      "doc/dev/109",
+      "doc/dev/9",
+      "doc/dev/78",
+      "doc/dev/17",
+      "doc/dev/91",
+      "doc/dev/69",
+      "doc/dev/36",
+      "doc/dev/110",
+      "doc/dev/48",
+      "doc/dev/94",
+      "doc/dev/101",
+      "doc/dev/76",
+      "doc/dev/18",
+      "doc/dev/7",
+      "doc/dev/30",
+      "doc/dev/19",
+      "doc/dev/107",
+      "doc/dev/42"
+    ],
+    "226": [
+      "doc/dev/35",
+      "doc/dev/14",
+      "doc/dev/8",
+      "doc/dev/72",
+      "doc/dev/36",
+      "doc/dev/77",
+      "doc/dev/12",
+      "doc/dev/34",
+      "doc/dev/38",
+      "doc/dev/57",
+      "doc/dev/81",
+      "doc/dev/28",
+      "doc/dev/87",
+      "doc/dev/65",
+      "doc/dev/5",
+      "doc/dev/80",
+      "doc/dev/76",
+      "doc/dev/75",
+      "doc/dev/62",
+      "doc/dev/89",
+      "doc/dev/73",
+      "doc/dev/26",
+      "doc/dev/61",
+      "doc/dev/85",
+      "doc/dev/16",
+      "doc/dev/6",
+      "doc/dev/2",
+      "doc/dev/103",
+      "doc/dev/111",
+      "doc/dev/53",
+      "doc/dev/109",
+      "doc/dev/84",
+      "doc/dev/11",
+      "doc/dev/78",
+      "doc/dev/17",
+      "doc/dev/107",
+      "doc/dev/90",
+      "doc/dev/79",
+      "doc/dev/104",
+      "doc/dev/60"
+    ],
+    "227": [
+      "doc/dev/16",
+      "doc/dev/105",
+      "doc/dev/28",
+      "doc/dev/7",
+      "doc/dev/15",
+      "doc/dev/33",
+      "doc/dev/59",
+      "doc/dev/64",
+      "doc/dev/34",
+      "doc/dev/92",
+      "doc/dev/26",
+      "doc/dev/48",
+      "doc/dev/74",
+      "doc/dev/63",
+      "doc/dev/30",
+      "doc/dev/10",
+      "doc/dev/57",
+      "doc/dev/78",
+      "doc/dev/90",
+      "doc/dev/54",
+      "doc/dev/43",
+      "doc/dev/24",
+      "doc/dev/101",
+      "doc/dev/49",
+      "doc/dev/39",
+      "doc/dev/87",
+      "doc/dev/41",
+      "doc/dev/77",
+      "doc/dev/37",
+      "doc/dev/111",
+      "doc/dev/84",
+      "doc/dev/45",
+      "doc/dev/27",
+      "doc/dev/82",
+      "doc/dev/61",
+      "doc/dev/35",
+      "doc/dev/47",
+      "doc/dev/86",
+      "doc/dev/94",
+      "doc/dev/17"
+    ],
+    "228": [
+      "doc/dev/35",
+      "doc/dev/66",
+      "doc/dev/46",
+      "doc/dev/49",
+      "doc/dev/24",
+      "doc/dev/0",
+      "doc/dev/58",
+      "doc/dev/110",
+      "doc/dev/12",
+      "doc/dev/6",
+      "doc/dev/39",
+      "doc/dev/63",
+      "doc/dev/100",
+      "doc/dev/62",
+      "doc/dev/8",
+      "doc/dev/32",
+      "doc/dev/13",
+      "doc/dev/16",
+      "doc/dev/86",
+      "doc/dev/30",
+      "doc/dev/107",
+      "doc/dev/70",
+      "doc/dev/85",
+      "doc/dev/57",
+      "doc/dev/101",
+      "doc/dev/34",
+      "doc/dev/18",
+      "doc/dev/56",
+      "doc/dev/43",
+      "doc/dev/71",
+      "doc/dev/31",
+      "doc/dev/28",
+      "doc/dev/36",
+      "doc/dev/10",
+      "doc/dev/51",
+      "doc/dev/55",
+      "doc/dev/7",
+      "doc/dev/17",
+      "doc/dev/65",
+      "doc/dev/89"
+    ],
+    "229": [
+      "doc/dev/52",
+      "doc/dev/62",
+      "doc/dev/36",
+      "doc/dev/48",
+      "doc/dev/55",
+      "doc/dev/21",
+      "doc/dev/78",
+      "doc/dev/108",
+      "doc/dev/16",
+      "doc/dev/56",
+      "doc/dev/81",
+      "doc/dev/54",
+      "doc/dev/110",
+      "doc/dev/58",
+      "doc/dev/39",
+      "doc/dev/93",
+      "doc/dev/82",
+      "doc/dev/19",
+      "doc/dev/46",
+      "doc/dev/50",
+      "doc/dev/43",
+      "doc/dev/5",
+      "doc/dev/101",
+      "doc/dev/89",
+      "doc/dev/67",
+      "doc/dev/90",
+      "doc/dev/64",
+      "doc/dev/57",
+      "doc/dev/98",
+      "doc/dev/96",
+      "doc/dev/32",
+      "doc/dev/31",
+      "doc/dev/111",
+      "doc/dev/37",
+      "doc/dev/77",
+      "doc/dev/84",
+      "doc/dev/60",
+      "doc/dev/11",
+      "doc/dev/95",
+      "doc/dev/85"
+    ],
+    "230": [
+      "doc/dev/59",
+      "doc/dev/54",
+      "doc/dev/106",
+      "doc/dev/15",
+      "doc/dev/19",
+      "doc/dev/61",
+      "doc/dev/0",
+      "doc/dev/94",
+      "doc/dev/74",
+      "doc/dev/97",
+      "doc/dev/67",
+      "doc/dev/105",
+      "doc/dev/36",
+      "doc/dev/40",
+      "doc/dev/9",
+      "doc/dev/102",
+      "doc/dev/31",
+      "doc/dev/82",
+      "doc/dev/11",
+      "doc/dev/60",
+      "doc/dev/52",
+      "doc/dev/23",
+      "doc/dev/6",
+      "doc/dev/18",
+      "doc/dev/20",
+      "doc/dev/42",
+      "doc/dev/109",
+      "doc/dev/46",
+      "doc/dev/1",
+      "doc/dev/86",
+      "doc/dev/2",
+      "doc/dev/22",
+      "doc/dev/26",
+      "doc/dev/90",
+      "doc/dev/37",
+      "doc/dev/76",
+      "doc/dev/108",
+      "doc/dev/80",
+      "doc/dev/73",
+      "doc/dev/27"
+    ],
+    "231": [
+      "doc/dev/0",
+      "doc/dev/63",
+      "doc/dev/3",
+      "doc/dev/73",
+      "doc/dev/108",
+      "doc/dev/40",
+      "doc/dev/11",
+      "doc/dev/78",
+      "doc/dev/64",
+      "doc/dev/21",
+      "doc/dev/79",
+      "doc/dev/42",
+      "doc/dev/20",
+      "doc/dev/101",
+      "doc/dev/54",
+      "doc/dev/66",
+      "doc/dev/23",
+      "doc/dev/84",
+      "doc/dev/93",
+      "doc/dev/111",
+      "doc/dev/109",
+      "doc/dev/51",
+      "doc/dev/69",
+      "doc/dev/102",
+      "doc/dev/26",
+      "doc/dev/72",
+      "doc/dev/56",
+      "doc/dev/98",
+      "doc/dev/14",
+      "doc/dev/30",
+      "doc/dev/5",
+      "doc/dev/18",
+      "doc/dev/67",
+      "doc/dev/10",
+      "doc/dev/88",
+      "doc/dev/32",
+      "doc/dev/38",
+      "doc/dev/37",
+      "doc/dev/36",
+      "doc/dev/7"
+    ],
+    "232": [
+      "doc/dev/94",
+      "doc/dev/111",
+      "doc/dev/13",
+      "doc/dev/24",
+      "doc/dev/40",
+      "doc/dev/28",
+      "doc/dev/76",
+      "doc/dev/64",
+      "doc/dev/84",
+      "doc/dev/48",
+      "doc/dev/83",
+      "doc/dev/38",
+      "doc/dev/97",
+      "doc/dev/43",
+      "doc/dev/1",
+      "doc/dev/58",
+      "doc/dev/53",
+      "doc/dev/33",
+      "doc/dev/18",
+      "doc/dev/11",
+      "doc/dev/10",
+      "doc/dev/89",
+      "doc/dev/69",
+      "doc/dev/6",
+      "doc/dev/21",
+      "doc/dev/72",
+      "doc/dev/82",
+      "doc/dev/5",
+      "doc/dev/37",
+      "doc/dev/85",
+      "doc/dev/108",
+      "doc/dev/103",
+      "doc/dev/109",
+      "doc/dev/51",
+      "doc/dev/57",
+      "doc/dev/95",
+      "doc/dev/56",
+      "doc/dev/47",
+      "doc/dev/101",
+      "doc/dev/59"
+    ],
+    "233": [
+      "doc/dev/52",
+      "doc/dev/99",
+      "doc/dev/46",
+      "doc/dev/15",
+      "doc/dev/111",
+      "doc/dev/12",
+      "doc/dev/38",
+      "doc/dev/33",
+      "doc/dev/29",
+      "doc/dev/85",
+      "doc/dev/96",
+      "doc/dev/109",
+      "doc/dev/37",
+      "doc/dev/50",
+      "doc/dev/62",
+      "doc/dev/68",
+      "doc/dev/90",
+      "doc/dev/25",
+      "doc/dev/27",
+      "doc/dev/55",
+      "doc/dev/65",
+      "doc/dev/70",
+      "doc/dev/30",
+      "doc/dev/45",
+      "doc/dev/8",
+      "doc/dev/17",
+      "doc/dev/71",
+      "doc/dev/95",
+      "doc/dev/60",
+      "doc/dev/36",
+      "doc/dev/105",
+      "doc/dev/6",
+      "doc/dev/64",
+      "doc/dev/103",
+      "doc/dev/93",
+      "doc/dev/56",
+      "doc/dev/54",
+      "doc/dev/9",
+      "doc/dev/83",
+      "doc/dev/69"
+    ],
+    "234": [
+      "doc/dev/106",
+      "doc/dev/96",
+      "doc/dev/13",
+      "doc/dev/9",
+      "doc/dev/45",
+      "doc/dev/22",
+      "doc/dev/65",
+      "doc/dev/82",
+      "doc/dev/52",
+      "doc/dev/70",
+      "doc/dev/61",
+      "doc/dev/49",
+      "doc/dev/108",
+      "doc/dev/20",
+      "doc/dev/104",
+      "doc/dev/66",
+      "doc/dev/94",
+      "doc/dev/76",
+      "doc/dev/58",
+      "doc/dev/75",
+      "doc/dev/12",
+      "doc/dev/64",
+      "doc/dev/15",
+      "doc/dev/36",
+      "doc/dev/48",
+      "doc/dev/81",
+      "doc/dev/87",
+      "doc/dev/83",
+      "doc/dev/95",
+      "doc/dev/86",
+      "doc/dev/90",
+      "doc/dev/39",
+      "doc/dev/38",
+      "doc/dev/73",
+      "doc/dev/79",
+      "doc/dev/56",
+      "doc/dev/31",
+      "doc/dev/80",
+      "doc/dev/44",
+      "doc/dev/53"
+    ],
+    "235": [
+      "doc/dev/2",
+      "doc/dev/38",
+      "doc/dev/25",
+      "doc/dev/79",
+      "doc/dev/108",
+      "doc/dev/66",
+      "doc/dev/87",
+      "doc/dev/29",
+      "doc/dev/15",
+      "doc/dev/97",
+      "doc/dev/21",
+      "doc/dev/50",
+      "doc/dev/109",
+      "doc/dev/106",
+      "doc/dev/102",
+      "doc/dev/42",
+      "doc/dev/110",
+      "doc/dev/54",
+      "doc/dev/26",
+      "doc/dev/31",
+      "doc/dev/60",
+      "doc/dev/96",
+      "doc/dev/73",
+      "doc/dev/95",
+      "doc/dev/1",
+      "doc/dev/59",
+      "doc/dev/4",
+      "doc/dev/51",
+      "doc/dev/9",
+      "doc/dev/7",
+      "doc/dev/47",
+      "doc/dev/45",
+      "doc/dev/18",
+      "doc/dev/28",
+      "doc/dev/3",
+      "doc/dev/89",
+      "doc/dev/57",
+      "doc/dev/90",
+      "doc/dev/71",
+      "doc/dev/46"
+    ],
+    "236": [
+      "doc/dev/80",
+      "doc/dev/109",
+      "doc/dev/16",
+      "doc/dev/8",
+      "doc/dev/67",
+      "doc/dev/32",
+      "doc/dev/77",
+      "doc/dev/24",
+      "doc/dev/44",
+      "doc/dev/108",
+      "doc/dev/7",
+      "doc/dev/41",
+      "doc/dev/106",
+      "doc/dev/111",
+      "doc/dev/22",
+      "doc/dev/97",
+      "doc/dev/85",
+      "doc/dev/82",
+      "doc/dev/9",
+      "doc/dev/69",
+      "doc/dev/56",
+      "doc/dev/54",
+      "doc/dev/38",
+      "doc/dev/92",
+      "doc/dev/74",
+      "doc/dev/3",
+      "doc/dev/48",
+      "doc/dev/107",
+      "doc/dev/103",
+      "doc/dev/33",
+      "doc/dev/42",
+      "doc/dev/27",
+      "doc/dev/1",
+      "doc/dev/89",
+      "doc/dev/11",
+      "doc/dev/81",
+      "doc/dev/18",
+      "doc/dev/100",
+      "doc/dev/61",
+      "doc/dev/64"
+    ],
+    "237": [
+      "doc/dev/33",
+      "doc/dev/76",
+      "doc/dev/23",
+      "doc/dev/53",
+      "doc/dev/96",
+      "doc/dev/75",
+      "doc/dev/69",
+      "doc/dev/89",
+      "doc/dev/8",
+      "doc/dev/85",
+      "doc/dev/100",
+      "doc/dev/72",
+      "doc/dev/102",
+      "doc/dev/104",
+      "doc/dev/39",
+      "doc/dev/29",
+      "doc/dev/57",
+      "doc/dev/91",
+      "doc/dev/40",
+      "doc/dev/22",
+      "doc/dev/107",
+      "doc/dev/38",
+      "doc/dev/49",
+      "doc/dev/87",
+      "doc/dev/24",
+      "doc/dev/62",
+      "doc/dev/43",
+      "doc/dev/6",
+      "doc/dev/81",
+      "doc/dev/67",
+      "doc/dev/63",
+      "doc/dev/17",
+      "doc/dev/95",
+      "doc/dev/21",
+      "doc/dev/36",
+      "doc/dev/83",
+      "doc/dev/66",
+      "doc/dev/4",
+      "doc/dev/3",
+      "doc/dev/48"
+    ],
+    "238": [
+      "doc/dev/96",
+      "doc/dev/73",
+      "doc/dev/27",
+      "doc/dev/77",
+      "doc/dev/38",
+      "doc/dev/14",
+      "doc/dev/105",
+      "doc/dev/16",
+      "doc/dev/26",
+      "doc/dev/104",
+      "doc/dev/103",
+      "doc/dev/57",
+      "doc/dev/100",
+      "doc/dev/62",
+      "doc/dev/76",
+      "doc/dev/68",
+      "doc/dev/6",
+      "doc/dev/15",
+      "doc/dev/5",
+      "doc/dev/44",
+      "doc/dev/20",
+      "doc/dev/42",
+      "doc/dev/53",
+      "doc/dev/18",
+      "doc/dev/56",
+      "doc/dev/10",
+      "doc/dev/59",
+      "doc/dev/106",
+      "doc/dev/50",
+      "doc/dev/64",
+      "doc/dev/11",
+      "doc/dev/107",
+      "doc/dev/46",
+      "doc/dev/1",
+      "doc/dev/74",
+      "doc/dev/69",
+      "doc/dev/28",
+      "doc/dev/67",
+      "doc/dev/22",
+      "doc/dev/78"
+    ],
+    "239": [
+      "doc/dev/24",
+      "doc/dev/61",
+      "doc/dev/76",
+      "doc/dev/29",
+      "doc/dev/111",
+      "doc/dev/49",
+      "doc/dev/62",
+      "doc/dev/87",
+      "doc/dev/39",
+      "doc/dev/33",
+      "doc/dev/19",
+      "doc/dev/52",
+      "doc/dev/110",
+      "doc/dev/94",
+      "doc/dev/101",
+      "doc/dev/9",
+      "doc/dev/42",
+      "doc/dev/86",
+      "doc/dev/102",
+      "doc/dev/37",
+      "doc/dev/18",
+      "doc/dev/82",
+      "doc/dev/84",
+      "doc/dev/73",
+      "doc/dev/23",
+      "doc/dev/68",
+      "doc/dev/97",
+      "doc/dev/71",
+      "doc/dev/53",
+      "doc/dev/5",
+      "doc/dev/7",
+      "doc/dev/91",
+      "doc/dev/10",
+      "doc/dev/63",
+      "doc/dev/81",
+      "doc/dev/107",
+      "doc/dev/20",
+      "doc/dev/46",
+      "doc/dev/99",
+      "doc/dev/14"
+    ],
+    "240": [
+      "doc/dev/29",
+      "doc/dev/57",
+      "doc/dev/48",
+      "doc/dev/78",
+      "doc/dev/87",
+      "doc/dev/106",
+      "doc/dev/103",
+      "doc/dev/19",
+      "doc/dev/31",
+      "doc/dev/42",
+      "doc/dev/20",
+      "doc/dev/65",
+      "doc/dev/96",
+      "doc/dev/71",
+      "doc/dev/33",
+      "doc/dev/15",
+      "doc/dev/81",
+      "doc/dev/97",
+      "doc/dev/56",
+      "doc/dev/85",
+      "doc/dev/95",
+      "doc/dev/39",
+      "doc/dev/2",
+      "doc/dev/3",
+      "doc/dev/5",
+      "doc/dev/105",
+      "doc/dev/93",
+      "doc/dev/100",
+      "doc/dev/23",
+      "doc/dev/90",
+      "doc/dev/88",
+      "doc/dev/53",
+      "doc/dev/35",
+      "doc/dev/26",
+      "doc/dev/66",
+      "doc/dev/94",
+      "doc/dev/47",
+      "doc/dev/52",
+      "doc/dev/84",
+      "doc/dev/12"
+    ]
+  },
+  "decisions": [
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 151
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/plain": 0.475,
+        "enlarge-line/retry": 0.725,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.725,
+        "native-line/plain": 0.375,
+        "native-line/retry": 0.725
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 97,
+        "screen": 16
+      },
+      "cost": 113,
+      "gate_scores": {
+        "native-block/plain": 0.6111111111111112,
+        "native-block/retry": 0.6944444444444444,
+        "native-line/retry": 0.6944444444444444
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 87,
+        "screen": 30
+      },
+      "cost": 117,
+      "gate_scores": {
+        "native-block/plain": 0.5625,
+        "native-block/retry": 0.65625,
+        "native-line/retry": 0.65625
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 67,
+        "screen": 59
+      },
+      "cost": 126,
+      "gate_scores": {
+        "native-block/plain": 0.5416666666666666,
+        "native-block/retry": 0.6666666666666666,
+        "native-line/retry": 0.6666666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 201,
+      "shortlist": [
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 147
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 94,
+        "screen": 15
+      },
+      "cost": 109,
+      "gate_scores": {
+        "native-block/plain": 0.6111111111111112,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.7777777777777778
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "native-block/plain",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 82,
+        "screen": 31
+      },
+      "cost": 113,
+      "gate_scores": {
+        "native-block/plain": 0.625,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "native-block/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 87,
+        "screen": 60
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 202,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 146
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.875,
+        "native-block/plain": 0.8,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.6,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 132,
+        "screen": 14
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 118,
+        "screen": 28
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.90625,
+        "native-block/retry": 0.84375,
+        "native-line/retry": 0.84375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 88,
+        "screen": 58
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 203,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 150
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.425,
+        "native-line/retry": 0.85
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 99,
+        "screen": 15
+      },
+      "cost": 114,
+      "gate_scores": {
+        "enlarge-line/plain": 0.5277777777777778,
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-line/retry": 0.8611111111111112
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "enlarge-line/retry",
+        "enlarge-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 30
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.84375,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.84375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 60
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.7916666666666666,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 204,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 148
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/plain": 0.575,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.625,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.4,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 14
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 119,
+        "screen": 29
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.78125,
+        "native-line/retry": 0.78125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 58
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 205,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 144
+      },
+      "cost": 144,
+      "gate_scores": {
+        "enlarge-line/plain": 0.725,
+        "enlarge-line/retry": 0.9,
+        "native-block/plain": 0.8,
+        "native-block/retry": 0.875,
+        "native-line/plain": 0.675,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 89,
+        "screen": 15
+      },
+      "cost": 104,
+      "gate_scores": {
+        "native-block/plain": 0.8333333333333334,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/plain": 0.6944444444444444
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "native-line/plain",
+        "native-block/plain",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 108,
+        "screen": 27
+      },
+      "cost": 135,
+      "gate_scores": {
+        "enlarge-line/retry": 0.96875,
+        "native-block/plain": 0.84375,
+        "native-line/plain": 0.6875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "native-line/plain",
+        "native-block/plain",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 64,
+        "screen": 56
+      },
+      "cost": 120,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9583333333333334,
+        "native-block/plain": 0.7916666666666666,
+        "native-block/retry": 0.9166666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 206,
+      "shortlist": [
+        "native-block/plain",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 148
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.875,
+        "native-block/plain": 0.775,
+        "native-block/retry": 0.875,
+        "native-line/plain": 0.55,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 132,
+        "screen": 16
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8888888888888888,
+        "native-block/plain": 0.7777777777777778,
+        "native-line/retry": 0.8888888888888888
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "native-block/plain",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 116,
+        "screen": 32
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.90625,
+        "native-block/plain": 0.78125,
+        "native-line/retry": 0.90625
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "native-block/plain",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 62,
+        "screen": 60
+      },
+      "cost": 122,
+      "gate_scores": {
+        "native-block/plain": 0.75,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 207,
+      "shortlist": [
+        "native-line/retry",
+        "native-block/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 148
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/plain": 0.6,
+        "enlarge-line/retry": 0.8,
+        "native-block/plain": 0.7,
+        "native-block/retry": 0.75,
+        "native-line/plain": 0.525,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 126,
+        "screen": 14
+      },
+      "cost": 140,
+      "gate_scores": {
+        "enlarge-line/plain": 0.5555555555555556,
+        "native-block/retry": 0.7222222222222222,
+        "native-line/plain": 0.4722222222222222
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "enlarge-line/plain",
+        "native-block/retry",
+        "native-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 87,
+        "screen": 29
+      },
+      "cost": 116,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.625,
+        "native-block/retry": 0.6875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 65,
+        "screen": 59
+      },
+      "cost": 124,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/plain": 0.6666666666666666,
+        "native-block/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 208,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.45,
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.775,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 135,
+        "screen": 14
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.7777777777777778,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 121,
+        "screen": 28
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.78125,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 91,
+        "screen": 58
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7083333333333334,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 209,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.6,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.725,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.525,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 98,
+        "screen": 15
+      },
+      "cost": 113,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8055555555555556,
+        "native-block/plain": 0.6944444444444444,
+        "native-block/retry": 0.7777777777777778
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "native-block/plain",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 119,
+        "screen": 30
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.78125,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.71875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 64,
+        "screen": 61
+      },
+      "cost": 125,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/plain": 0.6666666666666666,
+        "native-block/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 210,
+      "shortlist": [
+        "native-block/plain",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 150
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/plain": 0.5,
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.775,
+        "native-line/plain": 0.45,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 16
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7222222222222222,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 30
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.71875,
+        "native-block/retry": 0.71875,
+        "native-line/retry": 0.71875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "native-line/retry",
+        "native-block/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 66,
+        "screen": 60
+      },
+      "cost": 126,
+      "gate_scores": {
+        "native-block/plain": 0.5833333333333334,
+        "native-block/retry": 0.6666666666666666,
+        "native-line/retry": 0.6666666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 211,
+      "shortlist": [
+        "native-line/retry",
+        "native-block/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 145
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/plain": 0.625,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.45,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 132,
+        "screen": 12
+      },
+      "cost": 144,
+      "gate_scores": {
+        "enlarge-line/plain": 0.5833333333333334,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 118,
+        "screen": 27
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 55
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 212,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 152
+      },
+      "cost": 152,
+      "gate_scores": {
+        "enlarge-line/plain": 0.525,
+        "enlarge-line/retry": 0.775,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.775,
+        "native-line/plain": 0.425,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 131,
+        "screen": 13
+      },
+      "cost": 144,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7777777777777778,
+        "native-block/plain": 0.6666666666666666,
+        "native-line/plain": 0.3888888888888889
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 124,
+        "screen": 28
+      },
+      "cost": 152,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 92,
+        "screen": 60
+      },
+      "cost": 152,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 213,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 146
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/plain": 0.6,
+        "enlarge-line/retry": 0.9,
+        "native-block/plain": 0.625,
+        "native-block/retry": 0.875,
+        "native-line/plain": 0.375,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 132,
+        "screen": 14
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8888888888888888,
+        "native-block/retry": 0.8888888888888888,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 118,
+        "screen": 28
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 56
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 214,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 147
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.75,
+        "native-block/retry": 0.85,
+        "native-line/plain": 0.575,
+        "native-line/retry": 0.85
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 96,
+        "screen": 15
+      },
+      "cost": 111,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/plain": 0.7222222222222222,
+        "native-block/retry": 0.8611111111111112
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "native-block/plain",
+        "native-block/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 86,
+        "screen": 29
+      },
+      "cost": 115,
+      "gate_scores": {
+        "enlarge-line/retry": 0.84375,
+        "native-block/plain": 0.71875,
+        "native-block/retry": 0.84375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "native-block/plain",
+        "native-block/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 88,
+        "screen": 59
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/retry": 0.7916666666666666,
+        "native-line/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 215,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 146
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/plain": 0.7,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.575,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 130,
+        "screen": 16
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 115,
+        "screen": 31
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.78125,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 62,
+        "screen": 60
+      },
+      "cost": 122,
+      "gate_scores": {
+        "enlarge-line/plain": 0.625,
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 216,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "enlarge-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 145
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.775,
+        "native-block/plain": 0.775,
+        "native-block/retry": 0.85,
+        "native-line/plain": 0.6,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 96,
+        "screen": 13
+      },
+      "cost": 109,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-line/plain": 0.5555555555555556,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "native-line/plain",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 85,
+        "screen": 28
+      },
+      "cost": 113,
+      "gate_scores": {
+        "enlarge-line/plain": 0.59375,
+        "enlarge-line/retry": 0.75,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "enlarge-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 87,
+        "screen": 58
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 217,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.575,
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.575,
+        "native-block/retry": 0.725,
+        "native-line/plain": 0.45,
+        "native-line/retry": 0.7
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 15
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.7222222222222222,
+        "native-line/retry": 0.6944444444444444
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 29
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.71875,
+        "native-line/retry": 0.6875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 59
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.6666666666666666,
+        "native-line/retry": 0.625
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 218,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.425,
+        "enlarge-line/retry": 0.775,
+        "native-block/plain": 0.725,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.45,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 135,
+        "screen": 14
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.7777777777777778,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 29
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.84375,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 92,
+        "screen": 57
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 219,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 146
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.775,
+        "native-block/plain": 0.725,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.575,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 133,
+        "screen": 13
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/plain": 0.6388888888888888,
+        "native-block/plain": 0.7222222222222222,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "native-block/plain",
+        "enlarge-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 118,
+        "screen": 28
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.78125,
+        "native-line/retry": 0.78125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 57
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7083333333333334,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 220,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 150
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/plain": 0.525,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.775,
+        "native-line/plain": 0.4,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 16
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.7777777777777778,
+        "native-line/retry": 0.7777777777777778
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 118,
+        "screen": 32
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 88,
+        "screen": 62
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.7083333333333334,
+        "native-line/retry": 0.7083333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 221,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 147
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/plain": 0.625,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.725,
+        "native-block/retry": 0.9,
+        "native-line/plain": 0.5,
+        "native-line/retry": 0.85
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 13
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/plain": 0.4722222222222222
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 86,
+        "screen": 29
+      },
+      "cost": 115,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/plain": 0.71875,
+        "native-block/retry": 0.9375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 58
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 222,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 151
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.8,
+        "native-block/plain": 0.6,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.375,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 100,
+        "screen": 15
+      },
+      "cost": 115,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8055555555555556,
+        "native-block/plain": 0.5833333333333334,
+        "native-block/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 31
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.78125,
+        "native-block/retry": 0.78125,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 62
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 223,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 148
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/plain": 0.625,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 14
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/plain": 0.6666666666666666,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 88,
+        "screen": 28
+      },
+      "cost": 116,
+      "gate_scores": {
+        "enlarge-line/plain": 0.59375,
+        "enlarge-line/retry": 0.84375,
+        "native-line/retry": 0.84375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "enlarge-line/retry",
+        "enlarge-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 58
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 224,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.4,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 15
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8055555555555556,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 29
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.84375,
+        "native-line/retry": 0.78125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 60
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 225,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 148
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/plain": 0.575,
+        "enlarge-line/retry": 0.9,
+        "native-block/plain": 0.7,
+        "native-block/retry": 0.85,
+        "native-line/plain": 0.425,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 14
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8888888888888888,
+        "native-block/retry": 0.8611111111111112,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 28
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.84375,
+        "native-line/retry": 0.78125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 58
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 226,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 150
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/plain": 0.525,
+        "enlarge-line/retry": 0.8,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.45,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 134,
+        "screen": 16
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8055555555555556,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 87,
+        "screen": 30
+      },
+      "cost": 117,
+      "gate_scores": {
+        "native-block/plain": 0.625,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "native-line/retry",
+        "native-block/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 61
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 227,
+      "shortlist": [
+        "native-line/retry",
+        "native-block/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 150
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/plain": 0.65,
+        "enlarge-line/retry": 0.925,
+        "native-block/plain": 0.75,
+        "native-block/retry": 0.9,
+        "native-line/plain": 0.525,
+        "native-line/retry": 0.9
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 135,
+        "screen": 15
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/retry": 0.9166666666666666
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 30
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.90625,
+        "native-block/retry": 0.90625,
+        "native-line/retry": 0.90625
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 60
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/retry": 0.9166666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 228,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.575,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.85,
+        "native-line/plain": 0.5,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 135,
+        "screen": 14
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8611111111111112,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 122,
+        "screen": 27
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8125,
+        "native-block/retry": 0.84375,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 91,
+        "screen": 58
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.7916666666666666,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 229,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.525,
+        "enlarge-line/retry": 0.725,
+        "native-block/plain": 0.625,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 96,
+        "screen": 15
+      },
+      "cost": 111,
+      "gate_scores": {
+        "native-block/plain": 0.5833333333333334,
+        "native-block/retry": 0.7777777777777778,
+        "native-line/retry": 0.7222222222222222
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "native-block/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 85,
+        "screen": 30
+      },
+      "cost": 115,
+      "gate_scores": {
+        "native-block/plain": 0.5625,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.6875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 65,
+        "screen": 59
+      },
+      "cost": 124,
+      "gate_scores": {
+        "native-block/plain": 0.5833333333333334,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.75
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 230,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.775,
+        "native-block/plain": 0.65,
+        "native-block/retry": 0.775,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 131,
+        "screen": 14
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7777777777777778,
+        "native-block/plain": 0.6388888888888888,
+        "native-line/plain": 0.4444444444444444
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 118,
+        "screen": 27
+      },
+      "cost": 145,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/plain": 0.59375,
+        "native-line/plain": 0.375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 91,
+        "screen": 58
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7083333333333334,
+        "native-block/retry": 0.75,
+        "native-line/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 231,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 151
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.725,
+        "native-block/retry": 0.9,
+        "native-line/plain": 0.45,
+        "native-line/retry": 0.9
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 136,
+        "screen": 15
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/retry": 0.9166666666666666
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 121,
+        "screen": 30
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.84375,
+        "native-block/retry": 0.90625,
+        "native-line/retry": 0.90625
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 91,
+        "screen": 60
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.7916666666666666,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 232,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 151
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/plain": 0.475,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.85,
+        "native-line/plain": 0.4,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 136,
+        "screen": 15
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8333333333333334,
+        "native-block/retry": 0.8611111111111112,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 120,
+        "screen": 31
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.84375,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.84375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 62
+      },
+      "cost": 151,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 233,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 146
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/plain": 0.625,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.8,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.775
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 132,
+        "screen": 14
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.7777777777777778
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 117,
+        "screen": 29
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.78125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "native-block/retry",
+        "enlarge-line/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 87,
+        "screen": 59
+      },
+      "cost": 146,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 234,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 150
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/plain": 0.525,
+        "enlarge-line/retry": 0.85,
+        "native-block/plain": 0.675,
+        "native-block/retry": 0.85,
+        "native-line/plain": 0.425,
+        "native-line/retry": 0.825
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 99,
+        "screen": 15
+      },
+      "cost": 114,
+      "gate_scores": {
+        "enlarge-line/plain": 0.5277777777777778,
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-line/retry": 0.8611111111111112
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "enlarge-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 90,
+        "screen": 28
+      },
+      "cost": 118,
+      "gate_scores": {
+        "enlarge-line/plain": 0.46875,
+        "enlarge-line/retry": 0.84375,
+        "native-line/retry": 0.84375
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "enlarge-line/plain"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 92,
+        "screen": 58
+      },
+      "cost": 150,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 235,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 144
+      },
+      "cost": 144,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.8,
+        "native-block/plain": 0.775,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.525,
+        "native-line/retry": 0.8
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 91,
+        "screen": 16
+      },
+      "cost": 107,
+      "gate_scores": {
+        "native-block/plain": 0.75,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.8055555555555556
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "native-block/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 81,
+        "screen": 30
+      },
+      "cost": 111,
+      "gate_scores": {
+        "native-block/plain": 0.75,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "native-block/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 62,
+        "screen": 57
+      },
+      "cost": 119,
+      "gate_scores": {
+        "native-block/plain": 0.75,
+        "native-block/retry": 0.8333333333333334,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 236,
+      "shortlist": [
+        "native-block/retry",
+        "native-block/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 147
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/plain": 0.675,
+        "enlarge-line/retry": 0.925,
+        "native-block/plain": 0.825,
+        "native-block/retry": 0.875,
+        "native-line/plain": 0.6,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 131,
+        "screen": 16
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.8611111111111112,
+        "native-line/retry": 0.8611111111111112
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "native-block/retry",
+        "native-line/retry",
+        "enlarge-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 117,
+        "screen": 30
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.90625,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 58
+      },
+      "cost": 147,
+      "gate_scores": {
+        "enlarge-line/retry": 0.9166666666666666,
+        "native-block/retry": 0.875,
+        "native-line/retry": 0.875
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 237,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "enlarge-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 149
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/plain": 0.55,
+        "enlarge-line/retry": 0.825,
+        "native-block/plain": 0.7,
+        "native-block/retry": 0.825,
+        "native-line/plain": 0.475,
+        "native-line/retry": 0.85
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 135,
+        "screen": 14
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8055555555555556,
+        "native-block/retry": 0.8055555555555556,
+        "native-line/retry": 0.8333333333333334
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 119,
+        "screen": 30
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.78125,
+        "native-block/retry": 0.8125,
+        "native-line/retry": 0.8125
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 89,
+        "screen": 60
+      },
+      "cost": 149,
+      "gate_scores": {
+        "enlarge-line/retry": 0.75,
+        "native-block/retry": 0.7916666666666666,
+        "native-line/retry": 0.7916666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 238,
+      "shortlist": [
+        "native-line/retry",
+        "enlarge-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 155
+      },
+      "cost": 155,
+      "gate_scores": {
+        "enlarge-line/plain": 0.45,
+        "enlarge-line/retry": 0.725,
+        "native-block/plain": 0.55,
+        "native-block/retry": 0.7,
+        "native-line/plain": 0.35,
+        "native-line/retry": 0.725
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 103,
+        "screen": 15
+      },
+      "cost": 118,
+      "gate_scores": {
+        "native-block/plain": 0.5,
+        "native-block/retry": 0.6666666666666666,
+        "native-line/retry": 0.6944444444444444
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "native-line/retry",
+        "native-block/retry",
+        "native-block/plain"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 125,
+        "screen": 30
+      },
+      "cost": 155,
+      "gate_scores": {
+        "enlarge-line/retry": 0.6875,
+        "native-block/retry": 0.6875,
+        "native-line/retry": 0.71875
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 94,
+        "screen": 61
+      },
+      "cost": 155,
+      "gate_scores": {
+        "enlarge-line/retry": 0.6666666666666666,
+        "native-block/retry": 0.6666666666666666,
+        "native-line/retry": 0.7083333333333334
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 239,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-line/retry",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-line/retry"
+    },
+    {
+      "arm": "full",
+      "by_phase": {
+        "gate": 148
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/plain": 0.575,
+        "enlarge-line/retry": 0.875,
+        "native-block/plain": 0.8,
+        "native-block/retry": 0.9,
+        "native-line/plain": 0.525,
+        "native-line/retry": 0.9
+      },
+      "graded_pairs": 240,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "enlarge-line/plain",
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry",
+        "native-line/plain",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first4",
+      "by_phase": {
+        "gate": 99,
+        "screen": 13
+      },
+      "cost": 112,
+      "gate_scores": {
+        "enlarge-line/retry": 0.8611111111111112,
+        "native-block/plain": 0.7777777777777778,
+        "native-block/retry": 0.8888888888888888
+      },
+      "graded_pairs": 132,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first8",
+      "by_phase": {
+        "gate": 88,
+        "screen": 28
+      },
+      "cost": 116,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/plain": 0.78125,
+        "native-block/retry": 0.90625
+      },
+      "graded_pairs": 144,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/plain",
+        "native-block/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    },
+    {
+      "arm": "first16",
+      "by_phase": {
+        "gate": 90,
+        "screen": 58
+      },
+      "cost": 148,
+      "gate_scores": {
+        "enlarge-line/retry": 0.875,
+        "native-block/retry": 0.9166666666666666,
+        "native-line/retry": 0.9166666666666666
+      },
+      "graded_pairs": 168,
+      "labeled_cases": 40,
+      "restored": [],
+      "seed": 240,
+      "shortlist": [
+        "enlarge-line/retry",
+        "native-block/retry",
+        "native-line/retry"
+      ],
+      "study": "ocr",
+      "winner": "native-block/retry"
+    }
+  ],
+  "digest": "b6f218d886a553124a37cc0b886927dfded1e863b2a3546d64476efb67aaeeec",
+  "protocol_digest": "1d872349130b081cdcf0423772c67575aa466948e163e899dc2bda15c59b1345"
+}

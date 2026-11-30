@@ -1,0 +1,158 @@
+[
+  {
+    "family": "open-sans/OpenSans-Regular.ttf",
+    "truth": "lot 8xkku",
+    "uid": "doc/hidden/20000",
+    "variants": {
+      "enlarge-line/plain": "bxkku",
+      "enlarge-line/retry": "lot 8xkku",
+      "native-block/plain": "lot 8xkku",
+      "native-block/retry": "lot 8xkku",
+      "native-line/plain": "bxkku",
+      "native-line/retry": "lot 8xkku"
+    }
+  },
+  {
+    "family": "liberation/LiberationMono-Regular.ttf",
+    "truth": "po 2696-m0l36",
+    "uid": "doc/hidden/20001",
+    "variants": {
+      "enlarge-line/plain": "5696-mol36",
+      "enlarge-line/retry": "po 2696-mol36",
+      "native-block/plain": "po 2696-mol36",
+      "native-block/retry": "po 2696-mol36",
+      "native-line/plain": "596 -mol36",
+      "native-line/retry": "po 2696-mol36"
+    }
+  },
+  {
+    "family": "open-sans/OpenSans-Regular.ttf",
+    "truth": "lot rcdh4",
+    "uid": "doc/hidden/20002",
+    "variants": {
+      "enlarge-line/plain": "lot rcdh4",
+      "enlarge-line/retry": "lot rcdh4",
+      "native-block/plain": "lotrcdha",
+      "native-block/retry": "lot rcdh4",
+      "native-line/plain": "lotrcdha",
+      "native-line/retry": "lot rcdh4"
+    }
+  },
+  {
+    "family": "liberation/LiberationMono-Regular.ttf",
+    "truth": "lot 6x9xc",
+    "uid": "doc/hidden/20003",
+    "variants": {
+      "enlarge-line/plain": "sts",
+      "enlarge-line/retry": "lot 6x9xc",
+      "native-block/plain": "lor xox",
+      "native-block/retry": "lot 6x9xc",
+      "native-line/plain": "exoxe",
+      "native-line/retry": "lot 6x9xc"
+    }
+  },
+  {
+    "family": "open-sans/OpenSans-Regular.ttf",
+    "truth": "po 2213-40yww",
+    "uid": "doc/hidden/20004",
+    "variants": {
+      "enlarge-line/plain": "po 2213-40yww",
+      "enlarge-line/retry": "po 2213-40yww",
+      "native-block/plain": "po 2213-40yww",
+      "native-block/retry": "po 2213-40yww",
+      "native-line/plain": "po 2213-40yww",
+      "native-line/retry": "po 2213-40yww"
+    }
+  },
+  {
+    "family": "liberation/LiberationMono-Regular.ttf",
+    "truth": "po 7836-l2nml",
+    "uid": "doc/hidden/20005",
+    "variants": {
+      "enlarge-line/plain": "\u201c836 -l2nml",
+      "enlarge-line/retry": "po 7836 -l2nml",
+      "native-block/plain": "po 7836 -l2nml",
+      "native-block/retry": "po 7836 -l2nml",
+      "native-line/plain": "78.36-l2nml",
+      "native-line/retry": "po 7836 -l2nml"
+    }
+  },
+  {
+    "family": "open-sans/OpenSans-Regular.ttf",
+    "truth": "total 66.78",
+    "uid": "doc/hidden/20006",
+    "variants": {
+      "enlarge-line/plain": "total 66.78",
+      "enlarge-line/retry": "total 66.78",
+      "native-block/plain": "total 66.78",
+      "native-block/retry": "total 66.78",
+      "native-line/plain": "total 66.78",
+      "native-line/retry": "total 66.78"
+    }
+  },
+  {
+    "family": "liberation/LiberationMono-Regular.ttf",
+    "truth": "lot hypwt",
+    "uid": "doc/hidden/20007",
+    "variants": {
+      "enlarge-line/plain": "lot hypwr",
+      "enlarge-line/retry": "lot hypwr",
+      "native-block/plain": "lot hypwr",
+      "native-block/retry": "lot hypwr",
+      "native-line/plain": "lot hypwr",
+      "native-line/retry": "lot hypwr"
+    }
+  },
+  {
+    "family": "open-sans/OpenSans-Regular.ttf",
+    "truth": "po 2256-7bqbs",
+    "uid": "doc/hidden/20008",
+    "variants": {
+      "enlarge-line/plain": "po 2256-7bqbs",
+      "enlarge-line/retry": "po 2256-7bqbs",
+      "native-block/plain": "po 2256-78qbs",
+      "native-block/retry": "po 2256-7bqbs",
+      "native-line/plain": "po 2256-78qbs",
+      "native-line/retry": "po 2256-7bqbs"
+    }
+  },
+  {
+    "family": "liberation/LiberationMono-Regular.ttf",
+    "truth": "lot nctr1",
+    "uid": "doc/hidden/20009",
+    "variants": {
+      "enlarge-line/plain": "lot nctr1i",
+      "enlarge-line/retry": "lot nctr1",
+      "native-block/plain": "lot nctr1",
+      "native-block/retry": "lot nctr1",
+      "native-line/plain": "lot nctr1",
+      "native-line/retry": "lot nctr1"
+    }
+  },
+  {
+    "family": "open-sans/OpenSans-Regular.ttf",
+    "truth": "lot pf59s",
+    "uid": "doc/hidden/20010",
+    "variants": {
+      "enlarge-line/plain": "lot pf59s",
+      "enlarge-line/retry": "lot pf59s",
+      "native-block/plain": "lot pfs9s",
+      "native-block/retry": "lot pf59s",
+      "native-line/plain": "lot pfs9s",
+      "native-line/retry": "lot pf59s"
+    }
+  },
+  {
+    "family": "liberation/LiberationMono-Regular.ttf",
+    "truth": "total 31.43",
+    "uid": "doc/hidden/20011",
+    "variants": {
+      "enlarge-line/plain": "total 31.43",
+      "enlarge-line/retry": "total 31.43",
+      "native-block/plain": "total 31.43",
+      "native-block/retry": "total 31.43",
+      "native-line/plain": "total 31.43",
+      "native-line/retry": "total 31.43"
+    }
+  }
+]

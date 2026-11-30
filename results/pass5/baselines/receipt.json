@@ -1,0 +1,9 @@
+{
+  "cpu_seconds_fit_and_predict": 0.38294181599999977,
+  "external_inference_usd": 0,
+  "instruction_model_calls": 0,
+  "local_infrastructure_usd": null,
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "wall_seconds_fit_and_predict": 0.38299692799955665
+}

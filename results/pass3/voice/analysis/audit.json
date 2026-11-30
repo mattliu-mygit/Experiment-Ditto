@@ -1,0 +1,56 @@
+{
+  "digest": "533c72bfbcf21de48dcc731e3e455f5595d627856ce3b4cbb1dfe499706f8ade",
+  "distinct_canonical_tasks": 150,
+  "errors": [
+    {
+      "domain": "airline",
+      "language": "ko",
+      "model": "gemini-3.8-live-extended-thinking",
+      "n": 1
+    },
+    {
+      "domain": "airline",
+      "language": "zh",
+      "model": "gemini-3.8-live-extended-thinking",
+      "n": 1
+    },
+    {
+      "domain": "airline",
+      "language": "zh",
+      "model": "grok-voice-think-fast-2.0",
+      "n": 1
+    },
+    {
+      "domain": "retail",
+      "language": "zh",
+      "model": "gpt-live-1",
+      "n": 2
+    },
+    {
+      "domain": "retail",
+      "language": "zh",
+      "model": "grok-voice-think-fast-2.0",
+      "n": 1
+    },
+    {
+      "domain": "telecom",
+      "language": "hi",
+      "model": "gpt-live-1",
+      "n": 1
+    },
+    {
+      "domain": "telecom",
+      "language": "zh",
+      "model": "gpt-live-1",
+      "n": 6
+    }
+  ],
+  "external_inference_calls": 0,
+  "models": [
+    "gemini-3.8-live-extended-thinking",
+    "gpt-live-1",
+    "grok-voice-think-fast-2.0"
+  ],
+  "original_calls": 2700,
+  "selections": 1500
+}

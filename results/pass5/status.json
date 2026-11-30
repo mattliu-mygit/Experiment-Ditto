@@ -1,0 +1,17 @@
+{
+  "blocking_dependencies": [
+    "verified local GGUF weights",
+    "installed llama-cpp-python CPU runtime"
+  ],
+  "checkpoint_sha256": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+  "completed_baselines": [
+    "results/pass5/baselines/summary.json",
+    "results/pass5/remainder/summary.json"
+  ],
+  "completed_research_instruction_model_calls": 0,
+  "expected_instruction_model_calls": 384,
+  "external_inference_usd": 0,
+  "generative_status": "not_run",
+  "primary_panel_sha256": "5929f01964e4cdb0e5a7e201e4e441657ea845b0b27064e0e68d91ce50ab23d6",
+  "protocol_file_sha256": "5289c10b852c7009aaea2842486c2ccaa31be894f7b322456359afe7a3835f68"
+}

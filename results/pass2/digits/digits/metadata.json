@@ -1,0 +1,19 @@
+{
+  "commit": "deaa135750f696f25c6454545a2e54cd3410ecd19a40a74ec8d4c9ab084513be",
+  "dataset_sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443",
+  "dev_pool_size": 450,
+  "hidden_cases_per_draw": 497,
+  "implementation": "nearest-prototype cascade with optional five-neighbor fallback",
+  "numpy": "2.3.5",
+  "protocol_digest": "1569635049369d22bc9399f279b1049fbc29f820689272ae100e7afa83e8b4dc",
+  "python": "3.12.14",
+  "removed_duplicates": 0,
+  "sklearn": "1.8.0",
+  "split_sizes": {
+    "dev": 450,
+    "hidden": 497
+  },
+  "study": "digits",
+  "training_cases": 850,
+  "units": "scalar coordinate distances examined; excludes fitting and array overhead"
+}
