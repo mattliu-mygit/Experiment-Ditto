@@ -1,0 +1,301 @@
+{
+  "task": "frame",
+  "states": {
+    "dev-d5ff77a42c4bd1985666b5e067f4fa71760a6926e41672fbf01b3c0b15d5f80b": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: the frame still shows a hover title: expected 'Weather\\'s page' to be '' // Object.is equality",
+      "target_failure": true,
+      "seconds": 3.3833109049999734,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "6c4683bd057c5bb1e1a6e2abf99e5e9cc9a72f81579a613f0f883ad1f1ce2ec9"
+      }
+    },
+    "dev-109a43bca64b60038a54ee03b95716cdf02d934edb4f02e205e3143067241899": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 3.9401775640000096,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "86de0b113905469cc6e3382b30e3e7f4c3d9d5436eb2a52ffc2e1025e3fe6aee"
+      }
+    },
+    "hidden-d5ff77a42c4bd1985666b5e067f4fa71760a6926e41672fbf01b3c0b15d5f80b": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "failed"
+        ]
+      ],
+      "error": "TestingLibraryElementError: Unable to find a label with the text of: Whooper's page",
+      "target_failure": false,
+      "seconds": 3.139212197000006,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "6c4683bd057c5bb1e1a6e2abf99e5e9cc9a72f81579a613f0f883ad1f1ce2ec9"
+      }
+    },
+    "hidden-109a43bca64b60038a54ee03b95716cdf02d934edb4f02e205e3143067241899": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 5.526960380999981,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "86de0b113905469cc6e3382b30e3e7f4c3d9d5436eb2a52ffc2e1025e3fe6aee"
+      }
+    },
+    "dev-4e923e5f16fb86baab5bbd718cdd8cda452ceb90285519cf5f1e7704795d71df": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: the frame still shows a hover title: expected 'Weather\\'s page' to be '' // Object.is equality",
+      "target_failure": true,
+      "seconds": 3.9436649689999967,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "a3d73235169e328f6e98af620fa932952f7ad9c6397fa8afeb856c785d15de85"
+      }
+    },
+    "hidden-4e923e5f16fb86baab5bbd718cdd8cda452ceb90285519cf5f1e7704795d71df": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "failed"
+        ]
+      ],
+      "error": "TestingLibraryElementError: Unable to find a label with the text of: Whooper's page",
+      "target_failure": false,
+      "seconds": 4.584096535000015,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "a3d73235169e328f6e98af620fa932952f7ad9c6397fa8afeb856c785d15de85"
+      }
+    },
+    "dev-8275a1d82301d0538426c97ebe02f19a0630c454df9345396bfaef32b792469e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [],
+      "error": "Unexpected token",
+      "target_failure": false,
+      "seconds": 3.6407927420000306,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "213b351c021f800ea1381cd6087a84a3fe1ca5b9aaacbf17df4b8ac209b2318a"
+      }
+    },
+    "hidden-8275a1d82301d0538426c97ebe02f19a0630c454df9345396bfaef32b792469e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [],
+      "error": "Unexpected token",
+      "target_failure": false,
+      "seconds": 4.137893915999996,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "213b351c021f800ea1381cd6087a84a3fe1ca5b9aaacbf17df4b8ac209b2318a"
+      }
+    },
+    "dev-a3c19d020f8aa762e8d7de2bbfcc860069b0ca718532f2345b65c792f44fe74d": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: the frame still shows a hover title: expected 'Weather\\'s page' to be '' // Object.is equality",
+      "target_failure": true,
+      "seconds": 3.939042437000012,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "7a37effe1b9f1bc4ee0b681494edead864995c6ace261c99df23305c0f964d96"
+      }
+    },
+    "hidden-a3c19d020f8aa762e8d7de2bbfcc860069b0ca718532f2345b65c792f44fe74d": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "failed"
+        ]
+      ],
+      "error": "TestingLibraryElementError: Unable to find a label with the text of: Whooper's page",
+      "target_failure": false,
+      "seconds": 4.575398560999986,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "7a37effe1b9f1bc4ee0b681494edead864995c6ace261c99df23305c0f964d96"
+      }
+    },
+    "dev-69c5aa24890c9fb354bbbaaa480d6452d8b727d4b66b42605a1cdd55bedcaad3": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 3.9258991290000154,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "d3fe59df982c400efd1e55808efa32714ed48c9ff91eb7d2de2075dba10b3653"
+      }
+    },
+    "dev-348e15c59f7a0ee29b15e9c8936587098a95abfac431b2a4f3a16ae9d92ed6a1": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 3.911219248000009,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "60826b48e1ed158d24eb6e96b13afc95092c584cc1325b8280f1dc1dac013af6"
+      }
+    },
+    "hidden-348e15c59f7a0ee29b15e9c8936587098a95abfac431b2a4f3a16ae9d92ed6a1": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "failed"
+        ]
+      ],
+      "error": "TestingLibraryElementError: Unable to find a label with the text of: Whooper's page",
+      "target_failure": false,
+      "seconds": 4.538628104999987,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "60826b48e1ed158d24eb6e96b13afc95092c584cc1325b8280f1dc1dac013af6"
+      }
+    }
+  },
+  "arms": {
+    "1.5b-without": {
+      "visible": [],
+      "final_dev": "dev-4e923e5f16fb86baab5bbd718cdd8cda452ceb90285519cf5f1e7704795d71df",
+      "final_hidden": "hidden-4e923e5f16fb86baab5bbd718cdd8cda452ceb90285519cf5f1e7704795d71df"
+    },
+    "1.5b-with": {
+      "visible": [
+        [
+          0,
+          false,
+          "dev-d5ff77a42c4bd1985666b5e067f4fa71760a6926e41672fbf01b3c0b15d5f80b"
+        ],
+        [
+          1,
+          false,
+          "dev-8275a1d82301d0538426c97ebe02f19a0630c454df9345396bfaef32b792469e"
+        ]
+      ],
+      "final_dev": "dev-8275a1d82301d0538426c97ebe02f19a0630c454df9345396bfaef32b792469e",
+      "final_hidden": "hidden-8275a1d82301d0538426c97ebe02f19a0630c454df9345396bfaef32b792469e"
+    },
+    "7b-without": {
+      "visible": [],
+      "final_dev": "dev-a3c19d020f8aa762e8d7de2bbfcc860069b0ca718532f2345b65c792f44fe74d",
+      "final_hidden": "hidden-a3c19d020f8aa762e8d7de2bbfcc860069b0ca718532f2345b65c792f44fe74d"
+    },
+    "7b-with": {
+      "visible": [
+        [
+          0,
+          false,
+          "dev-d5ff77a42c4bd1985666b5e067f4fa71760a6926e41672fbf01b3c0b15d5f80b"
+        ],
+        [
+          1,
+          true,
+          "dev-69c5aa24890c9fb354bbbaaa480d6452d8b727d4b66b42605a1cdd55bedcaad3"
+        ],
+        [
+          2,
+          true,
+          "dev-348e15c59f7a0ee29b15e9c8936587098a95abfac431b2a4f3a16ae9d92ed6a1"
+        ]
+      ],
+      "final_dev": "dev-348e15c59f7a0ee29b15e9c8936587098a95abfac431b2a4f3a16ae9d92ed6a1",
+      "final_hidden": "hidden-348e15c59f7a0ee29b15e9c8936587098a95abfac431b2a4f3a16ae9d92ed6a1"
+    }
+  },
+  "controls": {
+    "dev": {
+      "base": "dev-d5ff77a42c4bd1985666b5e067f4fa71760a6926e41672fbf01b3c0b15d5f80b",
+      "reference": "dev-109a43bca64b60038a54ee03b95716cdf02d934edb4f02e205e3143067241899"
+    },
+    "hidden": {
+      "base": "hidden-d5ff77a42c4bd1985666b5e067f4fa71760a6926e41672fbf01b3c0b15d5f80b",
+      "reference": "hidden-109a43bca64b60038a54ee03b95716cdf02d934edb4f02e205e3143067241899"
+    }
+  }
+}

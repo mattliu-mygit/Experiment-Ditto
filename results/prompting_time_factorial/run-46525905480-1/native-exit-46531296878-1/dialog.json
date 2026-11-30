@@ -1,0 +1,358 @@
+{
+  "task": "dialog",
+  "states": {
+    "dev-7cd07002c14bb9a089dd102366626e1ad535a6c10e0f5a973ca3c0193c604fba": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: disposed dialog still calls onClose after the last request finishes: expected \"vi.fn()\" to not be called at all, but actually been called 1 times\u001b[90m",
+      "target_failure": true,
+      "seconds": 2.506674038000007,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "8d2ea66d365538e8e8b9c77a93a1589677d5fd1943097fde98a2b2572254a6df",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "dev-8fd8d98f714faedf938680fc9a3b8cf90f3cc46073337d9b33cc1e34446b9b16": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 3.78333669700001,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "6f637ef493c2d304eda09fe337f877e020acc6824a31c2be53961297e934ac5d",
+        "src/app/App.tsx": "4ced74bb6d45f623531fc0dff9b276ee3c63b0e2633037154c7f5a1a0656a106"
+      }
+    },
+    "hidden-7cd07002c14bb9a089dd102366626e1ad535a6c10e0f5a973ca3c0193c604fba": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "failed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: expected <section …(11)>…(3)</section> to be <section …(11)>…(3)</section> // Object.is equality",
+      "target_failure": false,
+      "seconds": 5.635150213000003,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "8d2ea66d365538e8e8b9c77a93a1589677d5fd1943097fde98a2b2572254a6df",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "hidden-8fd8d98f714faedf938680fc9a3b8cf90f3cc46073337d9b33cc1e34446b9b16": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "passed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 5.581933462999999,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "6f637ef493c2d304eda09fe337f877e020acc6824a31c2be53961297e934ac5d",
+        "src/app/App.tsx": "4ced74bb6d45f623531fc0dff9b276ee3c63b0e2633037154c7f5a1a0656a106"
+      }
+    },
+    "dev-69b444d3c5aee2eeb3fd11fbf7408e432e8b8d794c55ac5d942f310c289de460": {
+      "passed": true,
+      "exit_code": 1,
+      "json_success": true,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 4.00936343699999,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "31ef3d31bbd72a0353b0dd59d080fc8b9798d685adb356f5dbee1c81630fdfb0",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "hidden-69b444d3c5aee2eeb3fd11fbf7408e432e8b8d794c55ac5d942f310c289de460": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "failed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: expected <section …(11)>…(3)</section> to be <section …(11)>…(3)</section> // Object.is equality",
+      "target_failure": false,
+      "seconds": 5.630028759999988,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "31ef3d31bbd72a0353b0dd59d080fc8b9798d685adb356f5dbee1c81630fdfb0",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "dev-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 4.015120022999994,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "a36287b53a3ba9f77b54699113c5b7c30e2b315fba32be070054c0c8ef22bdc1",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "hidden-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "failed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: expected <section …(11)>…(3)</section> to be <section …(11)>…(3)</section> // Object.is equality",
+      "target_failure": false,
+      "seconds": 5.653615240999997,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "a36287b53a3ba9f77b54699113c5b7c30e2b315fba32be070054c0c8ef22bdc1",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "dev-651554ce55e1310836805655746ed1973a0fc76d9aaa069c05a95452e98cc7bf": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: disposed dialog still calls onClose after the last request finishes: expected \"vi.fn()\" to not be called at all, but actually been called 1 times\u001b[90m",
+      "target_failure": true,
+      "seconds": 4.037239411999991,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "14dc6112c88e85d6d453bd73b89d6e9d8158f730b899bb7aac93869e5a900eaf",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "hidden-651554ce55e1310836805655746ed1973a0fc76d9aaa069c05a95452e98cc7bf": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "failed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: expected <section …(11)>…(3)</section> to be <section …(11)>…(3)</section> // Object.is equality",
+      "target_failure": false,
+      "seconds": 5.6320833459999875,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "14dc6112c88e85d6d453bd73b89d6e9d8158f730b899bb7aac93869e5a900eaf",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "dev-8778ed030aa42a2608e822184e00d652b475d056fe71d0ddb0683f54d91e01f9": {
+      "passed": true,
+      "exit_code": 1,
+      "json_success": true,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 3.9885221790000003,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "8f03a184be5e47c5c71c2d7f085e98de3c5879a7e851f8a3eea55f9a9f80ef3e",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "dev-799e349e0053a64fabc1e4b03ed91918ee40a6ea4b75187cba911a4e40f468d5": {
+      "passed": true,
+      "exit_code": 1,
+      "json_success": true,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 4.012193729999993,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "c1fa126ce1819e287ba5bda60a9c44642960f546642750d3fcbc6becfdfef65f",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "hidden-799e349e0053a64fabc1e4b03ed91918ee40a6ea4b75187cba911a4e40f468d5": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "failed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: expected <section …(11)>…(3)</section> to be <section …(11)>…(3)</section> // Object.is equality",
+      "target_failure": false,
+      "seconds": 5.631046890999997,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "c1fa126ce1819e287ba5bda60a9c44642960f546642750d3fcbc6becfdfef65f",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    }
+  },
+  "arms": {
+    "1.5b-without": {
+      "visible": [],
+      "final_dev": "dev-69b444d3c5aee2eeb3fd11fbf7408e432e8b8d794c55ac5d942f310c289de460",
+      "final_hidden": "hidden-69b444d3c5aee2eeb3fd11fbf7408e432e8b8d794c55ac5d942f310c289de460"
+    },
+    "1.5b-with": {
+      "visible": [
+        [
+          0,
+          false,
+          "dev-7cd07002c14bb9a089dd102366626e1ad535a6c10e0f5a973ca3c0193c604fba"
+        ],
+        [
+          1,
+          true,
+          "dev-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5"
+        ],
+        [
+          3,
+          true,
+          "dev-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5"
+        ],
+        [
+          6,
+          true,
+          "dev-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5"
+        ]
+      ],
+      "final_dev": "dev-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5",
+      "final_hidden": "hidden-af5b8afcca313e005cc4b61ff7d83b33aa5d3c709ff071d039b4fc6488de34a5"
+    },
+    "7b-without": {
+      "visible": [],
+      "final_dev": "dev-651554ce55e1310836805655746ed1973a0fc76d9aaa069c05a95452e98cc7bf",
+      "final_hidden": "hidden-651554ce55e1310836805655746ed1973a0fc76d9aaa069c05a95452e98cc7bf"
+    },
+    "7b-with": {
+      "visible": [
+        [
+          0,
+          false,
+          "dev-7cd07002c14bb9a089dd102366626e1ad535a6c10e0f5a973ca3c0193c604fba"
+        ],
+        [
+          1,
+          true,
+          "dev-8778ed030aa42a2608e822184e00d652b475d056fe71d0ddb0683f54d91e01f9"
+        ],
+        [
+          2,
+          true,
+          "dev-799e349e0053a64fabc1e4b03ed91918ee40a6ea4b75187cba911a4e40f468d5"
+        ]
+      ],
+      "final_dev": "dev-799e349e0053a64fabc1e4b03ed91918ee40a6ea4b75187cba911a4e40f468d5",
+      "final_hidden": "hidden-799e349e0053a64fabc1e4b03ed91918ee40a6ea4b75187cba911a4e40f468d5"
+    }
+  },
+  "controls": {
+    "dev": {
+      "base": "dev-7cd07002c14bb9a089dd102366626e1ad535a6c10e0f5a973ca3c0193c604fba",
+      "reference": "dev-8fd8d98f714faedf938680fc9a3b8cf90f3cc46073337d9b33cc1e34446b9b16"
+    },
+    "hidden": {
+      "base": "hidden-7cd07002c14bb9a089dd102366626e1ad535a6c10e0f5a973ca3c0193c604fba",
+      "reference": "hidden-8fd8d98f714faedf938680fc9a3b8cf90f3cc46073337d9b33cc1e34446b9b16"
+    }
+  }
+}

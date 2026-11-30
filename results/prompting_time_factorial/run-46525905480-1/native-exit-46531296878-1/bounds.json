@@ -1,0 +1,441 @@
+{
+  "task": "bounds",
+  "states": {
+    "dev-c1e7d8563743dc4b09c7159c8efc9951db74993c3592fdd2394816b40e531c4e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 3.5471980669999823,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "2830fb685281eea3a726a0073f60f6e3692c52b9a8287781c19cf35c4778dc4f",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-87adce51cd14b588af9a27c0f183229fee684938e5b68170e756a29b9cebee3e": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 4.123915492000009,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "eff69e34df386e5e8ce9acbd23dbd320ed5db056fa315636775e94c6c9c427d7",
+        "packages/ui/src/settingsForm.ts": "780341bb5c5c22f82f4fbad3f91d027180e89e4aefdda06a3d33b7882ccda560",
+        "packages/ui/src/index.ts": "8c906f0da1bee06695eac6b7e81b06391c2834b0e8aeec8722186ee6d5a64494"
+      }
+    },
+    "hidden-c1e7d8563743dc4b09c7159c8efc9951db74993c3592fdd2394816b40e531c4e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "failed"
+        ]
+      ],
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toHaveAttribute(\u001b[22m\u001b[32m\u001b[32m\"aria-invalid\"\u001b[32m\u001b[39m\u001b[2m, \u001b[22m\u001b[32m\u001b[32m\"true\"\u001b[32m\u001b[39m\u001b[2m) // element.getAttribute(\"aria-invalid\") === \"true\"\u001b[22m",
+      "target_failure": false,
+      "seconds": 4.165734922000013,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "2830fb685281eea3a726a0073f60f6e3692c52b9a8287781c19cf35c4778dc4f",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "hidden-87adce51cd14b588af9a27c0f183229fee684938e5b68170e756a29b9cebee3e": {
+      "passed": true,
+      "exit_code": 0,
+      "json_success": true,
+      "clean": true,
+      "diagnostics": [],
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 4.2545038199999965,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "eff69e34df386e5e8ce9acbd23dbd320ed5db056fa315636775e94c6c9c427d7",
+        "packages/ui/src/settingsForm.ts": "780341bb5c5c22f82f4fbad3f91d027180e89e4aefdda06a3d33b7882ccda560",
+        "packages/ui/src/index.ts": "8c906f0da1bee06695eac6b7e81b06391c2834b0e8aeec8722186ee6d5a64494"
+      }
+    },
+    "dev-5bcac9e1b656b4ff52ec46897780e1695c05ab6644dac1a56fd4b1d7a02d024e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.096093092999979,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "0b88fdd5e094f0ec7b4409fde8fbb9dc7ff86b44a668ed0b5e164cb7c4f34baa",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "hidden-5bcac9e1b656b4ff52ec46897780e1695c05ab6644dac1a56fd4b1d7a02d024e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "failed"
+        ]
+      ],
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toHaveAttribute(\u001b[22m\u001b[32m\u001b[32m\"aria-invalid\"\u001b[32m\u001b[39m\u001b[2m, \u001b[22m\u001b[32m\u001b[32m\"true\"\u001b[32m\u001b[39m\u001b[2m) // element.getAttribute(\"aria-invalid\") === \"true\"\u001b[22m",
+      "target_failure": false,
+      "seconds": 4.2197144440000045,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "0b88fdd5e094f0ec7b4409fde8fbb9dc7ff86b44a668ed0b5e164cb7c4f34baa",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-7502eea0cebdd2ccf7798987ae5866ad477e498b6b71d1495f4da7890f962370": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.118890210000018,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "2252e3bd0e54b2339eb0d9295fef1a56dcce7e39a5b4cd227674ff6730093e11",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "hidden-7502eea0cebdd2ccf7798987ae5866ad477e498b6b71d1495f4da7890f962370": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "failed"
+        ]
+      ],
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toHaveAttribute(\u001b[22m\u001b[32m\u001b[32m\"aria-invalid\"\u001b[32m\u001b[39m\u001b[2m, \u001b[22m\u001b[32m\u001b[32m\"true\"\u001b[32m\u001b[39m\u001b[2m) // element.getAttribute(\"aria-invalid\") === \"true\"\u001b[22m",
+      "target_failure": false,
+      "seconds": 4.187371098,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "2252e3bd0e54b2339eb0d9295fef1a56dcce7e39a5b4cd227674ff6730093e11",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-58f94b18ebf17ba07deecfc8bae6a5fcd59d98718104336d78ea376574087db0": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.090522727999996,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "cda1708da3fa39fea5cc9c0310c9b79d5918a4d0f0fe1acfa87559626ef6bc51",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "hidden-58f94b18ebf17ba07deecfc8bae6a5fcd59d98718104336d78ea376574087db0": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "failed"
+        ]
+      ],
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toHaveAttribute(\u001b[22m\u001b[32m\u001b[32m\"aria-invalid\"\u001b[32m\u001b[39m\u001b[2m, \u001b[22m\u001b[32m\u001b[32m\"true\"\u001b[32m\u001b[39m\u001b[2m) // element.getAttribute(\"aria-invalid\") === \"true\"\u001b[22m",
+      "target_failure": false,
+      "seconds": 4.145265854000002,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "cda1708da3fa39fea5cc9c0310c9b79d5918a4d0f0fe1acfa87559626ef6bc51",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-6825018219ccb105916037d8187a13f2b23e17b08ba5b03c7c7f8d82e60ccf94": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.067955498999993,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "c9c9406fec13a643e8f9c707336be220f8067959dfcdb9ba76f291cad8a8f224",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-e702004d7b4ada7a6cfe31346d6c3c144316741f6ff194ad110384e43f56028e": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.146542079999989,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "a10a9e84e3bf18eca46475a41137f559caba1cdac09e7f106dcdfaca54aba1bd",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-1b5012d62b89e00ff26beb6e1c09a2eb9b720c7b0f0bbca2831498c0d538eca0": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.075858651999994,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "7cbf829096732bc1099b52a0fc3e9b7cc4ededf0f06527f9ed370c7a4de4e613",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-b78cffa00b6891a3641a4b8967766ef6354e8557622e07f50e3c6961f38ee94b": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.080072978000004,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "e064fe03ad3a61657c2e528dbb07f98fd57e1486187a89ff1eb034162a77b13d",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-38247b47e661c76c058a1ee61d49790a0481e1c42a5606c6a2ae50a6c73b4ef4": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.078166702999994,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "12c55024a36c5698d93314bb5313f8e3bc975cbca7e51e2cf961290963c9ced8",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "dev-f40728ca58b43a5eed0b03d04c5bfa3d1cf57f6b78c1d27c1b804c8eacdb9b05": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 4.077375152000002,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "1743f1603b0368257347295d0348e0e33209aedfc3738c61893c92e0c4bb001c",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "hidden-f40728ca58b43a5eed0b03d04c5bfa3d1cf57f6b78c1d27c1b804c8eacdb9b05": {
+      "passed": false,
+      "exit_code": 1,
+      "json_success": false,
+      "clean": false,
+      "diagnostics": [],
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "failed"
+        ]
+      ],
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toHaveAttribute(\u001b[22m\u001b[32m\u001b[32m\"aria-invalid\"\u001b[32m\u001b[39m\u001b[2m, \u001b[22m\u001b[32m\u001b[32m\"true\"\u001b[32m\u001b[39m\u001b[2m) // element.getAttribute(\"aria-invalid\") === \"true\"\u001b[22m",
+      "target_failure": false,
+      "seconds": 4.129007182999999,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "1743f1603b0368257347295d0348e0e33209aedfc3738c61893c92e0c4bb001c",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    }
+  },
+  "arms": {
+    "1.5b-without": {
+      "visible": [],
+      "final_dev": "dev-5bcac9e1b656b4ff52ec46897780e1695c05ab6644dac1a56fd4b1d7a02d024e",
+      "final_hidden": "hidden-5bcac9e1b656b4ff52ec46897780e1695c05ab6644dac1a56fd4b1d7a02d024e"
+    },
+    "1.5b-with": {
+      "visible": [
+        [
+          0,
+          false,
+          "dev-c1e7d8563743dc4b09c7159c8efc9951db74993c3592fdd2394816b40e531c4e"
+        ],
+        [
+          1,
+          false,
+          "dev-7502eea0cebdd2ccf7798987ae5866ad477e498b6b71d1495f4da7890f962370"
+        ]
+      ],
+      "final_dev": "dev-7502eea0cebdd2ccf7798987ae5866ad477e498b6b71d1495f4da7890f962370",
+      "final_hidden": "hidden-7502eea0cebdd2ccf7798987ae5866ad477e498b6b71d1495f4da7890f962370"
+    },
+    "7b-without": {
+      "visible": [],
+      "final_dev": "dev-58f94b18ebf17ba07deecfc8bae6a5fcd59d98718104336d78ea376574087db0",
+      "final_hidden": "hidden-58f94b18ebf17ba07deecfc8bae6a5fcd59d98718104336d78ea376574087db0"
+    },
+    "7b-with": {
+      "visible": [
+        [
+          0,
+          false,
+          "dev-c1e7d8563743dc4b09c7159c8efc9951db74993c3592fdd2394816b40e531c4e"
+        ],
+        [
+          1,
+          false,
+          "dev-6825018219ccb105916037d8187a13f2b23e17b08ba5b03c7c7f8d82e60ccf94"
+        ],
+        [
+          2,
+          false,
+          "dev-e702004d7b4ada7a6cfe31346d6c3c144316741f6ff194ad110384e43f56028e"
+        ],
+        [
+          3,
+          false,
+          "dev-1b5012d62b89e00ff26beb6e1c09a2eb9b720c7b0f0bbca2831498c0d538eca0"
+        ],
+        [
+          4,
+          false,
+          "dev-b78cffa00b6891a3641a4b8967766ef6354e8557622e07f50e3c6961f38ee94b"
+        ],
+        [
+          5,
+          false,
+          "dev-38247b47e661c76c058a1ee61d49790a0481e1c42a5606c6a2ae50a6c73b4ef4"
+        ],
+        [
+          6,
+          false,
+          "dev-f40728ca58b43a5eed0b03d04c5bfa3d1cf57f6b78c1d27c1b804c8eacdb9b05"
+        ]
+      ],
+      "final_dev": "dev-f40728ca58b43a5eed0b03d04c5bfa3d1cf57f6b78c1d27c1b804c8eacdb9b05",
+      "final_hidden": "hidden-f40728ca58b43a5eed0b03d04c5bfa3d1cf57f6b78c1d27c1b804c8eacdb9b05"
+    }
+  },
+  "controls": {
+    "dev": {
+      "base": "dev-c1e7d8563743dc4b09c7159c8efc9951db74993c3592fdd2394816b40e531c4e",
+      "reference": "dev-87adce51cd14b588af9a27c0f183229fee684938e5b68170e756a29b9cebee3e"
+    },
+    "hidden": {
+      "base": "hidden-c1e7d8563743dc4b09c7159c8efc9951db74993c3592fdd2394816b40e531c4e",
+      "reference": "hidden-87adce51cd14b588af9a27c0f183229fee684938e5b68170e756a29b9cebee3e"
+    }
+  }
+}
