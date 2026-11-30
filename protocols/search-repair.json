@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "seed": 912740,
+  "n_cases": 40,
+  "panel": "Ten fresh catalogs per cell of familiar/alias title crossed with unique/shared owner. Every case has four records. First search always uses the supplied title. The alias deliberately misses. The two-hop grader requires opening the target via a returned search hit and submitting its correct shelf color.",
+  "comparison": "On a failed first attempt with zero search hits, compare terse query reformulation against a verbal diagnosis followed by a query. Both get the same observed first history and success flag. On other first failures both use the same reflection retry. Each retry resets all tool state.",
+  "max_searches_per_attempt": 1,
+  "max_opens_per_attempt": 1,
+  "max_model_calls_per_retry": 3,
+  "max_input_tokens_per_call": 512,
+  "max_output_tokens_per_call": 48,
+  "primary_model": "SmolLM2-1.7B-Instruct Q4_K_M, pinned as in PASS5. ChatML, greedy, same weights and caps for both branches, free-form diagnosis and search query.",
+  "secondary_model": "Available pinned stories260K causal LM from PASS4, a constrained diagnostic. Score three concrete query plans per arm, then choose a returned record and a shelf from a menu. Use mean conditional log probability per continuation token. Common maximum of four 256-position candidate passes per call. Do not pool with the primary model.",
+  "order": "Independently order eligible repair/reflection branches by hash of case ID and seed. Carry first successes forward, physically share the fallback retry on other failures.",
+  "reference": "On each task search by owner, select the record whose owner and canonical item match the question using the supplied label equivalences, and copy its shelf. Report separately as a deterministic solvability check.",
+  "primary_endpoint": "Paired cumulative success after at most one retry, counting all 40 cases. Also report conditional gains on first misses, directional wins, headroom over the best fixed policy, counts by task cell, realized tool, token and time usage, plus unparseable and unrecovered attempts.",
+  "decision": "Proceed to a fresh selector experiment only if each recipe wins at least two of the 40 paired cases on the instruction-model pilot. This threshold is exploratory. Never use the constrained diagnostic to pass the gate. Do not run the selector on pilot tasks.",
+  "pilot_ids": "SHA256 of 'ditto-repair:912740:pilot:' plus the decimal index. Later selector data must use a different generation split."
+}
