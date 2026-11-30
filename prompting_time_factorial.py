@@ -128,7 +128,7 @@ def run_test(seed, files, suite):
                    "--network","none","--cap-drop","ALL","--security-opt","no-new-privileges","--memory","4g","--pids-limit","256",
                    "-v",f"{seed}:/seed:ro","-v",f"{folder}:/edits:ro",previous.IMAGE,"sh","-c",
                    'cp -R /seed /tmp/repo && cp -R /edits/. /tmp/repo/ && cd /tmp/repo || exit 7; '
-                   'node node_modules/vitest/vitest.mjs run "$@" --maxWorkers=1 --reporter=json --outputFile=/tmp/grade.json >&2; '
+                   'node node_modules/vitest/vitest.mjs run "$@" --maxWorkers=1 --reporter=json --outputFile=/tmp/grade.json >&2; echo __PILOT_EXIT__:$?; '
                    'test -s /tmp/grade.json || exit 8; echo __PILOT_JSON__; cat /tmp/grade.json',"_",*tests,"-t","|".join(names)]
         started = time.monotonic()
         proc = previous.execute(command, 210)
@@ -144,7 +144,11 @@ def run_test(seed, files, suite):
         if not messages:
             messages = [group["message"] for group in report["testResults"] if group.get("message")]
         reason = next((s.strip() for m in messages for s in m.splitlines() if s.strip()), "")[:350]
-        return dict(passed=ok,tests=[[a["fullName"],a["status"]] for a in assertions],error=reason,
+        exit_code = int(proc.stdout.rsplit("__PILOT_EXIT__:",1)[1].splitlines()[0])
+        clean = ok and exit_code == 0 and report.get("success") is not False
+        if ok and not clean and not reason:
+            reason = f"Vitest did not finish cleanly (exit {exit_code}) although the selected assertion passed."
+        return dict(passed=clean, assertion_passed=ok, exit_code=exit_code, json_success=report.get("success"), tests=[[a["fullName"],a["status"]] for a in assertions],error=reason,
                     target_failure=any("DEV behavior:" in m for m in messages),seconds=time.monotonic()-started,
                     state=file_sums(files))
 
