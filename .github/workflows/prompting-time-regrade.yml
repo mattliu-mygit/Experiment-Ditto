@@ -1,0 +1,95 @@
+name: Replay Prompting Time behavioral grades
+on:
+  push:
+    branches: ['pilot/prompting-time-paired-v1']
+    paths: ['.github/workflows/prompting-time-regrade.yml']
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    if: github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: cbc38349cf56a2b06215352700ced6d1ad1a35ec
+          persist-credentials: false
+      - name: Restore the immutable observations
+        run: |
+          set -euo pipefail
+          echo '8804abafa5874e71578d19d347ce760146e88d13d12080e0fde905a8f36719f0  prompting_time_paired.py' | sha256sum --check
+          mkdir "$RUNNER_TEMP/results"
+          cp results/prompting_time/run-46518849769-1/*.json "$RUNNER_TEMP/results/"
+          git clone --quiet --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
+      - name: Use the same unprivileged owner for install and test
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('prompting_time_paired.py')
+          s = p.read_text()
+          changes = [
+              ('cmd=["docker","run","--rm","--network","none"', 'cmd=["docker","run","--rm","--user",f"{os.getuid()}:{os.getgid()}","-e","HOME=/tmp","--network","none"'),
+              ('cp -a /seed /tmp/repo', 'cp -R /seed /tmp/repo'),
+          ]
+          for old,new in changes:
+              assert s.count(old)==1
+              s=s.replace(old,new)
+          p.write_text(s)
+          PY
+          git diff
+      - name: Run the frozen tests on all twelve snapshots
+        run: |
+          python3 prompting_time_paired.py grade "$RUNNER_TEMP/source" "$RUNNER_TEMP/results"
+      - name: Reconcile grades with the original receipts
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          from prompting_time_paired import CASES, ARMS, replay, save
+          root=Path(os.environ['RUNNER_TEMP']); data=root/'results'
+          summary=json.loads((data/'summary.json').read_text()); grades=json.loads((data/'grades.json').read_text())
+          summary['source_run']=46518849769
+          summary['grade_run']=int(os.environ['GITHUB_RUN_ID'])
+          summary['calibrated_cases']=0
+          for case in CASES:
+              key=case['id']; group=grades[key]; details=summary['cases'][key]
+              details['status']=group['status']
+              summary['calibrated_cases']+=group['status']=='graded'
+              for arm in ARMS:
+                  replay(root/'source',case,json.loads((data/f'{key}-{arm}.json').read_text()))
+                  details['arms'][arm]['pass']=group.get('arms',{}).get(arm,{}).get('pass')
+          save(data/'summary.json', summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              print('## Replayed grades\n\n```json\n'+json.dumps(summary,indent=2)+'\n```',file=f)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-grades
+          path: |
+            ${{ runner.temp }}/results/grades.json
+            ${{ runner.temp }}/results/summary.json
+  publish:
+    needs: replay
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: pilot/prompting-time-paired-v1
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: native-grades
+          path: ${{ runner.temp }}/native-grades
+      - name: Record the replay without modifying any original receipts
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          dest="results/prompting_time/run-46518849769-1/regrade-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$dest"
+          cp "$RUNNER_TEMP/native-grades/grades.json" "$RUNNER_TEMP/native-grades/summary.json" "$dest/"
+          git add -- "$dest"
+          git -c user.name='Experiment-Ditto research' -c user.email='research@users.noreply.github.com' commit -m "Record native test replay of the six frozen coding runs"
+          git push origin HEAD:refs/heads/pilot/prompting-time-paired-v1
