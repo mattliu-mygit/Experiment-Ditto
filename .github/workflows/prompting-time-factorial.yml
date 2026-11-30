@@ -1,8 +1,9 @@
 name: Prompting Time model and development feedback
 on:
+  workflow_dispatch:
   push:
     branches: ['pilot/prompting-time-feedback-v2']
-    paths: ['.github/workflows/prompting-time-factorial.yml']
+    paths: ['protocols/request-prompting-time-factorial.txt']
 permissions:
   contents: read
 jobs:
@@ -29,7 +30,7 @@ jobs:
       - name: Verify protocol and fetch pinned model
         run: |
           set -euo pipefail
-          echo '8e2b978a960f0a4b48ff0349c6df1e6c5b13fe48eebf5aaf59357acfb9c17539  prompting_time_factorial.py' | sha256sum --check
+          echo 'ac7dedfae631897d08f3b798fa8fd303476dc58a4f4b32563484a6b352598b14  prompting_time_factorial.py' | sha256sum --check
           echo '8804abafa5874e71578d19d347ce760146e88d13d12080e0fde905a8f36719f0  prompting_time_paired.py' | sha256sum --check
           mkdir -p "$RUNNER_TEMP/receipts"
           git clone --quiet --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
