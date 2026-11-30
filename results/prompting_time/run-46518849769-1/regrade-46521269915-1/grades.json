@@ -1,0 +1,141 @@
+{
+  "frame": {
+    "status": "graded",
+    "arms": {
+      "base": {
+        "pass": false,
+        "tests": [
+          [
+            "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+            "failed"
+          ]
+        ]
+      },
+      "reference": {
+        "pass": true,
+        "tests": [
+          [
+            "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+            "passed"
+          ]
+        ]
+      },
+      "plain": {
+        "pass": false,
+        "tests": [
+          [
+            "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+            "failed"
+          ]
+        ]
+      },
+      "verify": {
+        "pass": false,
+        "tests": [
+          [
+            "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+            "failed"
+          ]
+        ]
+      }
+    }
+  },
+  "bounds": {
+    "status": "graded",
+    "arms": {
+      "base": {
+        "pass": false,
+        "tests": [
+          [
+            "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+            "failed"
+          ]
+        ]
+      },
+      "reference": {
+        "pass": true,
+        "tests": [
+          [
+            "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+            "passed"
+          ]
+        ]
+      },
+      "plain": {
+        "pass": false,
+        "tests": [
+          [
+            "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+            "failed"
+          ]
+        ]
+      },
+      "verify": {
+        "pass": false,
+        "tests": [
+          [
+            "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+            "failed"
+          ]
+        ]
+      }
+    }
+  },
+  "dialog": {
+    "status": "graded",
+    "arms": {
+      "base": {
+        "pass": false,
+        "tests": [
+          [
+            "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+            "failed"
+          ],
+          [
+            "confirming a bulk plugin action once sends nothing more once it is gone",
+            "failed"
+          ]
+        ]
+      },
+      "reference": {
+        "pass": true,
+        "tests": [
+          [
+            "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+            "passed"
+          ],
+          [
+            "confirming a bulk plugin action once sends nothing more once it is gone",
+            "passed"
+          ]
+        ]
+      },
+      "plain": {
+        "pass": false,
+        "tests": [
+          [
+            "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+            "failed"
+          ],
+          [
+            "confirming a bulk plugin action once sends nothing more once it is gone",
+            "failed"
+          ]
+        ]
+      },
+      "verify": {
+        "pass": false,
+        "tests": [
+          [
+            "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+            "failed"
+          ],
+          [
+            "confirming a bulk plugin action once sends nothing more once it is gone",
+            "failed"
+          ]
+        ]
+      }
+    }
+  }
+}

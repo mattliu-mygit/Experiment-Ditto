@@ -1,0 +1,74 @@
+{
+  "model": "Qwen2.5-Coder-1.5B-Instruct Q4_K_M",
+  "model_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+  "code_revision": "01dc47d4fe498507aa868fd1e7cf93d6fc852c64",
+  "cases": {
+    "frame": {
+      "status": "graded",
+      "arms": {
+        "plain": {
+          "pass": false,
+          "calls": 6,
+          "prompt_tokens": 2784,
+          "completion_tokens": 270,
+          "seconds": 83.14262685899999,
+          "changed_files": 0
+        },
+        "verify": {
+          "pass": false,
+          "calls": 4,
+          "prompt_tokens": 2007,
+          "completion_tokens": 279,
+          "seconds": 68.23839174199998,
+          "changed_files": 1
+        }
+      }
+    },
+    "bounds": {
+      "status": "graded",
+      "arms": {
+        "plain": {
+          "pass": false,
+          "calls": 6,
+          "prompt_tokens": 4082,
+          "completion_tokens": 939,
+          "seconds": 176.72125441400004,
+          "changed_files": 1
+        },
+        "verify": {
+          "pass": false,
+          "calls": 6,
+          "prompt_tokens": 3257,
+          "completion_tokens": 282,
+          "seconds": 94.397062775,
+          "changed_files": 1
+        }
+      }
+    },
+    "dialog": {
+      "status": "graded",
+      "arms": {
+        "plain": {
+          "pass": false,
+          "calls": 6,
+          "prompt_tokens": 3757,
+          "completion_tokens": 402,
+          "seconds": 116.52187601699995,
+          "changed_files": 1
+        },
+        "verify": {
+          "pass": false,
+          "calls": 4,
+          "prompt_tokens": 2419,
+          "completion_tokens": 206,
+          "seconds": 69.84310931000005,
+          "changed_files": 1
+        }
+      }
+    }
+  },
+  "calibrated_cases": 3,
+  "external_inference_usd": 0,
+  "source_run": 46518849769,
+  "grade_run": 46521269915
+}
