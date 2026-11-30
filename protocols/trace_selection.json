@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "frozen_before_trial_two_extraction": true,
+  "population": "100 shared HotpotQA questions, pinned Reflexion ReAct base and reflexion logs",
+  "source_commit": "218cf0ef1df84b05ce379dd4a8e47f17766733a0",
+  "primary_target": "one global recipe per held-out fold, scored by cumulative upstream exact correctness through trial 2",
+  "split": "Sort case IDs by SHA256 of 'ditto-v1:' + case_id. Partition into five equal contiguous folds. Test fold k, probe fold (k+1)%5, remaining folds calibration.",
+  "case_id": "SHA256 of stripped question text in UTF-8",
+  "common_predictors": ["plain first-trial success", "question length in words", "starts with who", "starts with what", "starts with which"],
+  "trace_predictors": ["action count", "search count", "lookup count", "finish count", "repeated exact actions", "observation count", "search misses"],
+  "fit": "Ridge least squares on reflection minus plain paired outcome. Standardize columns on calibration, center response, intercept unpenalized, ridge penalty 10. Global choice is reflection iff mean predicted advantage on probe cases exceeds zero.",
+  "shuffled_control": "Permute intact trace vectors separately within calibration/probe and observed first-success strata with Python Random(7700 + 10*fold + role), role 0 calibration, 1 probe. Sorted case input order. Singleton strata unchanged.",
+  "baselines": ["always plain", "always reflection", "calibration empirical best, plain on ties", "test fold oracle, descriptive upper bound"],
+  "analysis": "Pooled out-of-fold accuracy and paired disagreement counts. Five fold-specific selection decisions. Fold bootstrap conditional descriptive interval using seed 2401, 10000 draws, quantiles 0.025 and 0.975. Dependent training folds limit uncertainty interpretation.",
+  "budget_per_fold_per_arm": {"paired_calibration_cases":60,"plain_first_attempt_probe_cases":20,"untouched_evaluation_cases":20},
+  "historical_costs": "Case exposures are matched; original provider token, timing and billing totals unknown.",
+  "fresh_local_extension": "100 generated two-hop parcel tasks with mandatory two distinct successful lookups before answer, fixed local instruction GGUF, shared identical first attempts, plain retry vs feedback-guided retry, same five folds, no paid inference."
+}
