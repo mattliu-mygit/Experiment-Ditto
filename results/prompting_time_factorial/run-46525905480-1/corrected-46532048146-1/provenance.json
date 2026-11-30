@@ -1,0 +1,18 @@
+{
+  "original_run": 46525905480,
+  "exit_audit_run": 46531296878,
+  "correction_run": 46532048146,
+  "retained_sessions": 11,
+  "regenerated": [
+    [
+      "dialog",
+      "7b",
+      "with"
+    ]
+  ],
+  "all_external_inference_usd": 0,
+  "discarded_original_calls": 6,
+  "discarded_original_prompt_tokens": 4282,
+  "discarded_original_completion_tokens": 402,
+  "original_first_reply_matches": true
+}
