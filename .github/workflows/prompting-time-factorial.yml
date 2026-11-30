@@ -1,0 +1,91 @@
+name: Prompting Time model and development feedback
+on:
+  push:
+    branches: ['pilot/prompting-time-feedback-v2']
+    paths: ['.github/workflows/prompting-time-factorial.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [frame, bounds, dialog]
+        size: ['1.5b', '7b']
+    env:
+      CASE: ${{ matrix.task }}
+      SIZE: ${{ matrix.size }}
+      OMP_NUM_THREADS: 2
+      OPENBLAS_NUM_THREADS: 1
+      CMAKE_BUILD_PARALLEL_LEVEL: 3
+      PIP_DISABLE_PIP_VERSION_CHECK: 1
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify protocol and fetch pinned model
+        run: |
+          set -euo pipefail
+          echo '8e2b978a960f0a4b48ff0349c6df1e6c5b13fe48eebf5aaf59357acfb9c17539  prompting_time_factorial.py' | sha256sum --check
+          echo '8804abafa5874e71578d19d347ce760146e88d13d12080e0fde905a8f36719f0  prompting_time_paired.py' | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/receipts"
+          git clone --quiet --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
+          python3 prompting_time_factorial.py model --size "$SIZE" > "$RUNNER_TEMP/model-info"
+          url=$(head -1 "$RUNNER_TEMP/model-info")
+          digest=$(tail -1 "$RUNNER_TEMP/model-info")
+          curl --fail --location --retry 3 --retry-all-errors --silent --show-error --max-time 900 "$url" -o "$RUNNER_TEMP/model.gguf"
+          echo "$digest  $RUNNER_TEMP/model.gguf" | sha256sum --check
+      - name: Install CPU inference runtime
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install numpy==2.2.6
+          CMAKE_ARGS='-DGGML_CUDA=OFF -DCMAKE_POLICY_VERSION_MINIMUM=3.5' "$RUNNER_TEMP/venv/bin/pip" install --no-binary=llama-cpp-python llama-cpp-python==0.3.2
+      - name: Calibrate both tests, run the paired sessions and grade their edits
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" prompting_time_factorial.py run --repo "$RUNNER_TEMP/source" --out "$RUNNER_TEMP/receipts" --size "$SIZE" --case "$CASE" --model "$RUNNER_TEMP/model.gguf"
+      - name: Archive public receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: receipts-${{ matrix.task }}-${{ matrix.size }}
+          path: ${{ runner.temp }}/receipts
+          if-no-files-found: warn
+  publish:
+    needs: compare
+    if: always() && github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: pilot/prompting-time-feedback-v2
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: receipts-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/receipts
+      - name: Replay actions, count usage and publish results
+        env:
+          STATE: ${{ needs.compare.result }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          dest="results/prompting_time_factorial/run-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$dest"
+          shopt -s nullglob
+          for f in "$RUNNER_TEMP"/receipts/*.json; do cp "$f" "$dest/"; done
+          if [ "$STATE" = "success" ]; then
+            git clone --quiet --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
+            python3 prompting_time_factorial.py summarize --repo "$RUNNER_TEMP/source" --out "$dest" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Incomplete calibration or collection; inspect individual jobs." > "$dest/INCOMPLETE.txt"
+          fi
+          git add -- "$dest"
+          git -c user.name='Experiment-Ditto research' -c user.email='research@users.noreply.github.com' commit -m "Record model by development-feedback pilot observations"
+          git push origin HEAD:refs/heads/pilot/prompting-time-feedback-v2
+          test "$STATE" = "success"
