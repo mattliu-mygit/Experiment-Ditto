@@ -1,0 +1,114 @@
+name: Verify native exits for the frozen feedback pilot
+on:
+  push:
+    branches: ['pilot/prompting-time-feedback-v2']
+    paths: ['.github/workflows/native-exit-replay.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [frame, bounds, dialog]
+    env:
+      TASK: ${{ matrix.task }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: d38672fb791a15424bb2dd683abf196a1b8d9f1e
+          persist-credentials: false
+      - name: Capture the native process exit and replay saved edits
+        run: |
+          set -euo pipefail
+          echo '8e2b978a960f0a4b48ff0349c6df1e6c5b13fe48eebf5aaf59357acfb9c17539  prompting_time_factorial.py' | sha256sum --check
+          git clone --quiet --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('prompting_time_factorial.py')
+          s=p.read_text()
+          changes=[
+              ("--outputFile=/tmp/grade.json >&2; ", "--outputFile=/tmp/grade.json >&2; echo __PILOT_EXIT__:$?; "),
+              ("return dict(passed=ok,tests=", """exit_code=int(proc.stdout.rsplit("__PILOT_EXIT__:",1)[1].splitlines()[0])
+                  diagnostics=[line[:250] for line in proc.stdout.split("__PILOT_EXIT__:",1)[0].splitlines() if any(k in line.lower() for k in ["unhandled", "typeerror:", "referenceerror:"])][-8:]
+                  return dict(passed=ok,exit_code=exit_code,json_success=report.get("success"),clean=ok and exit_code==0 and report.get("success") is not False,diagnostics=diagnostics,tests="""),
+          ]
+          for old,new in changes:
+              assert s.count(old)==1
+              s=s.replace(old,new)
+          p.write_text(s)
+          PY
+          python3 - <<'PY'
+          import json,os,tempfile
+          from pathlib import Path
+          import prompting_time_factorial as p
+          key=os.environ['TASK']; tmp=Path(os.environ['RUNNER_TEMP']);repo=tmp/'source'
+          root=Path('results/prompting_time_factorial/run-46525905480-1')
+          case=next(c for c in p.previous.CASES if c['id']==key)
+          base={f:p.previous.gitfile(repo,case['base'],f) for f in case['files']}
+          ref={f:p.previous.gitfile(repo,case['ref'],f) for f in case['files']}
+          suites={k:p.suite_files(repo,case,k) for k in ('dev','hidden')}
+          tree=tmp/'seed';p.prepare(repo,case,tree)
+          results={'task':key,'states':{},'arms':{},'controls':{}}
+          def check(files,kind):
+              fingerprint=p.previous.digest(json.dumps(p.file_sums(files),sort_keys=True))
+              name=kind+'-'+fingerprint
+              if name not in results['states']:
+                  results['states'][name]=p.run_test(tree,files,suites[kind])
+              return name
+          for kind in suites:
+              neg=check(base,kind);pos=check(ref,kind)
+              results['controls'][kind]={'base':neg,'reference':pos}
+              assert not results['states'][neg]['clean'] and results['states'][pos]['clean']
+          for size in p.MODELS:
+              for condition in p.CONDITIONS:
+                  record=json.loads((root/f'{key}-{size}-{condition}.json').read_text())
+                  files=base.copy();visible=[]
+                  if condition=='with': visible.append([0,record['initial_dev']['passed'],check(files,'dev')])
+                  for step,c in enumerate(record['calls'],1):
+                      try: action=json.loads(c['reply'])
+                      except ValueError: action=None
+                      if c['tool_result']!='Test requested.':
+                          _,note=p.previous.apply_action(files,action); assert note==c['tool_result']
+                      if c['check'] is not None:
+                          assert c['check']['state']==p.file_sums(files)
+                          visible.append([step,c['check']['passed'],check(files,'dev')])
+                  assert p.file_sums(files)==record['final_hashes']
+                  results['arms'][size+'-'+condition]={
+                      'visible':visible,
+                      'final_dev':check(files,'dev'),'final_hidden':check(files,'hidden')}
+          path=tmp/'audit';path.mkdir(exist_ok=True);p.save(path/(key+'.json'),results)
+          for arm,r in results['arms'].items():
+              print(key,arm,{k:results['states'][r[k]]['clean'] for k in ('final_dev','final_hidden')})
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-exits-${{ matrix.task }}
+          path: ${{ runner.temp }}/audit/*.json
+  publish:
+    needs: audit
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: pilot/prompting-time-feedback-v2
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: native-exits-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/audits
+      - name: Publish strict test exits alongside original measurements
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          dest="results/prompting_time_factorial/run-46525905480-1/native-exit-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$dest"
+          for file in frame bounds dialog; do cp "$RUNNER_TEMP/audits/$file.json" "$dest/"; done
+          git add -- "$dest"
+          git -c user.name='Experiment-Ditto research' -c user.email='research@users.noreply.github.com' commit -m "Record process exits for the original snapshots"
+          git push origin HEAD:refs/heads/pilot/prompting-time-feedback-v2
