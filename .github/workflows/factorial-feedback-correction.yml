@@ -1,0 +1,135 @@
+name: Correct the affected feedback session
+on:
+  push:
+    branches: ['pilot/prompting-time-feedback-v2']
+    paths: ['.github/workflows/factorial-feedback-correction.yml']
+permissions:
+  contents: read
+jobs:
+  correct:
+    if: github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    env:
+      SIZE: '7b'
+      OMP_NUM_THREADS: 2
+      OPENBLAS_NUM_THREADS: 1
+      CMAKE_BUILD_PARALLEL_LEVEL: 3
+      PIP_DISABLE_PIP_VERSION_CHECK: 1
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify protocol and fetch pinned model
+        run: |
+          set -euo pipefail
+          echo 'ac7dedfae631897d08f3b798fa8fd303476dc58a4f4b32563484a6b352598b14  prompting_time_factorial.py' | sha256sum --check
+          echo '8804abafa5874e71578d19d347ce760146e88d13d12080e0fde905a8f36719f0  prompting_time_paired.py' | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/receipts"
+          git clone --quiet --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
+          python3 prompting_time_factorial.py model --size "$SIZE" > "$RUNNER_TEMP/model-info"
+          url=$(head -1 "$RUNNER_TEMP/model-info")
+          digest=$(tail -1 "$RUNNER_TEMP/model-info")
+          curl --fail --location --retry 3 --retry-all-errors --silent --show-error --max-time 900 "$url" -o "$RUNNER_TEMP/model.gguf"
+          echo "$digest  $RUNNER_TEMP/model.gguf" | sha256sum --check
+      - name: Install CPU inference runtime
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install numpy==2.2.6
+          CMAKE_ARGS='-DGGML_CUDA=OFF -DCMAKE_POLICY_VERSION_MINIMUM=3.5' "$RUNNER_TEMP/venv/bin/pip" install --no-binary=llama-cpp-python llama-cpp-python==0.3.2
+      - name: Rerun exactly the session whose delivered feedback changed
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" - <<'PY'
+          import json
+          import os
+          import shutil
+          from pathlib import Path
+          from llama_cpp import Llama
+          import prompting_time_factorial as p
+          
+          tmp = Path(os.environ["RUNNER_TEMP"])
+          repo, out = tmp / "source", tmp / "correction"
+          original = Path("results/prompting_time_factorial/run-46525905480-1")
+          exits = original / "native-exit-46531296878-1"
+          out.mkdir(exist_ok=True)
+          panel = tmp / "effective-panel"
+          panel.mkdir()
+          affected = []
+          for case in p.previous.CASES:
+              cid = case["id"]
+              audit = json.loads((exits/(cid+".json")).read_text())
+              for size in p.MODELS:
+                  prefix = cid+"-"+size
+                  shutil.copy(original/(prefix+"-controls.json"), panel)
+                  for condition in p.CONDITIONS:
+                      day = prefix+"-"+condition
+                      rec = json.loads((original/(day+".json")).read_text())
+                      arm = audit["arms"][size+"-"+condition]
+                      if any(shown != audit["states"][key]["clean"] for step,shown,key in arm["visible"]):
+                          affected.append((cid,size,condition))
+                      for field,key in (("acceptance","final_hidden"),("final_dev","final_dev")):
+                          result = audit["states"][arm[key]]
+                          assert result["state"] == rec["final_hashes"]
+                          rec[field].update(passed=result["clean"],exit_code=result["exit_code"])
+                      p.save(panel/(day+".json"),rec)
+          assert affected == [("dialog","7b","with")], affected
+          
+          cid,size,condition=affected[0]
+          case=next(c for c in p.previous.CASES if c["id"]==cid)
+          model=tmp/"model.gguf"
+          with model.open("rb") as f: assert p.hashlib.file_digest(f,"sha256").hexdigest()==p.MODELS[size][2]
+          base={k:p.previous.gitfile(repo,case["base"],k) for k in case["files"]}
+          ref={k:p.previous.gitfile(repo,case["ref"],k) for k in case["files"]}
+          seed=tmp/"seed"
+          p.prepare(repo,case,seed)
+          suites={k:p.suite_files(repo,case,k) for k in ("dev","hidden")}
+          controls={k:{label:p.run_test(seed,files,suite) for label,files in [("base",base),("reference",ref)]} for k,suite in suites.items()}
+          assert controls["dev"]["base"]["target_failure"]
+          assert all(not c["base"]["passed"] and c["reference"]["passed"] and c["reference"]["exit_code"]==0 for c in controls.values())
+          p.save(out/"dialog-7b-controls.json",controls)
+          llm=Llama(model_path=str(model),n_threads=2,n_threads_batch=2,n_ctx=4096,n_batch=256,seed=p.MODEL_SEED,verbose=False,chat_format="chatml")
+          record,files=p.run_arm(llm,case,size,condition,base,seed,suites["dev"],controls["dev"]["base"])
+          p.save(out/"dialog-7b-with.json",record)
+          record["acceptance"]=p.run_test(seed,files,suites["hidden"])
+          record["final_dev"]=p.run_test(seed,files,suites["dev"])
+          p.save(out/"dialog-7b-with.json",record)
+          for name in ("dialog-7b-controls.json","dialog-7b-with.json"): shutil.copy(out/name,panel)
+          p.summarize(repo,panel)
+          shutil.copy(panel/"summary.json",out)
+          r=json.loads((original/"dialog-7b-with.json").read_text())
+          p.save(out/"provenance.json",{
+              "original_run":46525905480,"exit_audit_run":46531296878,"correction_run":int(os.environ["GITHUB_RUN_ID"]),
+              "retained_sessions":11,"regenerated":affected,"all_external_inference_usd":0,
+              "discarded_original_calls":len(r["calls"]),"discarded_original_prompt_tokens":sum(c["usage"]["prompt_tokens"] for c in r["calls"]),
+              "discarded_original_completion_tokens":sum(c["usage"]["completion_tokens"] for c in r["calls"]),
+              "original_first_reply_matches":r["calls"][0]["reply"]==record["calls"][0]["reply"]})
+          PY
+      - name: Save corrected session and reconciled panel
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: corrected
+          path: ${{ runner.temp }}/correction/*.json
+  publish:
+    needs: correct
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: pilot/prompting-time-feedback-v2
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: corrected
+          path: ${{ runner.temp }}/corrected
+      - name: Publish the reconciled results alongside original observations
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          dest="results/prompting_time_factorial/run-46525905480-1/corrected-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$dest"
+          for name in dialog-7b-with dialog-7b-controls summary provenance; do cp "$RUNNER_TEMP/corrected/$name.json" "$dest/"; done
+          git add -- "$dest"
+          git -c user.name='Experiment-Ditto research' -c user.email='research@users.noreply.github.com' commit -m "Record corrected factorial comparison and the original run overhead"
+          git push origin HEAD:refs/heads/pilot/prompting-time-feedback-v2
