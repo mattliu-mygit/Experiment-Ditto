@@ -1,0 +1,78 @@
+{
+  "dev": {
+    "base": {
+      "passed": false,
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: disposed dialog still calls onClose after the last request finishes: expected \"vi.fn()\" to not be called at all, but actually been called 1 times\u001b[90m",
+      "target_failure": true,
+      "seconds": 3.5057947820000095,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "8d2ea66d365538e8e8b9c77a93a1589677d5fd1943097fde98a2b2572254a6df",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "reference": {
+      "passed": true,
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 4.113585472000011,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "6f637ef493c2d304eda09fe337f877e020acc6824a31c2be53961297e934ac5d",
+        "src/app/App.tsx": "4ced74bb6d45f623531fc0dff9b276ee3c63b0e2633037154c7f5a1a0656a106"
+      }
+    }
+  },
+  "hidden": {
+    "base": {
+      "passed": false,
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "failed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: expected <section …(11)>…(3)</section> to be <section …(11)>…(3)</section> // Object.is equality",
+      "target_failure": false,
+      "seconds": 4.330030771999986,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "8d2ea66d365538e8e8b9c77a93a1589677d5fd1943097fde98a2b2572254a6df",
+        "src/app/App.tsx": "2e17344cbd0925db07fb3e11f16ab37985f15f6468e0a441e8b48a7f3ffda5b6"
+      }
+    },
+    "reference": {
+      "passed": true,
+      "tests": [
+        [
+          "status format 2 bulk actions keeps the bulk confirmation as it is while the plugin briefly leaves the list",
+          "passed"
+        ],
+        [
+          "confirming a bulk plugin action once sends nothing more once it is gone",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 6.210085656000018,
+      "state": {
+        "src/features/agents/BulkConfirmDialog.tsx": "6f637ef493c2d304eda09fe337f877e020acc6824a31c2be53961297e934ac5d",
+        "src/app/App.tsx": "4ced74bb6d45f623531fc0dff9b276ee3c63b0e2633037154c7f5a1a0656a106"
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "external_inference_usd": 0,
+  "groups": {
+    "1.5b-without": {
+      "passed": 0,
+      "calls": 14,
+      "prompt_tokens": 7809,
+      "completion_tokens": 767,
+      "inference_seconds": 228.41352562500032,
+      "editing_seconds": 228.41575702600008,
+      "tasks": {
+        "frame": {
+          "accepted": false,
+          "development": false
+        },
+        "bounds": {
+          "accepted": false,
+          "development": false
+        },
+        "dialog": {
+          "accepted": false,
+          "development": true
+        }
+      }
+    },
+    "1.5b-with": {
+      "passed": 0,
+      "calls": 18,
+      "prompt_tokens": 11048,
+      "completion_tokens": 774,
+      "inference_seconds": 302.345271119,
+      "editing_seconds": 341.62296299100007,
+      "tasks": {
+        "frame": {
+          "accepted": false,
+          "development": false
+        },
+        "bounds": {
+          "accepted": false,
+          "development": false
+        },
+        "dialog": {
+          "accepted": false,
+          "development": true
+        }
+      }
+    },
+    "7b-without": {
+      "passed": 0,
+      "calls": 15,
+      "prompt_tokens": 10181,
+      "completion_tokens": 686,
+      "inference_seconds": 1286.0896672399997,
+      "editing_seconds": 1286.092306446,
+      "tasks": {
+        "frame": {
+          "accepted": false,
+          "development": false
+        },
+        "bounds": {
+          "accepted": false,
+          "development": false
+        },
+        "dialog": {
+          "accepted": false,
+          "development": false
+        }
+      }
+    },
+    "7b-with": {
+      "passed": 0,
+      "calls": 18,
+      "prompt_tokens": 12959,
+      "completion_tokens": 1725,
+      "inference_seconds": 1952.468640601,
+      "editing_seconds": 2035.5509756350002,
+      "tasks": {
+        "frame": {
+          "accepted": false,
+          "development": true
+        },
+        "bounds": {
+          "accepted": false,
+          "development": false
+        },
+        "dialog": {
+          "accepted": false,
+          "development": true
+        }
+      }
+    }
+  }
+}

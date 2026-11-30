@@ -1,0 +1,66 @@
+{
+  "dev": {
+    "base": {
+      "passed": false,
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "AssertionError: DEV behavior: the frame still shows a hover title: expected 'Weather\\'s page' to be '' // Object.is equality",
+      "target_failure": true,
+      "seconds": 4.931100217999983,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "6c4683bd057c5bb1e1a6e2abf99e5e9cc9a72f81579a613f0f883ad1f1ce2ec9"
+      }
+    },
+    "reference": {
+      "passed": true,
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 8.263558079000006,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "86de0b113905469cc6e3382b30e3e7f4c3d9d5436eb2a52ffc2e1025e3fe6aee"
+      }
+    }
+  },
+  "hidden": {
+    "base": {
+      "passed": false,
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "failed"
+        ]
+      ],
+      "error": "TestingLibraryElementError: Unable to find a label with the text of: Whooper's page",
+      "target_failure": false,
+      "seconds": 8.590911809999966,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "6c4683bd057c5bb1e1a6e2abf99e5e9cc9a72f81579a613f0f883ad1f1ce2ec9"
+      }
+    },
+    "reference": {
+      "passed": true,
+      "tests": [
+        [
+          "the Plugins section opens a plugin's page from its row with the sidebar folded to a rail, its Logs and Settings from the header's menu, and a chat from the unfolded sidebar",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 8.43388294999994,
+      "state": {
+        "src/features/plugins/PluginPage.tsx": "86de0b113905469cc6e3382b30e3e7f4c3d9d5436eb2a52ffc2e1025e3fe6aee"
+      }
+    }
+  }
+}

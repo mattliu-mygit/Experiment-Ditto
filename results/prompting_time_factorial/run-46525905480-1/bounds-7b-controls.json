@@ -1,0 +1,74 @@
+{
+  "dev": {
+    "base": {
+      "passed": false,
+      "tests": [
+        [
+          "development example",
+          "failed"
+        ]
+      ],
+      "error": "Error: DEV behavior: Save is still enabled at 18 with maximum 17: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toBeDisabled()\u001b[22m",
+      "target_failure": true,
+      "seconds": 9.957161135000007,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "2830fb685281eea3a726a0073f60f6e3692c52b9a8287781c19cf35c4778dc4f",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "reference": {
+      "passed": true,
+      "tests": [
+        [
+          "development example",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 9.101736377999998,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "eff69e34df386e5e8ce9acbd23dbd320ed5db056fa315636775e94c6c9c427d7",
+        "packages/ui/src/settingsForm.ts": "780341bb5c5c22f82f4fbad3f91d027180e89e4aefdda06a3d33b7882ccda560",
+        "packages/ui/src/index.ts": "8c906f0da1bee06695eac6b7e81b06391c2834b0e8aeec8722186ee6d5a64494"
+      }
+    }
+  },
+  "hidden": {
+    "base": {
+      "passed": false,
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "failed"
+        ]
+      ],
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).toHaveAttribute(\u001b[22m\u001b[32m\u001b[32m\"aria-invalid\"\u001b[32m\u001b[39m\u001b[2m, \u001b[22m\u001b[32m\u001b[32m\"true\"\u001b[32m\u001b[39m\u001b[2m) // element.getAttribute(\"aria-invalid\") === \"true\"\u001b[22m",
+      "target_failure": false,
+      "seconds": 9.325869522000005,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "2830fb685281eea3a726a0073f60f6e3692c52b9a8287781c19cf35c4778dc4f",
+        "packages/ui/src/settingsForm.ts": "e0fb1a9d74bb1bbf4c4827894da086fe9828590452d56c3b4293fbc6e5e3f7a2",
+        "packages/ui/src/index.ts": "cc038af9589b1d7c936c3532f7d92d743fe34e029dddc1ab84db70728d2ccb6f"
+      }
+    },
+    "reference": {
+      "passed": true,
+      "tests": [
+        [
+          "a background agent's settings says beside a number outside its schema's range what it must be, and keeps Save off until every field is in range",
+          "passed"
+        ]
+      ],
+      "error": "",
+      "target_failure": false,
+      "seconds": 8.996720493999987,
+      "state": {
+        "src/features/agents/PluginSettings.tsx": "eff69e34df386e5e8ce9acbd23dbd320ed5db056fa315636775e94c6c9c427d7",
+        "packages/ui/src/settingsForm.ts": "780341bb5c5c22f82f4fbad3f91d027180e89e4aefdda06a3d33b7882ccda560",
+        "packages/ui/src/index.ts": "8c906f0da1bee06695eac6b7e81b06391c2834b0e8aeec8722186ee6d5a64494"
+      }
+    }
+  }
+}
