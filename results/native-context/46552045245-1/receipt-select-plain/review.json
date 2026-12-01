@@ -1,0 +1,81 @@
+[
+  {
+    "role": "author",
+    "review": {
+      "seconds": 240.23,
+      "exit": 124,
+      "terminal": null,
+      "usage": null,
+      "assistant_messages": 0,
+      "limit": 240
+    },
+    "review_text": "",
+    "integration": {
+      "seconds": 360.19,
+      "exit": 124,
+      "terminal": null,
+      "usage": null,
+      "assistant_messages": 0,
+      "limit": 360
+    },
+    "score": {
+      "exit": 1,
+      "accepted": false,
+      "assertions": {
+        "label their controls and describe them with the hint and the error": "failed",
+        "report changes through the native events": "failed",
+        "keep a select's value when its options are drawn again": "failed"
+      },
+      "target": "failed",
+      "diagnostic": "['ReferenceError: omit is not defined\\n    at Select (/work/packages/ui/src/Select.tsx:19:16)\\n    at /work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:32\\n    at untrack (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6730:12)\\n    at Object.HMRComp._plumbing [as _fn] (/work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:18)\\n    at recompute (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:5943:27)\\n    at setupComputedNode (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6555:21)\\n    at computed (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6329:3)\\n    at createMemo (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev.js:2387:19)\\n    at createMemo ("
+    }
+  },
+  {
+    "role": "independent",
+    "review": {
+      "seconds": 240.2,
+      "exit": 124,
+      "terminal": null,
+      "usage": null,
+      "assistant_messages": 0,
+      "limit": 240
+    },
+    "review_text": "",
+    "integration": {
+      "seconds": 216.44,
+      "exit": 0,
+      "terminal": "success",
+      "usage": {
+        "input_tokens": 5327,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 266,
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "",
+        "iterations": [],
+        "speed": "standard"
+      },
+      "assistant_messages": 1,
+      "limit": 360
+    },
+    "score": {
+      "exit": 1,
+      "accepted": false,
+      "assertions": {
+        "label their controls and describe them with the hint and the error": "failed",
+        "report changes through the native events": "failed",
+        "keep a select's value when its options are drawn again": "failed"
+      },
+      "target": "failed",
+      "diagnostic": "['ReferenceError: omit is not defined\\n    at Select (/work/packages/ui/src/Select.tsx:19:16)\\n    at /work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:32\\n    at untrack (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6730:12)\\n    at Object.HMRComp._plumbing [as _fn] (/work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:18)\\n    at recompute (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:5943:27)\\n    at setupComputedNode (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6555:21)\\n    at computed (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6329:3)\\n    at createMemo (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev.js:2387:19)\\n    at createMemo ("
+    }
+  }
+]

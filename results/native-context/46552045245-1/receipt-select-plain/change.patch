@@ -1,0 +1,60 @@
+--- a/packages/ui/src/Select.tsx
++++ b/packages/ui/src/Select.tsx
+@@ -1,4 +1,4 @@
+-import { createUniqueId, For, omit } from "solid-js";
++import { createUniqueId, For, createSignal, onMount } from "solid-js";
+ import type { JSX } from "@solidjs/web";
+ import { describedBy, Field, type FieldProps } from "./Field";
+ 
+@@ -9,12 +9,28 @@
+ 
+ export interface SelectProps extends FieldProps, Omit<JSX.SelectHTMLAttributes<HTMLSelectElement>, "id" | "children"> {
+   options: readonly SelectOption[];
++  value: string;
+ }
+ 
+ /** A native select with its label. The open list is the operating system's own. */
+ export function Select(props: SelectProps) {
+   const id = createUniqueId();
+-  const rest = omit(props, "label", "hint", "error", "options", "class");
++  const [selectedValue, setSelectedValue] = createSignal(props.value || '');
++  const rest = omit(props, "label", "hint", "error", "options", "class", "value");
++
++  // Track the current options to detect when they change
++  const options = props.options;
++
++  // When options change, update the selected value if it exists in the new options
++  onMount(() => {
++    // If the selected value is not in the options, we need to find it
++    const foundOption = options.find(option => option.value === selectedValue());
++    if (foundOption) {
++      // If the option exists, set it as selected
++      setSelectedValue(foundOption.value);
++    }
++  });
++
+   return (
+     <Field id={id} label={props.label} hint={props.hint} error={props.error} class={props.class}>
+       <span class="pt-select">
+@@ -24,10 +40,19 @@
+           class="pt-select-input"
+           aria-invalid={props.error ? "true" : undefined}
+           aria-describedby={describedBy(id, props)}
++          value={selectedValue()}
++          onChange={(e) => {
++            const newValue = e.target.value;
++            setSelectedValue(newValue);
++            // Propagate the change event to the parent
++            if (props.onChange) {
++              props.onChange({ target: { value: newValue } });
++            }
++          }}
+         >
+-          <For each={props.options}>{(option) => <option value={option.value}>{option.label}</option>}</For>
++          <For each={options}>{(option) => <option value={option.value}>{option.label}</option>}</For>
+         </select>
+       </span>
+     </Field>
+   );
+-}
++}

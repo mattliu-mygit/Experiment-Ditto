@@ -1,0 +1,42 @@
+{
+  "case": "row",
+  "arm": "verify",
+  "base": "fb39bd2b379d434588da540d3b6c57695fe25c8c",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_image": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "prompt": "Work in the checked-out Prompting Time repository. Production scope is packages/ui/src. You can read the repository, edit files and run its installed tests with node node_modules/vitest/vitest.mjs run. Keep changes within the task.\n\nExtend the shared ListRow API with an optional leading control. A caller must be able to pass a named checkbox with the leading prop before the title. Keep the decorative icon hidden from assistive technology and retain existing row selection, names, trailing controls, and children.\n\nStarting source from the current checkout: packages/ui/src/ListRow.tsx\nimport { createUniqueId, omit, Show } from \"solid-js\";\nimport { Dynamic, type JSX } from \"@solidjs/web\";\nimport { StatusDot, type Status } from \"./StatusDot\";\n\nexport interface ListRowProps extends Omit<JSX.HTMLAttributes<HTMLElement>, \"title\" | \"onClick\"> {\n  /** What the row is, such as a pull request or a chat, as an SVG icon. */\n  icon: JSX.Element;\n  title: string;\n  /** One gray line under the title that says the rest, such as \"acme/widgets#101 \u00b7 approve once CI passes\". */\n  meta?: string;\n  /** A dot before the meta line. */\n  status?: Status;\n  /** A short count after the title, such as 2 comments or \"4 queued\". */\n  count?: number | string;\n  /** Marks the row whose item the page shows (aria-current on a button row). */\n  selected?: boolean;\n  /**\n   * \"button\" (the default) for a row in a plain list. \"li\" for an item of a role=\"tree\" list: the\n   * caller passes role=\"treeitem\", its aria attributes, tabindex, and key handling.\n   */\n  element?: \"button\" | \"li\";\n  /** A control at the end of the title line, such as a button that shows a row's children. */\n  trailing?: JSX.Element;\n  /** Content under the meta line, across the row. */\n  children?: JSX.Element;\n  onClick?: (event: MouseEvent) => void;\n}\n\n/** One row of a list such as All work: icon, title, count, and a gray meta line with a status dot. */\nexport function ListRow(props: ListRowProps) {\n  const id = createUniqueId();\n  const rest = omit(props, \"icon\", \"title\", \"meta\", \"status\", \"count\", \"selected\", \"element\", \"trailing\", \"children\", \"onClick\", \"class\");\n  // aria-labelledby joins the parts with spaces; a name taken from the content would run \"2\" and\n  // the meta line together wherever the browser does not treat the parts as blocks.\n  const labelledBy = () =>\n    props[\"aria-label\"]\n      ? undefined\n      : [`${id}-title`, props.count !== undefined && `${id}-count`, props.meta && `${id}-meta`].filter(Boolean).join(\" \");\n  const button = () => (props.element ?? \"button\") === \"button\";\n  return (\n    <Dynamic\n      // A plain tag name, so one set of attributes types for both elements.\n      component={(props.element ?? \"button\") as string}\n      type={button() ? \"button\" : undefined}\n      {...rest}\n      class={[\"pt-list-row\", props.class]}\n      aria-current={button() && props.selected ? \"true\" : undefined}\n      aria-labelledby={labelledBy()}\n      onClick={(event: MouseEvent) => props.onClick?.(event)}\n    >\n      <span class=\"pt-list-row-icon\" aria-hidden=\"true\">\n        {props.icon}\n      </span>\n      <span id={`${id}-title`} class=\"pt-list-row-title\">\n        {props.title}\n      </span>\n      <Show when={props.count !== undefined || props.trailing}>\n        <span class=\"pt-list-row-end\">\n          <Show when={props.count !== undefined}>\n            <span id={`${id}-count`} class=\"pt-list-row-count\">\n              {props.count}\n            </span>\n          </Show>\n          {props.trailing}\n        </span>\n      </Show>\n      <Show when={props.meta}>\n        <span class=\"pt-list-row-meta\">\n          <Show when={props.status}>{(status) => <StatusDot status={status()} />}</Show>\n          <span id={`${id}-meta`} class=\"pt-list-row-meta-text\">\n            {props.meta}\n          </span>\n        </span>\n      </Show>\n      <Show when={props.children}>\n        <div class=\"pt-list-row-children\">{props.children}</div>\n      </Show>\n    </Dynamic>\n  );\n}\n\n\nBefore editing, identify the requested change and the existing behavior that must survive. Implement the change, then exercise both behaviors on the resulting files. Report which checks ran and any behavior you could not verify.",
+  "execution_path": "production-adapter",
+  "driver_exit": 124,
+  "seconds": 1080.15,
+  "time_limit": 1080,
+  "turn_limit": 8,
+  "tools": [
+    "Glob",
+    "Read"
+  ],
+  "assistant_messages": 2,
+  "terminal": null,
+  "native_error": null,
+  "usage": {
+    "input_tokens": 10735,
+    "output_tokens": null,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "changed": [],
+  "score": {
+    "exit": 1,
+    "accepted": false,
+    "assertions": {
+      "names the row by its text, marks the selected row, and hides the decorative dot": "passed",
+      "gives a dot with a label an accessible name": "passed",
+      "draws a tree item with its own name, a leading and a trailing control, and content under the meta line": "failed"
+    },
+    "target": "failed",
+    "diagnostic": "['TestingLibraryElementError: Unable to find an accessible element with the role \"checkbox\" and name \"Select Auth refactor\"\\n\\nHere are the accessible roles:\\n\\n  tree:\\n\\n  Name \"All work\":\\n  \\x1b[36m<ul\\x1b[39m\\n    \\x1b[33maria-label\\x1b[39m=\\x1b[32m\"All work\"\\x1b[39m\\n    \\x1b[33mrole\\x1b[39m=\\x1b[32m\"tree\"\\x1b[39m\\n  \\x1b[36m/>\\x1b[39m\\n\\n  --------------------------------------------------\\n  treeitem:\\n\\n  Name \"Auth refactor, Codex, Waiting\":\\n  \\x1b[36m<li\\x1b[39m\\n    \\x1b[33maria-expanded\\x1b[39m=\\x1b[32m\"true\"\\x1b[39m\\n    \\x1b[33maria-label\\x1b[39m=\\x1b[32m\"Auth refactor, Codex, Waiting\"\\x1b[39m\\n    \\x1b[33maria-level\\x1b[39m=\\x1b[32m\"1\"\\x1b[39m\\n    \\x1b[33maria-selected\\x1b[39m=\\x1b[32m\"true\"\\x1b[39m\\n    \\x1b[33mclass\\x1b[39m=\\x1b[32m\"pt-list-row\"\\x1b[39m\\n    \\x1b[33mleading\\x1b[39m=\\x1b[32m\"[object HTMLInputElement]\"\\x1b[39m\\n    \\x1b[33mrole\\x1b[39m=\\x1b[32m\"treeitem\"\\x1b[39m\\n    \\x1b[33mtabindex\\x1b[39m=\\x1b[32m\"0\"\\x1b[39m\\n  \\x1b[36m/>\\x1b[39m\\n\\n  -------------"
+  },
+  "external_inference_charge_usd": 0,
+  "source_path": "packages/ui/src/ListRow.tsx",
+  "source_sha256": "4e8e184d9a00bcca4ad055190c63f3d0bd0d9a09668fd4e232db4f676dc0ada2",
+  "usage_complete": false
+}

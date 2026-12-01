@@ -1,0 +1,60 @@
+--- a/packages/ui/src/Select.tsx
++++ b/packages/ui/src/Select.tsx
+@@ -1,4 +1,4 @@
+-import { createUniqueId, For, omit } from "solid-js";
++import { createUniqueId, For, omit, createSignal } from "solid-js";
+ import type { JSX } from "@solidjs/web";
+ import { describedBy, Field, type FieldProps } from "./Field";
+ 
+@@ -9,12 +9,18 @@
+ 
+ export interface SelectProps extends FieldProps, Omit<JSX.SelectHTMLAttributes<HTMLSelectElement>, "id" | "children"> {
+   options: readonly SelectOption[];
++  value: string;
+ }
+ 
+ /** A native select with its label. The open list is the operating system's own. */
+ export function Select(props: SelectProps) {
+   const id = createUniqueId();
++  const [selectedValue, setSelectedValue] = createSignal(props.value || '');
+   const rest = omit(props, "label", "hint", "error", "options", "class");
++
++  // Track if the options have been loaded
++  const [optionsLoaded, setOptionsLoaded] = createSignal(false);
++
+   return (
+     <Field id={id} label={props.label} hint={props.hint} error={props.error} class={props.class}>
+       <span class="pt-select">
+@@ -24,10 +30,30 @@
+           class="pt-select-input"
+           aria-invalid={props.error ? "true" : undefined}
+           aria-describedby={describedBy(id, props)}
++          value={selectedValue()}
++          onChange={(e) => {
++            setSelectedValue(e.target.value);
++            // Forward the native change event
++            if (props.onChange) {
++              props.onChange(e);
++            }
++          }}
+         >
+-          <For each={props.options}>{(option) => <option value={option.value}>{option.label}</option>}</For>
++          {/* Render options with a fallback for the selected value */}
++          <For each={props.options}>{(option) => (
++            <option value={option.value}>
++              {option.label}
++            </option>
++          )}</For>
++
++          {/* If we have a selected value but it's not in the options, show it as a fallback */}
++          {selectedValue() && !props.options.some(opt => opt.value === selectedValue()) && (
++            <option value={selectedValue()}>
++              {selectedValue()}
++            </option>
++          )}
+         </select>
+       </span>
+     </Field>
+   );
+-}
++}

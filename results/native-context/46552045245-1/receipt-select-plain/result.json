@@ -1,0 +1,56 @@
+{
+  "case": "select",
+  "arm": "plain",
+  "base": "2984126115d1db3747fb1f6125011a4553143c75",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_image": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "prompt": "Work in the checked-out Prompting Time repository. Production scope is packages/ui/src. You can read the repository, edit files and run its installed tests with node node_modules/vitest/vitest.mjs run. Keep changes within the task.\n\nFix the shared Select used by settings. Redrawing the options after an edit or save should keep the caller's selected value. If the selected value arrives before its option, show it once the option arrives. Keep native change events and the existing uncontrolled behavior.\n\nStarting source from the current checkout: packages/ui/src/Select.tsx\nimport { createUniqueId, For, omit } from \"solid-js\";\nimport type { JSX } from \"@solidjs/web\";\nimport { describedBy, Field, type FieldProps } from \"./Field\";\n\nexport interface SelectOption {\n  value: string;\n  label: string;\n}\n\nexport interface SelectProps extends FieldProps, Omit<JSX.SelectHTMLAttributes<HTMLSelectElement>, \"id\" | \"children\"> {\n  options: readonly SelectOption[];\n}\n\n/** A native select with its label. The open list is the operating system's own. */\nexport function Select(props: SelectProps) {\n  const id = createUniqueId();\n  const rest = omit(props, \"label\", \"hint\", \"error\", \"options\", \"class\");\n  return (\n    <Field id={id} label={props.label} hint={props.hint} error={props.error} class={props.class}>\n      <span class=\"pt-select\">\n        <select\n          {...rest}\n          id={id}\n          class=\"pt-select-input\"\n          aria-invalid={props.error ? \"true\" : undefined}\n          aria-describedby={describedBy(id, props)}\n        >\n          <For each={props.options}>{(option) => <option value={option.value}>{option.label}</option>}</For>\n        </select>\n      </span>\n    </Field>\n  );\n}\n",
+  "execution_path": "production-adapter",
+  "driver_exit": 0,
+  "seconds": 850.52,
+  "time_limit": 1080,
+  "turn_limit": 8,
+  "tools": [
+    "Read",
+    "Write"
+  ],
+  "assistant_messages": 3,
+  "terminal": "success",
+  "native_error": false,
+  "usage": {
+    "input_tokens": 13707,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1003,
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard"
+  },
+  "changed": [
+    "packages/ui/src/Select.tsx"
+  ],
+  "score": {
+    "exit": 1,
+    "accepted": false,
+    "assertions": {
+      "label their controls and describe them with the hint and the error": "failed",
+      "report changes through the native events": "failed",
+      "keep a select's value when its options are drawn again": "failed"
+    },
+    "target": "failed",
+    "diagnostic": "['ReferenceError: omit is not defined\\n    at Select (/work/packages/ui/src/Select.tsx:19:16)\\n    at /work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:32\\n    at untrack (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6730:12)\\n    at Object.HMRComp._plumbing [as _fn] (/work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:18)\\n    at recompute (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:5943:27)\\n    at setupComputedNode (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6555:21)\\n    at computed (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6329:3)\\n    at createMemo (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev.js:2387:19)\\n    at createMemo ("
+  },
+  "external_inference_charge_usd": 0,
+  "source_path": "packages/ui/src/Select.tsx",
+  "source_sha256": "d295338cc8c386f65a2ad7504fad97bb02b7a34427841e0f2c7a6ff7302b0b1e",
+  "usage_complete": true
+}
