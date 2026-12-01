@@ -1,0 +1,40 @@
+{
+  "case": "row",
+  "arm": "plain",
+  "base": "fb39bd2b379d434588da540d3b6c57695fe25c8c",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_image": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "prompt": "Work in the checked-out Prompting Time repository. Production scope is packages/ui/src. You can read the repository, edit files and run its installed tests with node node_modules/vitest/vitest.mjs run. Keep changes within the task.\n\nExtend the shared ListRow API with an optional leading control. A caller must be able to pass a named checkbox with the leading prop before the title. Keep the decorative icon hidden from assistive technology and retain existing row selection, names, trailing controls, and children.",
+  "execution_path": "production-adapter",
+  "driver_exit": 124,
+  "seconds": 1080.2,
+  "time_limit": 1080,
+  "turn_limit": 8,
+  "tools": [
+    "Glob",
+    "Grep",
+    "Read"
+  ],
+  "assistant_messages": 3,
+  "terminal": null,
+  "native_error": null,
+  "usage": {
+    "input_tokens": 12679,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "changed": [],
+  "score": {
+    "exit": 1,
+    "accepted": false,
+    "assertions": {
+      "names the row by its text, marks the selected row, and hides the decorative dot": "passed",
+      "gives a dot with a label an accessible name": "passed",
+      "draws a tree item with its own name, a leading and a trailing control, and content under the meta line": "failed"
+    },
+    "target": "failed",
+    "diagnostic": "['TestingLibraryElementError: Unable to find an accessible element with the role \"checkbox\" and name \"Select Auth refactor\"\\n\\nHere are the accessible roles:\\n\\n  tree:\\n\\n  Name \"All work\":\\n  \\x1b[36m<ul\\x1b[39m\\n    \\x1b[33maria-label\\x1b[39m=\\x1b[32m\"All work\"\\x1b[39m\\n    \\x1b[33mrole\\x1b[39m=\\x1b[32m\"tree\"\\x1b[39m\\n  \\x1b[36m/>\\x1b[39m\\n\\n  --------------------------------------------------\\n  treeitem:\\n\\n  Name \"Auth refactor, Codex, Waiting\":\\n  \\x1b[36m<li\\x1b[39m\\n    \\x1b[33maria-expanded\\x1b[39m=\\x1b[32m\"true\"\\x1b[39m\\n    \\x1b[33maria-label\\x1b[39m=\\x1b[32m\"Auth refactor, Codex, Waiting\"\\x1b[39m\\n    \\x1b[33maria-level\\x1b[39m=\\x1b[32m\"1\"\\x1b[39m\\n    \\x1b[33maria-selected\\x1b[39m=\\x1b[32m\"true\"\\x1b[39m\\n    \\x1b[33mclass\\x1b[39m=\\x1b[32m\"pt-list-row\"\\x1b[39m\\n    \\x1b[33mleading\\x1b[39m=\\x1b[32m\"[object HTMLInputElement]\"\\x1b[39m\\n    \\x1b[33mrole\\x1b[39m=\\x1b[32m\"treeitem\"\\x1b[39m\\n    \\x1b[33mtabindex\\x1b[39m=\\x1b[32m\"0\"\\x1b[39m\\n  \\x1b[36m/>\\x1b[39m\\n\\n  -------------"
+  },
+  "external_inference_charge_usd": 0
+}

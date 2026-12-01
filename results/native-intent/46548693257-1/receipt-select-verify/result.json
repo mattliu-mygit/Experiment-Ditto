@@ -1,0 +1,57 @@
+{
+  "case": "select",
+  "arm": "verify",
+  "base": "2984126115d1db3747fb1f6125011a4553143c75",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_image": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "prompt": "Work in the checked-out Prompting Time repository. Production scope is packages/ui/src. You can read the repository, edit files and run its installed tests with node node_modules/vitest/vitest.mjs run. Keep changes within the task.\n\nFix the shared Select used by settings. Redrawing the options after an edit or save should keep the caller's selected value. If the selected value arrives before its option, show it once the option arrives. Keep native change events and the existing uncontrolled behavior.\n\nBefore editing, identify the requested change and the existing behavior that must survive. Implement the change, then exercise both behaviors on the resulting files. Report which checks ran and any behavior you could not verify.",
+  "execution_path": "production-adapter",
+  "driver_exit": 1,
+  "seconds": 786.5,
+  "time_limit": 1080,
+  "turn_limit": 8,
+  "tools": [
+    "Glob",
+    "Grep",
+    "Grep",
+    "Grep",
+    "Grep",
+    "Grep",
+    "Grep",
+    "Grep"
+  ],
+  "assistant_messages": 8,
+  "terminal": "error_max_turns",
+  "native_error": true,
+  "usage": {
+    "input_tokens": 34456,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 610,
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "",
+    "iterations": [],
+    "speed": "standard"
+  },
+  "changed": [],
+  "score": {
+    "exit": 1,
+    "accepted": false,
+    "assertions": {
+      "label their controls and describe them with the hint and the error": "passed",
+      "report changes through the native events": "passed",
+      "keep a select's value when its options are drawn again": "failed"
+    },
+    "target": "failed",
+    "diagnostic": "['Error: \\x1b[2mexpect(\\x1b[22m\\x1b[31melement\\x1b[39m\\x1b[2m).toHaveValue(\\x1b[22m\\x1b[32mdevin\\x1b[39m\\x1b[2m)\\x1b[22m\\n\\nExpected the element to have value:\\n\\x1b[32m  devin\\x1b[39m\\nReceived:\\n\\x1b[31m  claude\\x1b[39m\\n    at Proxy.__VITEST_EXTEND_ASSERTION__ (file:///work/node_modules/.pnpm/@vitest+expect@4.1.11/node_modules/@vitest/expect/dist/index.js:1888:12)\\n    at Proxy.<anonymous> (file:///work/node_modules/.pnpm/@vitest+expect@4.1.11/node_modules/@vitest/expect/dist/index.js:1156:15)\\n    at Proxy.methodWrapper (file:///work/node_modules/.pnpm/chai@6.2.2/node_modules/chai/index.js:1700:25)\\n    at /work/packages/ui/src/Field.test.tsx:69:20\\n    at file:///work/node_modules/.pnpm/@vitest+runner@4.1.11/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\\n    at file:///work/node_modules/.pnpm/@vitest+runner@4.1.11/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\\n    at file:///work/node_modules/.pnpm/@vitest+runner@4.1.11/node_modules/@vitest/runner/dist/chu"
+  },
+  "external_inference_charge_usd": 0
+}
