@@ -1,0 +1,49 @@
+{
+  "base": "2984126115d1db3747fb1f6125011a4553143c75",
+  "reference": "a77406f36a2022fdce6cfbca6cc7508946ae09f1",
+  "test": "packages/ui/src/Field.test.tsx",
+  "original_test_sha256": "4a10f15f15bffaec8a8322da75930b8a146354e2005ab389211f32bd52305067",
+  "runs": {
+    "base": {
+      "exit": 0,
+      "assertions": {
+        "label their controls and describe them with the hint and the error": "passed",
+        "report changes through the native events": "passed"
+      },
+      "diagnostics": [],
+      "component_sha256": "d295338cc8c386f65a2ad7504fad97bb02b7a34427841e0f2c7a6ff7302b0b1e"
+    },
+    "plain": {
+      "exit": 1,
+      "assertions": {
+        "label their controls and describe them with the hint and the error": "failed",
+        "report changes through the native events": "failed"
+      },
+      "diagnostics": [
+        "['ReferenceError: omit is not defined\\n    at Select (/work/packages/ui/src/Select.tsx:19:16)\\n    at /work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:32\\n    at untrack (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6730:12)\\n    at Object.HMRComp._plumbing [as _fn] (/work/node_modules/.pnpm/solid-js@2.0",
+        "['ReferenceError: omit is not defined\\n    at Select (/work/packages/ui/src/Select.tsx:19:16)\\n    at /work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:32\\n    at untrack (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6730:12)\\n    at Object.HMRComp._plumbing [as _fn] (/work/node_modules/.pnpm/solid-js@2.0"
+      ],
+      "component_sha256": "29decf4df4ba786f2965118c29860243ed201b1c01d02cbaaa08e90ee5fc8d73"
+    },
+    "verify": {
+      "exit": 1,
+      "assertions": {
+        "label their controls and describe them with the hint and the error": "failed",
+        "report changes through the native events": "passed"
+      },
+      "diagnostics": [
+        "['Error: \\x1b[2mexpect(\\x1b[22m\\x1b[31melement\\x1b[39m\\x1b[2m).toHaveValue(\\x1b[22m\\x1b[32mdevin\\x1b[39m\\x1b[2m)\\x1b[22m\\n\\nExpected the element to have value:\\n\\x1b[32m  devin\\x1b[39m\\nReceived:\\n\\x1b[31m  undefined\\x1b[39m\\n    at Proxy.__VITEST_EXTEND_ASSERTION__ (file:///work/node_modules/.pnpm/@vitest+expect@4.1.11/node_modules/@vitest/expect/dist/index.js:1888:12)\\n    at Proxy.<anonymous> ("
+      ],
+      "component_sha256": "7cc1e12a42122c460ab6651be1f9841a9080188b882748c365b1548694dce6f7"
+    },
+    "reference": {
+      "exit": 0,
+      "assertions": {
+        "label their controls and describe them with the hint and the error": "passed",
+        "report changes through the native events": "passed"
+      },
+      "diagnostics": [],
+      "component_sha256": "227dee1caf9b7a9c1d000daddf97f8ce0030e5ee27a209651f55d75df6fb8cd5"
+    }
+  }
+}
