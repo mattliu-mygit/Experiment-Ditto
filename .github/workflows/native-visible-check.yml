@@ -1,0 +1,105 @@
+name: Replay original visible checks on native drafts
+on:
+  push:
+    branches: ['pilot/native-intent-comparison']
+    paths: ['.github/workflows/native-visible-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run the pre-existing component suite on base, both exact drafts, and the known fix
+        run: |
+          set -euo pipefail
+          git clone -q --no-checkout https://github.com/mattliu-mygit/prompting-time.git "$RUNNER_TEMP/source"
+          python3 - <<'PY'
+          import difflib, hashlib, json, os, pathlib, re, subprocess
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])
+          repo=root/"source"
+          base="2984126115d1db3747fb1f6125011a4553143c75"
+          fix="a77406f36a2022fdce6cfbca6cc7508946ae09f1"
+          inputs=pathlib.Path("results/native-context/46552045245-1")
+          component="packages/ui/src/Select.tsx"
+          test="packages/ui/src/Field.test.tsx"
+          work=root/"work"
+          subprocess.run(["git","-C",str(repo),"worktree","add","-qd",str(work),base],check=True)
+          source=(work/component).read_text()
+          test_hash=hashlib.sha256((work/test).read_bytes()).hexdigest()
+          def apply_exact(patch):
+              out=[]
+              lines=source.splitlines(True)
+              cursor=0
+              for line in patch.splitlines(True)[2:]:
+                  if line.startswith("@@"):
+                      index=int(re.match(r"@@ -(\d+)",line)[1])-1
+                      assert index>=cursor
+                      out.extend(lines[cursor:index])
+                      cursor=index
+                      continue
+                  op,body=line[0],line[1:]
+                  if op in ' -':
+                      assert lines[cursor]==body
+                      cursor+=1
+                  if op in ' +': out.append(body)
+              result="".join(out+lines[cursor:])
+              assert "".join(difflib.unified_diff(lines,result.splitlines(True),"a/"+component,"b/"+component))==patch
+              return result
+          imgs="node:24.12.0-bookworm-slim"
+          cmd=["docker","run","--rm","-u",f"{os.getuid()}:{os.getgid()}","-e","HOME=/tmp","-v",f"{work}:/work","-w","/work"]
+          pm=json.loads((work/"package.json").read_text())["packageManager"]
+          subprocess.run(cmd+["-e","npm_config_prefix=/tmp/pkg",imgs,"sh","-ec",'npm install -g "$1"; /tmp/pkg/bin/pnpm install --frozen-lockfile',"_",pm],check=True)
+          controls={"base":source,"plain":apply_exact((inputs/"receipt-select-plain/change.patch").read_text()),
+                    "verify":apply_exact((inputs/"receipt-select-verify/change.patch").read_text()),
+                    "reference":subprocess.check_output(["git","-C",str(repo),"show",fix+":"+component]).decode()}
+          result={}
+          for label,code in controls.items():
+              (work/component).write_text(code)
+              assert hashlib.sha256((work/test).read_bytes()).hexdigest()==test_hash
+              path=work/"replay.json"
+              path.unlink(missing_ok=True)
+              p=subprocess.run(cmd+["--network","none","--cap-drop","ALL","--security-opt","no-new-privileges","--memory","4g","--pids-limit","192",imgs,
+                  "node","node_modules/vitest/vitest.mjs","run",test,"--maxWorkers=1","--reporter=json","--outputFile=/work/replay.json"],capture_output=True,text=True,timeout=180)
+              if not path.is_file(): raise RuntimeError((p.stdout+p.stderr)[-2000:])
+              r=json.loads(path.read_text())
+              items=[i for suite in r["testResults"] for i in suite["assertionResults"]]
+              assert len(items)==2
+              result[label]={"exit":p.returncode,"assertions":{i["title"]:i["status"] for i in items},
+                  "diagnostics":[str(i.get("failureMessages",[]))[:400] for i in items if i["status"]!="passed"],
+                  "component_sha256":hashlib.sha256(code.encode()).hexdigest()}
+          summary={"base":base,"reference":fix,"test":test,"original_test_sha256":test_hash,"runs":result}
+          (root/"visible-results.json").write_text(json.dumps(summary,indent=2)+"\n")
+          for k,r in result.items(): print(k,r["exit"],r["assertions"])
+          assert result["base"]["exit"]==result["reference"]["exit"]==0
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: original-visible-tests
+          path: ${{ runner.temp }}/visible-results.json
+  publish:
+    needs: replay
+    if: success() && github.repository == 'mattliu-mygit/Experiment-Ditto' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: pilot/native-intent-comparison
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: original-visible-tests
+          path: ${{ runner.temp }}/receipts
+      - run: |
+          set -euo pipefail
+          dest="results/native-visible/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          mkdir -p "$dest"
+          cp "$RUNNER_TEMP/receipts/visible-results.json" "$dest"
+          git add -- "$dest"
+          git -c user.name='Experiment-Ditto research' -c user.email='research@users.noreply.github.com' commit -m "Record original component test replay on both native drafts"
+          git push origin HEAD:refs/heads/pilot/native-intent-comparison
