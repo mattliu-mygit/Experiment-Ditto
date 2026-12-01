@@ -1,0 +1,11 @@
+--- a/packages/ui/src/ListRow.tsx
++++ b/packages/ui/src/ListRow.tsx
+@@ -21,6 +21,8 @@
+   element?: "button" | "li";
+   /** A control at the end of the title line, such as a button that shows a row's children. */
+   trailing?: JSX.Element;
++  /** A named checkbox that appears before the title. */
++  leading?: { name: string; checked: boolean; onChange: (e: Event) => void };
+   /** Content under the meta line, across the row. */
+   children?: JSX.Element;
+   onClick?: (event: MouseEvent) => void;

@@ -1,0 +1,76 @@
+--- a/packages/ui/src/Select.tsx
++++ b/packages/ui/src/Select.tsx
+@@ -1,4 +1,4 @@
+-import { createUniqueId, For, omit } from "solid-js";
++import { createUniqueId, For, createSignal, onMount } from "solid-js";
+ import type { JSX } from "@solidjs/web";
+ import { describedBy, Field, type FieldProps } from "./Field";
+ 
+@@ -9,25 +9,63 @@
+ 
+ export interface SelectProps extends FieldProps, Omit<JSX.SelectHTMLAttributes<HTMLSelectElement>, "id" | "children"> {
+   options: readonly SelectOption[];
++  defaultValue?: string;
+ }
+ 
+ /** A native select with its label. The open list is the operating system's own. */
+ export function Select(props: SelectProps) {
+   const id = createUniqueId();
+-  const rest = omit(props, "label", "hint", "error", "options", "class");
++  const [options, setOptions] = createSignal<readonly SelectOption[]>([]);
++  const [selectedValue, setSelectedValue] = createSignal<string | undefined>(props.defaultValue);
++
++  // Initialize with default value
++  onMount(() => {
++    if (props.defaultValue && !props.options.find(opt => opt.value === props.defaultValue)) {
++      // If default value doesn't exist in options, we'll need to handle this
++      console.warn(`Default value '${props.defaultValue}' not found in options`);
++    }
++  });
++
++  // Update options when they change
++  const updateOptions = (newOptions: readonly SelectOption[]) => {
++    setOptions(newOptions);
++
++    // If a selected value exists and it's not in the new options, we need to handle it
++    if (selectedValue() && !newOptions.find(opt => opt.value === selectedValue())) {
++      // If the selected value is not in the new options, we'll need to show it as a placeholder
++      // or handle it appropriately
++      console.warn(`Selected value '${selectedValue()}' not found in new options`);
++    }
++  };
++
++  // Update selected value when options arrive
++  const updateSelectedValue = (newOptions: readonly SelectOption[]) => {
++    // If we have a selected value and it's not in the new options, we need to handle it
++    if (selectedValue() && !newOptions.find(opt => opt.value === selectedValue())) {
++      // We'll need to show a placeholder or handle it appropriately
++      console.warn(`Selected value '${selectedValue()}' not found in new options`);
++    }
++  };
++
+   return (
+     <Field id={id} label={props.label} hint={props.hint} error={props.error} class={props.class}>
+       <span class="pt-select">
+         <select
+-          {...rest}
++          {...props}
+           id={id}
+           class="pt-select-input"
+           aria-invalid={props.error ? "true" : undefined}
+           aria-describedby={describedBy(id, props)}
++          onChange={(e) => {
++            const value = e.target.value;
++            if (value !== selectedValue()) {
++              setSelectedValue(value);
++            }
++          }}
+         >
+-          <For each={props.options}>{(option) => <option value={option.value}>{option.label}</option>}</For>
++          <For each={options()}>{(option) => <option value={option.value}>{option.label}</option>}</For>
+         </select>
+       </span>
+     </Field>
+   );
+-}
++}

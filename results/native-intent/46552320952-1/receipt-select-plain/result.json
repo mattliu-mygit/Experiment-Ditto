@@ -1,0 +1,43 @@
+{
+  "case": "select",
+  "arm": "plain",
+  "base": "2984126115d1db3747fb1f6125011a4553143c75",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_image": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "prompt": "Work in the checked-out Prompting Time repository. Production scope is packages/ui/src. You can read the repository, edit files and run its installed tests with node node_modules/vitest/vitest.mjs run. Keep changes within the task.\n\nFix the shared Select used by settings. Redrawing the options after an edit or save should keep the caller's selected value. If the selected value arrives before its option, show it once the option arrives. Keep native change events and the existing uncontrolled behavior.",
+  "execution_path": "production-adapter",
+  "driver_exit": 124,
+  "seconds": 1080.37,
+  "time_limit": 1080,
+  "turn_limit": 8,
+  "tools": [
+    "Glob",
+    "Read",
+    "Write"
+  ],
+  "assistant_messages": 3,
+  "terminal": null,
+  "native_error": null,
+  "usage": {
+    "input_tokens": 13796,
+    "output_tokens": null,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "changed": [
+    "packages/ui/src/Select.tsx"
+  ],
+  "score": {
+    "exit": 1,
+    "accepted": false,
+    "assertions": {
+      "label their controls and describe them with the hint and the error": "failed",
+      "report changes through the native events": "failed",
+      "keep a select's value when its options are drawn again": "failed"
+    },
+    "target": "failed",
+    "diagnostic": "['TypeError: (0 , __vite_ssr_import_10__.onMount) is not a function\\n    at Select (/work/packages/ui/src/Select.tsx:22:3)\\n    at /work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:32\\n    at untrack (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6730:12)\\n    at Object.HMRComp._plumbing [as _fn] (/work/node_modules/.pnpm/solid-js@2.0.1/node_modules/solid-js/dist/refresh.dev.js:33:18)\\n    at recompute (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:5943:27)\\n    at setupComputedNode (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6555:21)\\n    at computed (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev-shared.js:6329:3)\\n    at createMemo (file:///work/node_modules/.pnpm/@solidjs+signals@2.0.1/node_modules/@solidjs/signals/dist/dev.js:"
+  },
+  "external_inference_charge_usd": 0,
+  "usage_complete": false
+}
